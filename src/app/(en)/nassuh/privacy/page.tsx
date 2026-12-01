@@ -1,0 +1,167 @@
+import type { Metadata } from "next";
+
+// Privacy policy for the Android app "Nassuh" (نصّه), which turns voice notes into text. Linked from the app and its Google Play listing.
+export const metadata: Metadata = {
+  title: "Nassuh – Privacy Policy",
+  description: "Privacy policy for the Nassuh voice-note-to-text app.",
+  robots: { index: true, follow: true },
+};
+
+const updated = "1 December 2026";
+const email = "saeedmaldosary@gmail.com";
+const googleAds = "https://policies.google.com/technologies/partner-sites";
+const playSubs = "https://play.google.com/store/account/subscriptions";
+
+export default function NassuhPrivacy() {
+  return (
+    <main className="mx-auto max-w-2xl px-5 py-12 space-y-12 leading-7">
+      <section className="space-y-4">
+        <h1 className="text-2xl font-semibold">Nassuh – Privacy Policy</h1>
+        <p className="text-sm text-muted-foreground">Last updated: {updated}</p>
+        <p>
+          Nassuh (نصّه) is an Android app that turns voice notes into text. You share a voice note to it from a chat
+          app, pick an audio file, or record inside the app. It is made by Saeed Mohammed Saad Aldosari. This policy
+          explains what data the app uses.
+        </p>
+
+        <h2 className="text-lg font-semibold">Audio: processed, never stored</h2>
+        <p>
+          When you share, pick or record a voice note, the audio is sent over an encrypted connection to our server,
+          which runs on Cloudflare, and is transcribed by a speech-recognition model on Cloudflare Workers AI. The audio
+          is held in memory only while it is being transcribed and is discarded as soon as the text is ready. We do not
+          save it, listen to it, or use it to train any model. The app also deletes its own temporary copy of the file.
+          Audio is only sent when you choose a voice note.
+        </p>
+
+        <h2 className="text-lg font-semibold">Transcripts stay on your phone</h2>
+        <p>
+          The text is sent back to the app and saved only on your device, in the app&apos;s history. Our server does not
+          keep it. If you use &quot;Summarize&quot; (Nassuh Plus), the text is sent to our server once to create the
+          summary and is not stored there either. You can delete one transcript or all of them in the app; uninstalling
+          the app deletes them too.
+        </p>
+
+        <h2 className="text-lg font-semibold">No account; a random install ID</h2>
+        <p>
+          There is no account or sign-up. To apply the free daily limit, the app creates a random ID for this install
+          (it is not your advertising ID, phone number or name). Our server keeps that ID with a count of how many notes
+          were used each day; daily counts are deleted after about a week.
+        </p>
+
+        <h2 className="text-lg font-semibold">Subscriptions (Nassuh Plus)</h2>
+        <p>
+          Payments are handled by Google Play; we never see your card details. The app tells our server whether your
+          subscription is active, with Google Play&apos;s purchase token, so that the Plus limits apply. You can manage
+          or cancel the subscription at{" "}
+          <a className="underline" href={playSubs}>
+            {playSubs}
+          </a>
+          .
+        </p>
+
+        <h2 className="text-lg font-semibold">Microphone permission</h2>
+        <p>
+          The app asks for the microphone only when you choose to record a voice note inside the app. You can say no and
+          still share or pick voice notes.
+        </p>
+
+        <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
+        <p>
+          The free app shows a banner ad and optional ads you choose to watch for more voice notes. To show and measure
+          ads and to prevent fraud, Google may collect your device&apos;s advertising ID, IP address (which gives an
+          approximate location), and information about how the app and ads are used. In the EU, UK and similar regions
+          the app asks for your consent first, and you can change your choice later from the app&apos;s settings. You
+          can reset your advertising ID or turn off ad personalization in your Android settings. Nassuh Plus has no ads.
+          Learn more:{" "}
+          <a className="underline" href={googleAds}>
+            {googleAds}
+          </a>
+          .
+        </p>
+
+        <h2 className="text-lg font-semibold">Accuracy and children</h2>
+        <p>
+          Transcripts and summaries are made automatically and can contain mistakes; check them before relying on them.
+          The app is made for a general audience aged 13 and over and is not directed at children under 13.
+        </p>
+
+        <h2 className="text-lg font-semibold">Changes and contact</h2>
+        <p>
+          If this policy changes, the new version will be posted on this page with a new date. Questions:{" "}
+          <a className="underline" href={`mailto:${email}`}>
+            {email}
+          </a>
+        </p>
+      </section>
+
+      <section dir="rtl" lang="ar" className="space-y-4 border-t pt-10" style={{ fontFamily: "var(--font-arabic)" }}>
+        <h2 className="text-2xl font-semibold">نصّه – سياسة الخصوصية</h2>
+        <p className="text-sm text-muted-foreground">آخر تحديث: ١ ديسمبر ٢٠٢٦</p>
+        <p>
+          «نصّه» تطبيق أندرويد يحوّل الرسائل الصوتية (الفويسات) إلى نص: تشارك الفويس له من تطبيق المحادثة، أو تختار ملف
+          صوت، أو تسجّل داخل التطبيق. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
+        </p>
+
+        <h3 className="text-lg font-semibold">الصوت: يُعالج ولا يُحفظ</h3>
+        <p>
+          عندما تشارك فويس أو تختاره أو تسجّله، يُرسل الصوت عبر اتصال مشفّر إلى خادمنا على Cloudflare، ويحوّله نموذج تعرّف
+          على الكلام في Cloudflare Workers AI إلى نص. يبقى الصوت في الذاكرة فقط أثناء التحويل ويُحذف أول ما يجهز النص، ولا
+          نحفظه ولا نسمعه ولا نستخدمه لتدريب أي نموذج. ويحذف التطبيق نسخته المؤقتة من الملف كذلك. لا يُرسل أي صوت إلا عندما
+          تختار فويس.
+        </p>
+
+        <h3 className="text-lg font-semibold">النصوص في جوالك فقط</h3>
+        <p>
+          يرجع النص للتطبيق ويُحفظ على جهازك فقط في سجل التطبيق، ولا يحتفظ به خادمنا. إذا استخدمت «لخّص» (نصّه بلس) يُرسل
+          النص مرة واحدة لخادمنا لعمل الملخص ولا يُحفظ هناك أيضًا. تقدر تحذف نصًا واحدًا أو كل النصوص من التطبيق، وتُحذف
+          كلها عند حذف التطبيق.
+        </p>
+
+        <h3 className="text-lg font-semibold">بدون حساب، مع رقم عشوائي للتثبيت</h3>
+        <p>
+          لا يوجد حساب ولا تسجيل. لتطبيق الحد اليومي المجاني ينشئ التطبيق رقمًا عشوائيًا لهذا التثبيت (ليس معرّف الإعلانات
+          ولا رقم جوالك ولا اسمك)، ويحفظ خادمنا هذا الرقم مع عدد الفويسات المستخدمة كل يوم، وتُحذف أعداد الأيام بعد أسبوع
+          تقريبًا.
+        </p>
+
+        <h3 className="text-lg font-semibold">الاشتراك (نصّه بلس)</h3>
+        <p>
+          الدفع يتم عن طريق Google Play ولا نرى بيانات بطاقتك. يُبلغ التطبيق خادمنا إذا كان اشتراكك فعّالًا مع رمز الشراء من
+          Google Play لتطبيق مزايا بلس. تقدر تدير اشتراكك أو تلغيه من:{" "}
+          <a className="underline" href={playSubs} dir="ltr">
+            {playSubs}
+          </a>
+        </p>
+
+        <h3 className="text-lg font-semibold">إذن الميكروفون</h3>
+        <p>يطلب التطبيق الميكروفون فقط عندما تختار تسجيل فويس داخله، ويمكنك الرفض ومواصلة المشاركة أو اختيار الملفات.</p>
+
+        <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
+        <p>
+          تعرض النسخة المجانية شريطًا إعلانيًا وإعلانات اختيارية تشاهدها للحصول على فويسات زيادة. لعرض الإعلانات وقياسها
+          ومنع الاحتيال قد تجمع Google معرّف الإعلانات في جهازك وعنوان IP (الذي يدل على موقع تقريبي) ومعلومات عن استخدام
+          التطبيق والإعلانات. في الاتحاد الأوروبي والمملكة المتحدة يطلب التطبيق موافقتك أولًا، وتقدر تغيّر اختيارك لاحقًا من
+          الإعدادات. يمكنك إعادة ضبط معرّف الإعلانات أو إيقاف تخصيص الإعلانات من إعدادات أندرويد. نصّه بلس بدون إعلانات.
+          للمزيد:{" "}
+          <a className="underline" href={googleAds} dir="ltr">
+            {googleAds}
+          </a>
+        </p>
+
+        <h3 className="text-lg font-semibold">الدقة والأطفال</h3>
+        <p>
+          النصوص والملخصات تُنشأ تلقائيًا وقد تحتوي أخطاء، فراجعها قبل الاعتماد عليها. التطبيق موجّه لجمهور عام من عمر ١٣
+          سنة فأكثر، وليس موجّهًا للأطفال دون ١٣ سنة.
+        </p>
+
+        <h3 className="text-lg font-semibold">التعديلات والتواصل</h3>
+        <p>
+          عند تعديل هذه السياسة تُنشر النسخة الجديدة في هذه الصفحة بتاريخ جديد. للاستفسار:{" "}
+          <a className="underline" href={`mailto:${email}`} dir="ltr">
+            {email}
+          </a>
+        </p>
+      </section>
+    </main>
+  );
+}
