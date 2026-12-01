@@ -24,13 +24,15 @@ export default function NassuhPrivacy() {
           explains what data the app uses.
         </p>
 
-        <h2 className="text-lg font-semibold">Audio: processed, never stored</h2>
+        <h2 className="text-lg font-semibold">Audio: processed, never stored by us</h2>
         <p>
           When you share, pick or record a voice note, the audio is sent over an encrypted connection to our server,
-          which runs on Cloudflare, and is transcribed by a speech-recognition model on Cloudflare Workers AI. The audio
-          is held in memory only while it is being transcribed and is discarded as soon as the text is ready. We do not
-          save it, listen to it, or use it to train any model. The app also deletes its own temporary copy of the file.
-          Audio is only sent when you choose a voice note.
+          which runs on Cloudflare. Our server passes it to our speech-to-text providers only to produce the
+          transcript: ElevenLabs (Speech to Text), with Cloudflare Workers AI as a backup when ElevenLabs is
+          unavailable. We request deletion of the transcript at ElevenLabs right after it is returned to us. We never
+          store the audio: our server holds it in memory only while it is being transcribed and discards it as soon as
+          the text is ready. We do not listen to it or use it to train any model. The app also deletes its own temporary
+          copy of the file. Audio is only sent when you choose a voice note.
         </p>
 
         <h2 className="text-lg font-semibold">Transcripts stay on your phone</h2>
@@ -102,12 +104,13 @@ export default function NassuhPrivacy() {
           صوت، أو تسجّل داخل التطبيق. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
         </p>
 
-        <h3 className="text-lg font-semibold">الصوت: يُعالج ولا يُحفظ</h3>
+        <h3 className="text-lg font-semibold">الصوت: يُعالج ولا نحفظه</h3>
         <p>
-          عندما تشارك فويس أو تختاره أو تسجّله، يُرسل الصوت عبر اتصال مشفّر إلى خادمنا على Cloudflare، ويحوّله نموذج تعرّف
-          على الكلام في Cloudflare Workers AI إلى نص. يبقى الصوت في الذاكرة فقط أثناء التحويل ويُحذف أول ما يجهز النص، ولا
-          نحفظه ولا نسمعه ولا نستخدمه لتدريب أي نموذج. ويحذف التطبيق نسخته المؤقتة من الملف كذلك. لا يُرسل أي صوت إلا عندما
-          تختار فويس.
+          عندما تشارك فويس أو تختاره أو تسجّله، يُرسل الصوت عبر اتصال مشفّر إلى خادمنا على Cloudflare، ويرسله خادمنا إلى
+          مزوّدي تحويل الكلام إلى نص لغرض واحد فقط هو استخراج النص: ElevenLabs، و Cloudflare Workers AI كبديل احتياطي إذا
+          تعذّر ElevenLabs. ونطلب من ElevenLabs حذف النص عندهم مباشرة بعد ما يرجع لنا. لا نحفظ الصوت أبدًا: يبقى في ذاكرة
+          خادمنا فقط أثناء التحويل ويُحذف أول ما يجهز النص، ولا نسمعه ولا نستخدمه لتدريب أي نموذج. ويحذف التطبيق نسخته
+          المؤقتة من الملف كذلك. لا يُرسل أي صوت إلا عندما تختار فويس.
         </p>
 
         <h3 className="text-lg font-semibold">النصوص في جوالك فقط</h3>
