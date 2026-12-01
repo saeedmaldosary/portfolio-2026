@@ -7,10 +7,11 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const updated = "1 December 2026";
+const updated = "2 December 2026";
 const email = "saeedmaldosary@gmail.com";
 const googleAds = "https://policies.google.com/technologies/partner-sites";
 const playSubs = "https://play.google.com/store/account/subscriptions";
+const anthropicPrivacy = "https://www.anthropic.com/legal/privacy";
 
 export default function NassuhPrivacy() {
   return (
@@ -39,8 +40,15 @@ export default function NassuhPrivacy() {
         <p>
           The text is sent back to the app and saved only on your device, in the app&apos;s history. Our server does not
           keep it. If you use &quot;Summarize&quot; (Nassuh Plus), the text is sent to our server once to create the
-          summary and is not stored there either. You can delete one transcript or all of them in the app; uninstalling
-          the app deletes them too.
+          summary and is not stored there either. Our server passes it to Anthropic (Claude), our AI provider, only to
+          write the summary, with Cloudflare Workers AI as a backup when Anthropic is unavailable. Anthropic processes it
+          as our service provider: it does not use it to train its models and keeps it only for a limited time for
+          safety and abuse monitoring (see{" "}
+          <a className="underline" href={anthropicPrivacy}>
+            Anthropic&apos;s privacy policy
+          </a>
+          ). Audio is never sent to Anthropic. You can delete one transcript or all of them in the app; uninstalling the
+          app deletes them too.
         </p>
 
         <h2 className="text-lg font-semibold">No account; a random install ID</h2>
@@ -98,7 +106,7 @@ export default function NassuhPrivacy() {
 
       <section dir="rtl" lang="ar" className="space-y-4 border-t pt-10" style={{ fontFamily: "var(--font-arabic)" }}>
         <h2 className="text-2xl font-semibold">نصّه – سياسة الخصوصية</h2>
-        <p className="text-sm text-muted-foreground">آخر تحديث: ١ ديسمبر ٢٠٢٦</p>
+        <p className="text-sm text-muted-foreground">آخر تحديث: ٢ ديسمبر ٢٠٢٦</p>
         <p>
           «نصّه» تطبيق أندرويد يحوّل الرسائل الصوتية (الفويسات) إلى نص: تشارك الفويس له من تطبيق المحادثة، أو تختار ملف
           صوت، أو تسجّل داخل التطبيق. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
@@ -116,8 +124,15 @@ export default function NassuhPrivacy() {
         <h3 className="text-lg font-semibold">النصوص في جوالك فقط</h3>
         <p>
           يرجع النص للتطبيق ويُحفظ على جهازك فقط في سجل التطبيق، ولا يحتفظ به خادمنا. إذا استخدمت «لخّص» (نصّه بلس) يُرسل
-          النص مرة واحدة لخادمنا لعمل الملخص ولا يُحفظ هناك أيضًا. تقدر تحذف نصًا واحدًا أو كل النصوص من التطبيق، وتُحذف
-          كلها عند حذف التطبيق.
+          النص مرة واحدة لخادمنا لعمل الملخص ولا يُحفظ هناك أيضًا. يرسله خادمنا إلى Anthropic (Claude)، مزوّد الذكاء
+          الاصطناعي عندنا، لغرض واحد هو كتابة الملخص، و Cloudflare Workers AI كبديل احتياطي إذا تعذّر Anthropic. تعالجه
+          Anthropic نيابة عنّا: لا تستخدمه لتدريب نماذجها وتحتفظ به لفترة محدودة فقط لأغراض السلامة ومنع إساءة الاستخدام
+          (انظر{" "}
+          <a className="underline" href={anthropicPrivacy} dir="ltr">
+            Anthropic Privacy Policy
+          </a>
+          ). الصوت لا يُرسل إلى Anthropic أبدًا. تقدر تحذف نصًا واحدًا أو كل النصوص من التطبيق، وتُحذف كلها عند حذف
+          التطبيق.
         </p>
 
         <h3 className="text-lg font-semibold">بدون حساب، مع رقم عشوائي للتثبيت</h3>
