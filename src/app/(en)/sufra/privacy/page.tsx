@@ -76,7 +76,7 @@ export default function SufraPrivacy() {
           The app uses Google Analytics for Firebase, a Google service, to measure how the app is used and whether our
           Google Ads campaigns bring people who actually use it (for example, whether an install came from an ad and a
           meal was then scanned). It collects the app instance ID, your device&apos;s advertising ID, device model, OS
-          and app version, approximate country, and usage events such as app opens, session length, &quot;meal
+          and app version, approximate location (city or country, inferred by Google from the IP address), and usage events such as app opens, session length, &quot;meal
           scanned&quot;, &quot;meal saved&quot; and &quot;Plus purchased&quot;. We send it no photos, food, profile,
           weight or other health data. Google processes this data as our service provider under the{" "}
           <a className="underline" href={googlePrivacy}>
@@ -148,9 +148,9 @@ export default function SufraPrivacy() {
 
         <h3 className="text-lg font-semibold">Google Analytics for Firebase</h3>
         <p>
-          يستخدم التطبيق Google Analytics for Firebase، وهي خدمة من Google، لقياس استخدام التطبيق ومعرفة هل تجيب إعلاناتنا في
+          يستخدم التطبيق Google Analytics for Firebase، وهي خدمة من Google، لقياس استخدام التطبيق ومعرفة هل تجلب إعلاناتنا في
           Google Ads ناسًا يستخدمون التطبيق فعلًا (مثلًا: هل جاء التثبيت من إعلان ثم صُوّرت وجبة). تجمع معرّف تثبيت التطبيق
-          ومعرّف الإعلانات في جهازك ونوع الجهاز ونظامه وإصدار التطبيق والدولة التقريبية، وأحداث الاستخدام مثل فتح التطبيق وطول
+          ومعرّف الإعلانات في جهازك ونوع الجهاز ونظامه وإصدار التطبيق والموقع التقريبي (المدينة أو الدولة) الذي تستنتجه Google من عنوان IP، وأحداث الاستخدام مثل فتح التطبيق وطول
           الجلسة و«تحليل وجبة» و«حفظ وجبة» و«شراء بلس». لا نرسل إليها صورًا ولا أكلًا ولا ملفك ولا وزنك ولا أي بيانات صحية.
           تعالج Google هذه البيانات نيابة عنّا وفق{" "}
           <a className="underline" href={googlePrivacy} dir="ltr">
