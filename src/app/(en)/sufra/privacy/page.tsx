@@ -11,6 +11,7 @@ const updated = "2 December 2026";
 const email = "saeedmaldosary@gmail.com";
 const googleAds = "https://policies.google.com/technologies/partner-sites";
 const anthropicPrivacy = "https://www.anthropic.com/legal/privacy";
+const googlePrivacy = "https://policies.google.com/privacy";
 
 export default function SufraPrivacy() {
   return (
@@ -68,6 +69,20 @@ export default function SufraPrivacy() {
             {googleAds}
           </a>
           .
+        </p>
+
+        <h2 className="text-lg font-semibold">Google Analytics for Firebase</h2>
+        <p>
+          The app uses Google Analytics for Firebase, a Google service, to measure how the app is used and whether our
+          Google Ads campaigns bring people who actually use it (for example, whether an install came from an ad and a
+          meal was then scanned). It collects the app instance ID, your device&apos;s advertising ID, device model, OS
+          and app version, approximate country, and usage events such as app opens, session length, &quot;meal
+          scanned&quot;, &quot;meal saved&quot; and &quot;Plus purchased&quot;. We send it no photos, food, profile,
+          weight or other health data. Google processes this data as our service provider under the{" "}
+          <a className="underline" href={googlePrivacy}>
+            Google Privacy Policy
+          </a>
+          . You can reset or delete your advertising ID in your Android settings.
         </p>
 
         <h2 className="text-lg font-semibold">Health note and children</h2>
@@ -129,6 +144,19 @@ export default function SufraPrivacy() {
           <a className="underline" href={googleAds} dir="ltr">
             {googleAds}
           </a>
+        </p>
+
+        <h3 className="text-lg font-semibold">Google Analytics for Firebase</h3>
+        <p>
+          يستخدم التطبيق Google Analytics for Firebase، وهي خدمة من Google، لقياس استخدام التطبيق ومعرفة هل تجيب إعلاناتنا في
+          Google Ads ناسًا يستخدمون التطبيق فعلًا (مثلًا: هل جاء التثبيت من إعلان ثم صُوّرت وجبة). تجمع معرّف تثبيت التطبيق
+          ومعرّف الإعلانات في جهازك ونوع الجهاز ونظامه وإصدار التطبيق والدولة التقريبية، وأحداث الاستخدام مثل فتح التطبيق وطول
+          الجلسة و«تحليل وجبة» و«حفظ وجبة» و«شراء بلس». لا نرسل إليها صورًا ولا أكلًا ولا ملفك ولا وزنك ولا أي بيانات صحية.
+          تعالج Google هذه البيانات نيابة عنّا وفق{" "}
+          <a className="underline" href={googlePrivacy} dir="ltr">
+            Google Privacy Policy
+          </a>
+          ، ويمكنك إعادة ضبط معرّف الإعلانات أو حذفه من إعدادات أندرويد.
         </p>
 
         <h3 className="text-lg font-semibold">ملاحظة صحية والأطفال</h3>
