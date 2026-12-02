@@ -26,7 +26,7 @@ export default function SufraPrivacy() {
 
         <h2 className="text-lg font-semibold">Data on your phone</h2>
         <p>
-          Your profile (sex, age, height, weight, activity and goal), the meals you log and your weight history are
+          Your profile if you set one (sex, age, height, weight, activity and goal), the meals you log and your weight history are
           saved only on your device. There is no account. This data is deleted when you uninstall the app or use
           &quot;Clear data&quot; in the app&apos;s settings.
         </p>
@@ -49,6 +49,13 @@ export default function SufraPrivacy() {
         <p>
           The app asks to use the camera or your photos only when you choose to scan a meal. You can say no and still
           add meals from the food list.
+        </p>
+
+        <h2 className="text-lg font-semibold">Anonymous usage counts</h2>
+        <p>
+          To see which app features are used, the app and our server count anonymous events such as &quot;app
+          opened&quot; or &quot;meal scanned&quot;. Each count stores only the event name, the platform (Android) and the time:
+          no identifiers, no content, and it cannot be linked to you. Counts are deleted after 365 days.
         </p>
 
         <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
@@ -88,7 +95,7 @@ export default function SufraPrivacy() {
 
         <h3 className="text-lg font-semibold">بياناتك على جوالك</h3>
         <p>
-          ملفك (الجنس والعمر والطول والوزن والنشاط والهدف) ووجباتك وأوزانك محفوظة على جهازك فقط، ولا يوجد حساب. تُحذف عند
+          ملفك إذا أدخلته (الجنس والعمر والطول والوزن والنشاط والهدف) ووجباتك وأوزانك محفوظة على جهازك فقط، ولا يوجد حساب. تُحذف عند
           حذف التطبيق أو عند اختيار «مسح البيانات» من الإعدادات.
         </p>
 
@@ -106,6 +113,12 @@ export default function SufraPrivacy() {
 
         <h3 className="text-lg font-semibold">إذن الكاميرا والصور</h3>
         <p>يطلب التطبيق الكاميرا أو الصور فقط عند تصوير وجبة، ويمكنك الرفض والإضافة من القائمة.</p>
+
+        <h3 className="text-lg font-semibold">إحصاءات استخدام مجهولة</h3>
+        <p>
+          لمعرفة أي مزايا التطبيق تُستخدم، يحسب التطبيق وخادمنا أحداثًا مجهولة مثل «فتح التطبيق» أو «تحليل وجبة». كل حدث يُحفظ فيه
+          اسم الحدث والمنصة (أندرويد) والوقت فقط: بدون أي معرّفات ولا محتوى، ولا يمكن ربطه بك. وتُحذف بعد ٣٦٥ يومًا.
+        </p>
 
         <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
         <p>
