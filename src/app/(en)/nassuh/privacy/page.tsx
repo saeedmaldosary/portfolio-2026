@@ -58,6 +58,13 @@ export default function NassuhPrivacy() {
           were used each day; daily counts are deleted after about a week.
         </p>
 
+        <h2 className="text-lg font-semibold">Anonymous usage counts</h2>
+        <p>
+          To see which app features are used, the app and our server count anonymous events such as &quot;app
+          opened&quot; or &quot;voice note transcribed&quot;. Each count stores only the event name, the platform (Android) and the time:
+          no identifiers (not even the install ID above), no content, and it cannot be linked to you. Counts are deleted after 365 days.
+        </p>
+
         <h2 className="text-lg font-semibold">Subscriptions (Nassuh Plus)</h2>
         <p>
           Payments are handled by Google Play; we never see your card details. The app tells our server whether your
@@ -140,6 +147,12 @@ export default function NassuhPrivacy() {
           لا يوجد حساب ولا تسجيل. لتطبيق الحد اليومي المجاني ينشئ التطبيق رقمًا عشوائيًا لهذا التثبيت (ليس معرّف الإعلانات
           ولا رقم جوالك ولا اسمك)، ويحفظ خادمنا هذا الرقم مع عدد الفويسات المستخدمة كل يوم، وتُحذف أعداد الأيام بعد أسبوع
           تقريبًا.
+        </p>
+
+        <h3 className="text-lg font-semibold">إحصاءات استخدام مجهولة</h3>
+        <p>
+          لمعرفة أي مزايا التطبيق تُستخدم، يحسب التطبيق وخادمنا أحداثًا مجهولة مثل «فتح التطبيق» أو «تحويل فويس». كل حدث يُحفظ فيه
+          اسم الحدث والمنصة (أندرويد) والوقت فقط: بدون أي معرّفات (ولا حتى رقم التثبيت) ولا محتوى، ولا يمكن ربطه بك. وتُحذف بعد ٣٦٥ يومًا.
         </p>
 
         <h3 className="text-lg font-semibold">الاشتراك (نصّه بلس)</h3>
