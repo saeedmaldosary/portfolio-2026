@@ -1,0 +1,106 @@
+import type { Metadata } from "next";
+
+// Privacy policy for the Android game "Needlia". Linked from the app and its Google Play listing.
+export const metadata: Metadata = {
+  title: "Needlia – Privacy Policy",
+  description: "Privacy policy for the Needlia thread puzzle game.",
+  robots: { index: true, follow: true },
+};
+
+const updated = "24 December 2026";
+const email = "saeedmaldosary@gmail.com";
+const googleAds = "https://policies.google.com/technologies/partner-sites";
+
+export default function NeedliaPrivacy() {
+  return (
+    <main className="mx-auto max-w-2xl px-5 py-12 space-y-12 leading-7">
+      <section className="space-y-4">
+        <h1 className="text-2xl font-semibold">Needlia – Privacy Policy</h1>
+        <p className="text-sm text-muted-foreground">Last updated: {updated}</p>
+        <p>
+          Needlia is an Android puzzle game in English and Arabic: you pull threads off a cloth to uncover the cross-stitch picture under them. It is made by Saeed Mohammed Saad Aldosari. This policy explains what data the game uses.
+        </p>
+
+        <h2 className="text-lg font-semibold">No account</h2>
+        <p>
+          The game has no account and no sign-up, and it never asks for your name, email or phone number. Your progress and settings are saved only on your device and are deleted when you uninstall the game. The game itself works without an internet connection.
+        </p>
+
+        <h2 className="text-lg font-semibold">Permissions</h2>
+        <p>
+          The game does not use the camera, microphone, contacts, location or your files. It uses vibration for small touches of feedback, which you can turn off in the settings.
+        </p>
+
+        <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
+        <p>
+          The game is free and shows ads from Google AdMob: a banner, a full-screen ad at natural breaks such as after a level or when the game opens, and optional video ads you choose to watch for a reward. To show and measure ads and to prevent fraud, Google may collect your device&apos;s advertising ID, IP address (which gives an approximate location), and information about how the game and ads are used. In the EU, the UK and similar regions the game asks for your consent first, and you can change your choice later in the settings. You can delete your advertising ID or turn off ad personalization in your Android settings. Learn more:{" "}
+          <a className="underline" href={googleAds}>
+            {googleAds}
+          </a>
+        </p>
+
+        <h2 className="text-lg font-semibold">Counting how the game is used (Google Analytics for Firebase)</h2>
+        <p>
+          We count simple events, such as opening the game for the first time or finishing level 3, to see whether our advertising reaches people who enjoy the game. Google processes these with an app-instance identifier, your advertising ID, device and app information, and an approximate location worked out from the IP address. We never send your name or anything you type. This is off in the EU, the UK and other places where the game must ask for consent.
+        </p>
+
+        <h2 className="text-lg font-semibold">Children</h2>
+        <p>
+          The game is made for a general audience aged 13 and over and is not directed at children under 13.
+        </p>
+
+        <h2 className="text-lg font-semibold">Changes and contact</h2>
+        <p>
+          If this policy changes, the new version will be posted on this page with a new date. Questions:{" "}
+          <a className="underline" href={`mailto:${email}`}>
+            {email}
+          </a>
+        </p>
+      </section>
+
+      <section dir="rtl" lang="ar" className="space-y-4 border-t pt-10" style={{ fontFamily: "var(--font-arabic)" }}>
+        <h2 className="text-2xl font-semibold">نيدليا (Needlia) – سياسة الخصوصية</h2>
+        <p className="text-sm text-muted-foreground">آخر تحديث: ٢٤ ديسمبر ٢٠٢٦</p>
+        <p>
+          «نيدليا» لعبة ألغاز على أندرويد بالعربي والإنجليزي: تسحب الخيوط عن القماش وتطلع لك الصورة المطرزة تحتها. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي تستخدمها اللعبة.
+        </p>
+
+        <h3 className="text-lg font-semibold">بدون حساب</h3>
+        <p>
+          اللعبة بدون حساب أو تسجيل، ولا تطلب اسمك أو بريدك أو رقم جوالك. تقدّمك وإعداداتك محفوظة على جهازك فقط، وتُحذف عند حذف اللعبة. اللعبة نفسها تشتغل بدون إنترنت.
+        </p>
+
+        <h3 className="text-lg font-semibold">الأذونات</h3>
+        <p>
+          اللعبة لا تستخدم الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع أو ملفاتك. تستخدم الاهتزاز الخفيف فقط، وتقدر توقفه من الإعدادات.
+        </p>
+
+        <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
+        <p>
+          اللعبة مجانية وتعرض إعلانات من Google AdMob: شريط إعلاني، وإعلان بملء الشاشة في الاستراحات الطبيعية مثل نهاية المرحلة أو عند فتح اللعبة، وإعلانات فيديو اختيارية تشاهدها إذا حبيت للحصول على مكافأة. لعرض الإعلانات وقياسها ومنع الاحتيال قد تجمع Google معرّف الإعلانات في جهازك وعنوان IP (الذي يدل على موقع تقريبي) ومعلومات عن استخدام اللعبة والإعلانات. في الاتحاد الأوروبي والمملكة المتحدة والمناطق المشابهة تطلب اللعبة موافقتك أولًا، وتقدر تغيّر اختيارك لاحقًا من الإعدادات. ويمكنك حذف معرّف الإعلانات أو إيقاف تخصيص الإعلانات من إعدادات أندرويد. للمزيد:{" "}
+          <a className="underline" href={googleAds} dir="ltr">
+            {googleAds}
+          </a>
+        </p>
+
+        <h3 className="text-lg font-semibold">إحصاء استخدام اللعبة (Google Analytics for Firebase)</h3>
+        <p>
+          نحسب أحداث بسيطة، مثل فتح اللعبة لأول مرة أو إنهاء المرحلة الثالثة، عشان نعرف إذا إعلاناتنا توصل لناس تعجبهم اللعبة. تعالجها Google مع معرّف لنسخة التطبيق ومعرّف الإعلانات ومعلومات عن الجهاز والتطبيق وموقع تقريبي من عنوان IP. لا نرسل اسمك أو أي شي تكتبه. هذا الإحصاء متوقف في الاتحاد الأوروبي والمملكة المتحدة وأي مكان لازم تطلب فيه اللعبة الموافقة.
+        </p>
+
+        <h3 className="text-lg font-semibold">الأطفال</h3>
+        <p>
+          اللعبة موجّهة لجمهور عام من عمر ١٣ سنة فأكثر، وليست موجّهة للأطفال دون ١٣ سنة.
+        </p>
+
+        <h3 className="text-lg font-semibold">التعديلات والتواصل</h3>
+        <p>
+          عند تعديل هذه السياسة تُنشر النسخة الجديدة في هذه الصفحة بتاريخ جديد. للاستفسار:{" "}
+          <a className="underline" href={`mailto:${email}`} dir="ltr">
+            {email}
+          </a>
+        </p>
+      </section>
+    </main>
+  );
+}
