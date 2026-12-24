@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const updated = "2 December 2026";
+const updated = "24 December 2026";
 const email = "saeedmaldosary@gmail.com";
 const googleAds = "https://policies.google.com/technologies/partner-sites";
 const playSubs = "https://play.google.com/store/account/subscriptions";
@@ -64,8 +64,14 @@ export default function NassuhPrivacy() {
           opened&quot; or &quot;voice note transcribed&quot;. Each count stores only the event name, the platform (Android) and the time:
           no identifiers (not even the install ID above), no content, and it cannot be linked to you. Counts are deleted after 365 days.
         </p>
+        <p>
+          When you press a buy button (app version 1.4 and later), we also store one anonymous record: which plan it was,
+          how it ended (for example bought or cancelled), how many seconds it took, the country of your Google Play
+          account, the platform and the time. It has no install ID, purchase token or order number, and it is deleted
+          after 365 days too.
+        </p>
 
-        <h2 className="text-lg font-semibold">Subscriptions (Nassuh Plus)</h2>
+        <h2 className="text-lg font-semibold">Subscriptions and the 30-day pass (Nassuh Plus)</h2>
         <p>
           Payments are handled by Google Play; we never see your card details. The app tells our server whether your
           subscription is active, with Google Play&apos;s purchase token, so that the Plus limits apply. You can manage
@@ -74,6 +80,10 @@ export default function NassuhPrivacy() {
             {playSubs}
           </a>
           .
+        </p>
+        <p>
+          The 30-day pass is a single payment that does not renew. For a pass, the app also sends our server the time of
+          purchase, so that Plus ends after 30 days.
         </p>
 
         <h2 className="text-lg font-semibold">Microphone permission</h2>
@@ -113,7 +123,7 @@ export default function NassuhPrivacy() {
 
       <section dir="rtl" lang="ar" className="space-y-4 border-t pt-10" style={{ fontFamily: "var(--font-arabic)" }}>
         <h2 className="text-2xl font-semibold">نصّه – سياسة الخصوصية</h2>
-        <p className="text-sm text-muted-foreground">آخر تحديث: ٢ ديسمبر ٢٠٢٦</p>
+        <p className="text-sm text-muted-foreground">آخر تحديث: ٢٤ ديسمبر ٢٠٢٦</p>
         <p>
           «نصّه» تطبيق أندرويد يحوّل الرسائل الصوتية (الفويسات) إلى نص: تشارك الفويس له من تطبيق المحادثة، أو تختار ملف
           صوت، أو تسجّل داخل التطبيق. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
@@ -154,14 +164,22 @@ export default function NassuhPrivacy() {
           لمعرفة أي مزايا التطبيق تُستخدم، يحسب التطبيق وخادمنا أحداثًا مجهولة مثل «فتح التطبيق» أو «تحويل فويس». كل حدث يُحفظ فيه
           اسم الحدث والمنصة (أندرويد) والوقت فقط: بدون أي معرّفات (ولا حتى رقم التثبيت) ولا محتوى، ولا يمكن ربطه بك. وتُحذف بعد ٣٦٥ يومًا.
         </p>
+        <p>
+          عندما تضغط زر الشراء (من الإصدار ١٫٤ وما بعده) نحفظ أيضًا سجلًا مجهولًا واحدًا: أي باقة اخترت، وكيف انتهت العملية (مثل تم الشراء
+          أو أُلغي)، وكم ثانية استغرقت، ودولة حسابك في Google Play، والمنصة والوقت. لا يحتوي على رقم التثبيت ولا رمز الشراء ولا رقم الطلب،
+          ويُحذف كذلك بعد ٣٦٥ يومًا.
+        </p>
 
-        <h3 className="text-lg font-semibold">الاشتراك (نصّه بلس)</h3>
+        <h3 className="text-lg font-semibold">الاشتراك وباقة ٣٠ يوم (نصّه بلس)</h3>
         <p>
           الدفع يتم عن طريق Google Play ولا نرى بيانات بطاقتك. يُبلغ التطبيق خادمنا إذا كان اشتراكك فعّالًا مع رمز الشراء من
           Google Play لتطبيق مزايا بلس. تقدر تدير اشتراكك أو تلغيه من:{" "}
           <a className="underline" href={playSubs} dir="ltr">
             {playSubs}
           </a>
+        </p>
+        <p>
+          باقة ٣٠ يوم دفعة واحدة ولا تتجدد. وعند شرائها يرسل التطبيق لخادمنا وقت الشراء أيضًا، عشان ينتهي بلس بعد ٣٠ يومًا.
         </p>
 
         <h3 className="text-lg font-semibold">إذن الميكروفون</h3>
