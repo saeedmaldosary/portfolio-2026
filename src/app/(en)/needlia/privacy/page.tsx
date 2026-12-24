@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-// Privacy policy for the Android game "Needlia". Linked from the app and its Google Play listing.
+// Privacy policy for the game "Needlia" (Android, iPhone, iPad). Linked from the app and its store listings.
 export const metadata: Metadata = {
   title: "Needlia – Privacy Policy",
   description: "Privacy policy for the Needlia thread puzzle game.",
@@ -18,7 +18,7 @@ export default function NeedliaPrivacy() {
         <h1 className="text-2xl font-semibold">Needlia – Privacy Policy</h1>
         <p className="text-sm text-muted-foreground">Last updated: {updated}</p>
         <p>
-          Needlia is an Android puzzle game in English and Arabic: you pull threads off a cloth to uncover the cross-stitch picture under them. It is made by Saeed Mohammed Saad Aldosari. This policy explains what data the game uses.
+          Needlia is a puzzle game for Android, iPhone and iPad in English and Arabic: you pull threads off a cloth to uncover the cross-stitch picture under them. It is made by Saeed Mohammed Saad Aldosari. This policy explains what data the game uses.
         </p>
 
         <h2 className="text-lg font-semibold">No account</h2>
@@ -33,15 +33,15 @@ export default function NeedliaPrivacy() {
 
         <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
         <p>
-          The game is free and shows ads from Google AdMob: a banner, a full-screen ad at natural breaks such as after a level or when the game opens, and optional video ads you choose to watch for a reward. To show and measure ads and to prevent fraud, Google may collect your device&apos;s advertising ID, IP address (which gives an approximate location), and information about how the game and ads are used. In the EU, the UK and similar regions the game asks for your consent first, and you can change your choice later in the settings. You can delete your advertising ID or turn off ad personalization in your Android settings. Learn more:{" "}
+          The game is free and shows ads from Google AdMob: a banner, a full-screen ad at natural breaks such as after a level or when the game opens, and optional video ads you choose to watch for a reward. To show and measure ads and to prevent fraud, Google may collect your device&apos;s advertising ID, IP address (which gives an approximate location), and information about how the game and ads are used. In the EU, the UK and similar regions the game asks for your consent first, and you can change your choice later in the settings. You can delete your advertising ID or turn off ad personalization in your Android settings. On iPhone and iPad the game only asks for ads that are not personalized, does not ask to track you and does not use the advertising ID. Learn more:{" "}
           <a className="underline" href={googleAds}>
             {googleAds}
           </a>
         </p>
 
-        <h2 className="text-lg font-semibold">Counting how the game is used (Google Analytics for Firebase)</h2>
+        <h2 className="text-lg font-semibold">Counting how the game is used (Google Analytics for Firebase, Android only)</h2>
         <p>
-          We count simple events, such as opening the game for the first time or finishing level 3, to see whether our advertising reaches people who enjoy the game. Google processes these with an app-instance identifier, your advertising ID, device and app information, and an approximate location worked out from the IP address. We never send your name or anything you type. This is off in the EU, the UK and other places where the game must ask for consent.
+          The iPhone and iPad version does not include this. On Android we count simple events, such as opening the game for the first time or finishing level 3, to see whether our advertising reaches people who enjoy the game. Google processes these with an app-instance identifier, your advertising ID, device and app information, and an approximate location worked out from the IP address. We never send your name or anything you type. This is off in the EU, the UK and other places where the game must ask for consent.
         </p>
 
         <h2 className="text-lg font-semibold">Children</h2>
@@ -62,7 +62,7 @@ export default function NeedliaPrivacy() {
         <h2 className="text-2xl font-semibold">نيدليا (Needlia) – سياسة الخصوصية</h2>
         <p className="text-sm text-muted-foreground">آخر تحديث: ٢٤ ديسمبر ٢٠٢٦</p>
         <p>
-          «نيدليا» لعبة ألغاز على أندرويد بالعربي والإنجليزي: تسحب الخيوط عن القماش وتطلع لك الصورة المطرزة تحتها. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي تستخدمها اللعبة.
+          «نيدليا» لعبة ألغاز على أندرويد والآيفون والآيباد بالعربي والإنجليزي: تسحب الخيوط عن القماش وتطلع لك الصورة المطرزة تحتها. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي تستخدمها اللعبة.
         </p>
 
         <h3 className="text-lg font-semibold">بدون حساب</h3>
@@ -77,15 +77,15 @@ export default function NeedliaPrivacy() {
 
         <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
         <p>
-          اللعبة مجانية وتعرض إعلانات من Google AdMob: شريط إعلاني، وإعلان بملء الشاشة في الاستراحات الطبيعية مثل نهاية المرحلة أو عند فتح اللعبة، وإعلانات فيديو اختيارية تشاهدها إذا حبيت للحصول على مكافأة. لعرض الإعلانات وقياسها ومنع الاحتيال قد تجمع Google معرّف الإعلانات في جهازك وعنوان IP (الذي يدل على موقع تقريبي) ومعلومات عن استخدام اللعبة والإعلانات. في الاتحاد الأوروبي والمملكة المتحدة والمناطق المشابهة تطلب اللعبة موافقتك أولًا، وتقدر تغيّر اختيارك لاحقًا من الإعدادات. ويمكنك حذف معرّف الإعلانات أو إيقاف تخصيص الإعلانات من إعدادات أندرويد. للمزيد:{" "}
+          اللعبة مجانية وتعرض إعلانات من Google AdMob: شريط إعلاني، وإعلان بملء الشاشة في الاستراحات الطبيعية مثل نهاية المرحلة أو عند فتح اللعبة، وإعلانات فيديو اختيارية تشاهدها إذا حبيت للحصول على مكافأة. لعرض الإعلانات وقياسها ومنع الاحتيال قد تجمع Google معرّف الإعلانات في جهازك وعنوان IP (الذي يدل على موقع تقريبي) ومعلومات عن استخدام اللعبة والإعلانات. في الاتحاد الأوروبي والمملكة المتحدة والمناطق المشابهة تطلب اللعبة موافقتك أولًا، وتقدر تغيّر اختيارك لاحقًا من الإعدادات. ويمكنك حذف معرّف الإعلانات أو إيقاف تخصيص الإعلانات من إعدادات أندرويد. وعلى الآيفون والآيباد تطلب اللعبة إعلانات غير مخصصة فقط، ولا تطلب إذن التتبع ولا تستخدم معرّف الإعلانات. للمزيد:{" "}
           <a className="underline" href={googleAds} dir="ltr">
             {googleAds}
           </a>
         </p>
 
-        <h3 className="text-lg font-semibold">إحصاء استخدام اللعبة (Google Analytics for Firebase)</h3>
+        <h3 className="text-lg font-semibold">إحصاء استخدام اللعبة (Google Analytics for Firebase، أندرويد فقط)</h3>
         <p>
-          نحسب أحداث بسيطة، مثل فتح اللعبة لأول مرة أو إنهاء المرحلة الثالثة، عشان نعرف إذا إعلاناتنا توصل لناس تعجبهم اللعبة. تعالجها Google مع معرّف لنسخة التطبيق ومعرّف الإعلانات ومعلومات عن الجهاز والتطبيق وموقع تقريبي من عنوان IP. لا نرسل اسمك أو أي شي تكتبه. هذا الإحصاء متوقف في الاتحاد الأوروبي والمملكة المتحدة وأي مكان لازم تطلب فيه اللعبة الموافقة.
+          هذا الإحصاء غير موجود في نسخة الآيفون والآيباد. على أندرويد نحسب أحداث بسيطة، مثل فتح اللعبة لأول مرة أو إنهاء المرحلة الثالثة، عشان نعرف إذا إعلاناتنا توصل لناس تعجبهم اللعبة. تعالجها Google مع معرّف لنسخة التطبيق ومعرّف الإعلانات ومعلومات عن الجهاز والتطبيق وموقع تقريبي من عنوان IP. لا نرسل اسمك أو أي شي تكتبه. هذا الإحصاء متوقف في الاتحاد الأوروبي والمملكة المتحدة وأي مكان لازم تطلب فيه اللعبة الموافقة.
         </p>
 
         <h3 className="text-lg font-semibold">الأطفال</h3>
