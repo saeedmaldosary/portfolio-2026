@@ -39,7 +39,7 @@ export default function NassuhPrivacy() {
         <h2 className="text-lg font-semibold">Transcripts stay on your phone</h2>
         <p>
           The text is sent back to the app and saved only on your device, in the app&apos;s history. Our server does not
-          keep it. If you use &quot;Summarize&quot; (Nassuh Plus), the text is sent to our server once to create the
+          keep it. If you use &quot;Summarize&quot;, the text is sent to our server once to create the
           summary and is not stored there either. Our server passes it to Anthropic (Claude), our AI provider, only to
           write the summary, with Cloudflare Workers AI as a backup when Anthropic is unavailable. Anthropic processes it
           as our service provider: it does not use it to train its models and keeps it only for a limited time for
@@ -140,7 +140,7 @@ export default function NassuhPrivacy() {
 
         <h3 className="text-lg font-semibold">النصوص في جوالك فقط</h3>
         <p>
-          يرجع النص للتطبيق ويُحفظ على جهازك فقط في سجل التطبيق، ولا يحتفظ به خادمنا. إذا استخدمت «لخّص» (نصّه بلس) يُرسل
+          يرجع النص للتطبيق ويُحفظ على جهازك فقط في سجل التطبيق، ولا يحتفظ به خادمنا. إذا استخدمت «لخّص» يُرسل
           النص مرة واحدة لخادمنا لعمل الملخص ولا يُحفظ هناك أيضًا. يرسله خادمنا إلى Anthropic (Claude)، مزوّد الذكاء
           الاصطناعي عندنا، لغرض واحد هو كتابة الملخص، و Cloudflare Workers AI كبديل احتياطي إذا تعذّر Anthropic. تعالجه
           Anthropic نيابة عنّا: لا تستخدمه لتدريب نماذجها وتحتفظ به لفترة محدودة فقط لأغراض السلامة ومنع إساءة الاستخدام
