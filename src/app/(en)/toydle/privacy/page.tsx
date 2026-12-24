@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-// Privacy policy for the Android game "Toydle". Linked from the app and its Google Play listing.
+// Privacy policy for the game "Toydle" (Android, iPhone, iPad). Linked from the app and its store listings.
 export const metadata: Metadata = {
   title: "Toydle – Privacy Policy",
   description: "Privacy policy for the Toydle toy sorting game.",
@@ -18,7 +18,7 @@ export default function ToydlePrivacy() {
         <h1 className="text-2xl font-semibold">Toydle – Privacy Policy</h1>
         <p className="text-sm text-muted-foreground">Last updated: {updated}</p>
         <p>
-          Toydle is an Android game in English and Arabic for children and families: you tidy toys on the shelves of a toy shop. It is made by Saeed Mohammed Saad Aldosari. This policy explains, for parents, what data the game uses.
+          Toydle is a game for Android, iPhone and iPad in English and Arabic for children and families: you tidy toys on the shelves of a toy shop. It is made by Saeed Mohammed Saad Aldosari. This policy explains, for parents, what data the game uses.
         </p>
 
         <h2 className="text-lg font-semibold">No account, nothing collected by us</h2>
@@ -38,7 +38,7 @@ export default function ToydlePrivacy() {
 
         <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
         <p>
-          The game is free and shows ads from Google AdMob that are rated for all ages (G): a banner on some screens, an occasional full-screen ad between levels, and optional video ads. No ad is shown when the game opens. For children and teens, the game tells Google that the player is under age and asks only for ads that are not personalized. To show ads, limit how often they repeat and prevent fraud, Google may still process technical information such as the IP address (which gives an approximate location), device information and how ads are used. For adults, Google may also use the advertising ID, and in the EU, the UK and similar regions the game asks adults for consent first. Learn more:{" "}
+          The game is free and shows ads from Google AdMob that are rated for all ages (G): a banner on some screens, an occasional full-screen ad between levels, and optional video ads. No ad is shown when the game opens. For children and teens, the game tells Google that the player is under age and asks only for ads that are not personalized. To show ads, limit how often they repeat and prevent fraud, Google may still process technical information such as the IP address (which gives an approximate location), device information and how ads are used. For adults on Android, Google may also use the advertising ID. On iPhone and iPad the game only asks for ads that are not personalized, does not ask to track you and does not use the advertising ID. In the EU, the UK and similar regions the game asks adults for consent first. Learn more:{" "}
           <a className="underline" href={googleAds}>
             {googleAds}
           </a>
@@ -46,7 +46,7 @@ export default function ToydlePrivacy() {
 
         <h2 className="text-lg font-semibold">For parents</h2>
         <p>
-          The settings and the link to this page sit behind a question for grown-ups. You can delete everything the game has saved by clearing its data in your Android settings or by uninstalling it. To ask about your child&apos;s privacy, write to us at the address below.
+          The settings and the link to this page sit behind a question for grown-ups. You can delete everything the game has saved by uninstalling it, or on Android by clearing its data in the settings. To ask about your child&apos;s privacy, write to us at the address below.
         </p>
 
         <h2 className="text-lg font-semibold">Changes and contact</h2>
@@ -62,7 +62,7 @@ export default function ToydlePrivacy() {
         <h2 className="text-2xl font-semibold">تويدل (Toydle) – سياسة الخصوصية</h2>
         <p className="text-sm text-muted-foreground">آخر تحديث: ٢٤ ديسمبر ٢٠٢٦</p>
         <p>
-          «تويدل» لعبة على أندرويد بالعربي والإنجليزي للأطفال والعائلة: ترتب الألعاب على رفوف محل الألعاب. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة للأهل البيانات التي تستخدمها اللعبة.
+          «تويدل» لعبة على أندرويد والآيفون والآيباد بالعربي والإنجليزي للأطفال والعائلة: ترتب الألعاب على رفوف محل الألعاب. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة للأهل البيانات التي تستخدمها اللعبة.
         </p>
 
         <h3 className="text-lg font-semibold">بدون حساب، ولا نجمع أي بيانات</h3>
@@ -82,7 +82,7 @@ export default function ToydlePrivacy() {
 
         <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
         <p>
-          اللعبة مجانية وتعرض إعلانات من Google AdMob مصنّفة لكل الأعمار (G): شريط إعلاني في بعض الشاشات، وإعلان بملء الشاشة أحيانًا بين المراحل، وإعلانات فيديو اختيارية. ما يظهر أي إعلان عند فتح اللعبة. للأطفال والمراهقين تخبر اللعبة Google أن اللاعب صغير السن وتطلب إعلانات غير مخصصة فقط. ولعرض الإعلانات وتقليل تكرارها ومنع الاحتيال قد تعالج Google معلومات تقنية مثل عنوان IP (الذي يدل على موقع تقريبي) ومعلومات الجهاز واستخدام الإعلانات. وللبالغين قد تستخدم Google معرّف الإعلانات أيضًا، وفي الاتحاد الأوروبي والمملكة المتحدة والمناطق المشابهة تطلب اللعبة موافقة البالغين أولًا. للمزيد:{" "}
+          اللعبة مجانية وتعرض إعلانات من Google AdMob مصنّفة لكل الأعمار (G): شريط إعلاني في بعض الشاشات، وإعلان بملء الشاشة أحيانًا بين المراحل، وإعلانات فيديو اختيارية. ما يظهر أي إعلان عند فتح اللعبة. للأطفال والمراهقين تخبر اللعبة Google أن اللاعب صغير السن وتطلب إعلانات غير مخصصة فقط. ولعرض الإعلانات وتقليل تكرارها ومنع الاحتيال قد تعالج Google معلومات تقنية مثل عنوان IP (الذي يدل على موقع تقريبي) ومعلومات الجهاز واستخدام الإعلانات. وللبالغين على أندرويد قد تستخدم Google معرّف الإعلانات أيضًا. وعلى الآيفون والآيباد تطلب اللعبة إعلانات غير مخصصة فقط، ولا تطلب إذن التتبع ولا تستخدم معرّف الإعلانات. وفي الاتحاد الأوروبي والمملكة المتحدة والمناطق المشابهة تطلب اللعبة موافقة البالغين أولًا. للمزيد:{" "}
           <a className="underline" href={googleAds} dir="ltr">
             {googleAds}
           </a>
@@ -90,7 +90,7 @@ export default function ToydlePrivacy() {
 
         <h3 className="text-lg font-semibold">للأهل</h3>
         <p>
-          الإعدادات ورابط هذه الصفحة وراء سؤال للكبار. تقدر تحذف كل اللي حفظته اللعبة بمسح بياناتها من إعدادات أندرويد أو بحذفها. وللاستفسار عن خصوصية طفلك راسلنا على العنوان تحت.
+          الإعدادات ورابط هذه الصفحة وراء سؤال للكبار. تقدر تحذف كل اللي حفظته اللعبة بحذفها، أو على أندرويد بمسح بياناتها من الإعدادات. وللاستفسار عن خصوصية طفلك راسلنا على العنوان تحت.
         </p>
 
         <h3 className="text-lg font-semibold">التعديلات والتواصل</h3>
