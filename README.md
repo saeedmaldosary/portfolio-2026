@@ -23,6 +23,9 @@ npm run build      # static export in out/
 - Voice-note app pages in ten languages, `/nassuh/<lang>/`: texts in `src/lib/voice-app.ts`, page in
   `src/components/site/voice-app-page.tsx`, pictures in `public/nassuh/<lang>/`. The facts come from the app's store texts
   (`store/listing.md` and `store/listing-languages.md` in the nassuh-app repo): change both together
+- Quran revision app pages in eight languages, `/quran-revision/<lang>/`: texts in `src/lib/quran-app.ts`, page in
+  `src/components/site/quran-app-page.tsx`, pictures in `public/quran-revision/<lang>/`. The facts come from the app itself
+  (`src/lib/review.ts`, `src/lib/i18n*.ts` and `store/listing-languages.md` in the murajaah-app repo): change both together
 - Page metadata, link-preview tags and structured data: `root-shell.tsx`
 - Static files in `public/`: `favicon.svg`, the link-preview cards `og-en.jpg` / `og-ar.jpg`
   (shown when the link is shared; regenerate them if the name, title or photo changes), `robots.txt`, `sitemap.xml`
