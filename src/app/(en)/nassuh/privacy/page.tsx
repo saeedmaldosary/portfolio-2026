@@ -54,8 +54,10 @@ export default function NassuhPrivacy() {
         <h2 className="text-lg font-semibold">No account; a random install ID</h2>
         <p>
           There is no account or sign-up. To apply the free daily limit, the app creates a random ID for this install
-          (it is not your advertising ID, phone number or name). Our server keeps that ID with a count of how many notes
-          were used each day; daily counts are deleted after about a week.
+          (it is not your advertising ID, phone number or name). Our server keeps that ID with a count of how many
+          notes were used each day; daily counts are deleted after about a week. For up to about 8 days after you
+          first use the app, our server also keeps with this ID whether you have had your first text and have used
+          your one long first note (over 3 minutes); then this is deleted automatically.
         </p>
         <p>
           Our server also uses a scrambled form (hash) of your internet (IP) address to limit how many requests come
@@ -162,9 +164,10 @@ export default function NassuhPrivacy() {
 
         <h3 className="text-lg font-semibold">بدون حساب، مع رقم عشوائي للتثبيت</h3>
         <p>
-          لا يوجد حساب ولا تسجيل. لتطبيق الحد اليومي المجاني ينشئ التطبيق رقمًا عشوائيًا لهذا التثبيت (ليس معرّف الإعلانات
-          ولا رقم جوالك ولا اسمك)، ويحفظ خادمنا هذا الرقم مع عدد الفويسات المستخدمة كل يوم، وتُحذف أعداد الأيام بعد أسبوع
-          تقريبًا.
+          لا يوجد حساب ولا تسجيل. لتطبيق الحد اليومي المجاني ينشئ التطبيق رقمًا عشوائيًا لهذا التثبيت (ليس معرّف
+          الإعلانات ولا رقم جوالك ولا اسمك)، ويحفظ خادمنا هذا الرقم مع عدد الفويسات المستخدمة كل يوم، وتُحذف أعداد
+          الأيام بعد أسبوع تقريبًا. ولمدة تصل إلى ٨ أيام تقريبًا من أول استخدام للتطبيق، يحفظ خادمنا مع هذا الرقم
+          أيضًا هل وصلك أول نص، وهل استخدمت فويسك الأول الطويل (أكثر من ٣ دقائق)، ثم يُحذف ذلك تلقائيًا.
         </p>
         <p>
           ويستخدم خادمنا أيضًا بصمة رقمية (hash) من عنوان الإنترنت (IP) ليحدّ من عدد الطلبات من العنوان الواحد، ومن
