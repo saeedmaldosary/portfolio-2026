@@ -1241,6 +1241,646 @@ export const voicePages = {
     languagesTitle: "다른 언어로 보기",
     madeBy: "만든 사람: Saeed Aldosary",
   },
+
+  nl: {
+    hreflang: "nl",
+    ogLocale: "nl_NL",
+    langName: "Nederlands",
+    appName: "Spraakberichten naar tekst",
+    title: "Spraakbericht omzetten naar tekst: zo doe je dat",
+    description: "WhatsApp zet op Android geen Nederlandse spraakberichten om naar tekst. Lees welke manieren er wel zijn, wat ze kunnen en waar de grenzen liggen.",
+    h1: "Spraakbericht omzetten naar tekst",
+    lead: "WhatsApp kan spraakberichten zelf omzetten naar tekst, maar op Android niet in het Nederlands. Je kunt de knop in Telegram proberen, of het bericht delen met een app zoals deze en het daarna gewoon lezen.",
+    install: "Downloaden via Google Play",
+    installNote: "Voor Android. Elke dag gratis te gebruiken, met advertenties.",
+    example: {
+      label: "Voorbeeld",
+      time: "0:18",
+      text: "Hoi, ik ben net geland, de vlucht had wat vertraging. Kun je me rond acht uur ophalen bij uitgang B? Als het niet lukt, geen probleem, dan pak ik een taxi. O ja, vrijdag eten we met z’n allen bij mama.",
+    },
+    waysTitle: "Zes manieren om een spraakbericht te lezen",
+    waysIntro: "Kijk eerst wat je telefoon al kan. Misschien heb je daar genoeg aan.",
+    ways: [
+      {
+        name: "WhatsApp: op Android niet in het Nederlands",
+        text: "Bij Instellingen > Chats staat ‘Transcripten van spraakberichten’. Op Android noemt WhatsApp daarvoor alleen Engels, Portugees, Spaans en Russisch. Krijg je berichten in een van die talen? Zet de functie dan aan en kies de taal. Houd daarna het spraakbericht ingedrukt, tik op de drie puntjes en kies ‘Transcriberen’. De tekst wordt op je telefoon zelf gemaakt.",
+      },
+      {
+        name: "Telegram: een paar per week gratis",
+        text: "Tik bij het spraakbericht op →A. Volgens Telegram kan iedereen 2 berichten per week gratis omzetten. Onbeperkt kan het met Telegram Premium. Welke talen werken, staat er niet bij, dus probeer het gewoon uit.",
+      },
+      {
+        name: "Google Berichten",
+        text: "Open de chat en tik boven aan het spraakbericht op ‘Transcript bekijken’. Zie je dat niet? Kijk dan in de instellingen voor Berichten bij ‘Transcriptie van spraakberichten’. Voor welke talen het werkt, vermeldt Google op die hulppagina niet.",
+      },
+      {
+        name: "Live ondertiteling: niet voor Nederlands",
+        text: "Pixel-telefoons en sommige andere Android-telefoons kunnen spraak op het scherm meeschrijven terwijl je het geluid afspeelt, in veel apps. Nederlands zit er niet bij. Engels wel, en vanaf de Pixel 4 ook Duits, Frans en Spaans. Je moet het bericht wel helemaal afspelen, en de tekst wordt niet bewaard.",
+      },
+      {
+        name: "Vragen of de ander wil dicteren",
+        text: "De meeste toetsenborden op telefoons hebben een microfoontoets die meeschrijft terwijl je praat. Wie liever praat dan typt, kan zo zijn bericht dicteren, en jij krijgt gewone tekst.",
+      },
+      {
+        name: "Een transcriptie-app",
+        text: "Handig als je spraakberichten in het Nederlands krijgt, of als je de tekst wilt kopiëren en bewaren. Hoe het met onze app werkt, lees je hieronder.",
+      },
+    ],
+    sourcesTitle: "Gecontroleerd op 25 december 2026 op de hulppagina’s van",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google Berichten", url: "https://support.google.com/messages/answer/6080324?hl=nl" },
+      { name: "Live ondertiteling", url: "https://support.google.com/accessibility/android/answer/9350862?hl=nl" },
+    ],
+    independent: "Zulke functies veranderen en zijn niet op elke telefoon hetzelfde. Onze app is onafhankelijk: geen van de genoemde bedrijven maakt hem of beveelt hem aan.",
+    stepsTitle: "Met deze app in drie stappen",
+    steps: [
+      "Houd het spraakbericht in je chat-app ingedrukt",
+      "Tik op ‘Delen’",
+      "Kies ‘Spraak in tekst’ en de tekst verschijnt",
+    ],
+    stepsMore: "Je kunt ook een audiobestand op je telefoon kiezen, of in de app zelf opnemen.",
+    stepsAlt: "Beginscherm van de app met de drie stappen om een spraakbericht uit een chat om te zetten",
+    doesTitle: "Wat de app doet",
+    does: [
+      "Spraak naar tekst in het Nederlands, Engels, Duits, Frans, Spaans, Hindi, Urdu, Turks, Arabisch en meer. De taal wordt automatisch herkend.",
+      "Arabische dialecten, opgeschreven zoals ze worden gesproken.",
+      "Gangbare audioformaten: opus, ogg, m4a, mp3, aac en wav.",
+      "Kopieer of deel de tekst met één tik.",
+      "Je recente teksten, opgeslagen op je telefoon.",
+    ],
+    freeTitle: "Wat gratis is",
+    free: [
+      "5 spraakberichten per dag, elk tot 3 minuten",
+      "5 extra als je een advertentie bekijkt, tot twee keer per dag",
+      "De gratis app toont advertenties",
+    ],
+    plusTitle: "Wat betaald is: Plus",
+    plus: [
+      "Onbeperkt spraakberichten (er geldt een dagelijkse fair-use-limiet)",
+      "Spraakberichten tot 15 minuten",
+      "Samenvatten: het belangrijkste van een bericht in een paar punten",
+      "Geen advertenties",
+    ],
+    plusPay:
+      "Kies een 30-dagenpas waarvoor je eenmalig betaalt, of een maand- of jaarabonnement. Je ziet de prijs in je eigen valuta voordat je koopt.",
+    plusAlt: "Een spraakbericht als tekst, met daaronder het belangrijkste in een paar punten",
+    privacyTitle: "Je privacy",
+    privacy: [
+      "De audio gaat via een versleutelde verbinding naar onze server. Die geeft de audio alleen door aan onze diensten voor spraakherkenning om er tekst van te maken: ElevenLabs, met Cloudflare als reserve. We slaan de audio nooit op, en onze server bewaart ook de tekst niet.",
+      "Als je op ‘Samenvatten’ tikt, geeft onze server de tekst alleen voor de samenvatting door aan Anthropic, met Cloudflare als reserve.",
+      "Je teksten staan op je telefoon en je kunt ze altijd verwijderen.",
+      "Geen account en geen registratie.",
+    ],
+    privacyLink: "Lees het privacybeleid (Engels)",
+    faqTitle: "Vragen en antwoorden",
+    faq: [
+      {
+        q: "Werkt het met mijn chat-app?",
+        a: "Ja, als je spraakberichten vanuit je chat-app kunt delen. Kun je ze daar alleen opslaan? Kies dan het opgeslagen bestand in de app.",
+      },
+      {
+        q: "Kan ik ook een audiobestand omzetten naar tekst?",
+        a: "Ja. Tik in de app op ‘Kies audio’ en kies een opname van je telefoon, tot 25 MB. Voor de lengte gelden dezelfde grenzen als voor spraakberichten.",
+      },
+      {
+        q: "Kan het ook met lange spraakberichten?",
+        a: "Gratis tot 3 minuten per bericht, met Plus tot 15 minuten.",
+      },
+      {
+        q: "Hoe goed klopt de tekst?",
+        a: "Dat hangt af van hoe duidelijk de audio is. Controleer de tekst voordat je er bij iets belangrijks op vertrouwt.",
+      },
+      {
+        q: "Werkt de app zonder internet?",
+        a: "Nee. Om audio om te zetten naar tekst is internet nodig.",
+      },
+      {
+        q: "Moet ik iets opzeggen?",
+        a: "De 30-dagenpas niet, die stopt vanzelf. Abonnementen worden automatisch verlengd tot je ze opzegt in je Google Play-account. Dat kan altijd.",
+      },
+      {
+        q: "Kan dit ook op een iPhone?",
+        a: "Onze app is er alleen voor Android. Op een iPhone met iOS 17 of nieuwer kan WhatsApp spraakberichten zelf omzetten, ook in het Nederlands.",
+      },
+    ],
+    closing: "Lees je spraakberichten gewoon",
+    languagesTitle: "Deze pagina in andere talen",
+    madeBy: "Gemaakt door Saeed Aldosary",
+  },
+
+  sv: {
+    hreflang: "sv",
+    ogLocale: "sv_SE",
+    langName: "Svenska",
+    appName: "Röstmeddelande till text",
+    title: "Röstmeddelande till text: så gör du",
+    description: "WhatsApp gör inte om svenska röstmeddelanden till text på Android. Här är sätten som finns i stället, vad de klarar och var gränserna går.",
+    h1: "Så gör du om ett röstmeddelande till text",
+    lead: "WhatsApp kan själv göra om röstmeddelanden till text, men på Android inte på svenska. Du kan prova knappen i Telegram, eller dela meddelandet med en app som den här och läsa det i stället.",
+    install: "Ladda ned på Google Play",
+    installNote: "För Android. Gratis att använda varje dag, med annonser.",
+    example: {
+      label: "Exempel",
+      time: "0:18",
+      text: "Hej! Jag har precis landat, planet var lite försenat. Kan du hämta mig vid åttatiden, vid utgång B? Om det inte går är det lugnt, då tar jag en taxi. Just det, på fredag äter vi middag hemma hos mamma.",
+    },
+    waysTitle: "Sex sätt att läsa ett röstmeddelande",
+    waysIntro: "Börja med det som redan finns i telefonen. Det kanske räcker.",
+    ways: [
+      {
+        name: "WhatsApp: inte på svenska på Android",
+        text: "Du slår på funktionen i WhatsApps inställningar, under chattar. På Android anger WhatsApp bara engelska, portugisiska, spanska och ryska. Får du meddelanden på något av de språken är den värd att slå på: välj språk, håll ned röstmeddelandet, tryck på de tre punkterna och välj att transkribera det. Texten skapas i din telefon.",
+      },
+      {
+        name: "Telegram: ett par i veckan gratis",
+        text: "Tryck på →A vid röstmeddelandet. Enligt Telegram kan alla göra om 2 meddelanden i veckan gratis. För obegränsad användning krävs Telegram Premium. Vilka språk som fungerar står inte där, så prova dig fram.",
+      },
+      {
+        name: "Google Messages",
+        text: "Öppna chatten och tryck på ”Visa transkription” högst upp i röstmeddelandet. Om det inte finns där tittar du i inställningarna för Messages, under ”Transkription av röstmeddelanden”. Google skriver inte på hjälpsidan vilka språk det gäller.",
+      },
+      {
+        name: "Live Caption: inte för svenska",
+        text: "Pixel-telefoner och vissa andra Android-telefoner kan visa det som sägs som text på skärmen medan ljudet spelas upp, i många appar. Svenska ingår inte. Engelska gör det, och från Pixel 4 även tyska, franska och spanska. Du måste dock spela upp hela meddelandet, och texten sparas inte.",
+      },
+      {
+        name: "Be avsändaren att diktera",
+        text: "De flesta mobiltangentbord har en mikrofonknapp som skriver det man säger. Den som hellre pratar än skriver kan diktera sitt meddelande, och du får vanlig text.",
+      },
+      {
+        name: "En app för transkribering",
+        text: "Bra när röstmeddelandena är på svenska, eller när du vill kunna kopiera och spara texten. Hur det går till med vår app läser du här nedanför.",
+      },
+    ],
+    sourcesTitle: "Kontrollerat den 25 december 2026 på hjälpsidorna hos",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google Messages", url: "https://support.google.com/messages/answer/6080324?hl=sv" },
+      { name: "Live Caption", url: "https://support.google.com/accessibility/android/answer/9350862?hl=sv" },
+    ],
+    independent: "Sådana här funktioner ändras och skiljer sig mellan telefoner. Vår app är fristående: inget av företagen som nämns här står bakom den eller rekommenderar den.",
+    stepsTitle: "Med den här appen i tre steg",
+    steps: [
+      "Håll ned röstmeddelandet i din chattapp",
+      "Tryck på ”Dela”",
+      "Välj ”Röst till text”, så visas texten",
+    ],
+    stepsMore: "Du kan också välja en ljudfil på telefonen eller spela in direkt i appen.",
+    stepsAlt: "Appens startsida med de tre stegen för att göra om ett röstmeddelande från en chatt till text",
+    doesTitle: "Det här gör appen",
+    does: [
+      "Tal till text på svenska, engelska, tyska, franska, spanska, hindi, urdu, turkiska, arabiska och fler språk. Språket känns igen automatiskt.",
+      "Arabiska dialekter, skrivna så som de talas.",
+      "Vanliga ljudformat: opus, ogg, m4a, mp3, aac och wav.",
+      "Kopiera eller dela texten med ett tryck.",
+      "Dina senaste texter, sparade på telefonen.",
+    ],
+    freeTitle: "Det här är gratis",
+    free: [
+      "5 röstmeddelanden om dagen, upp till 3 minuter vardera",
+      "5 till om du ser en annons, högst två gånger om dagen",
+      "Gratisversionen visar annonser",
+    ],
+    plusTitle: "Det här kostar: Plus",
+    plus: [
+      "Obegränsat med röstmeddelanden (en daglig gräns för skälig användning gäller)",
+      "Röstmeddelanden på upp till 15 minuter",
+      "Sammanfatta: det viktigaste i ett meddelande i några få punkter",
+      "Inga annonser",
+    ],
+    plusPay:
+      "Välj ett 30-dagarspaket med engångsbetalning, eller prenumerera per månad eller år. Du ser priset i din egen valuta innan du köper.",
+    plusAlt: "Ett röstmeddelande som text, med det viktigaste i några punkter under",
+    privacyTitle: "Din integritet",
+    privacy: [
+      "Ljudet skickas via en krypterad anslutning till vår server. Den skickar det vidare till våra leverantörer av taligenkänning, bara för att få fram texten: ElevenLabs, med Cloudflare som reserv. Vi lagrar aldrig ljudet, och vår server sparar inte heller texten.",
+      "Om du trycker på ”Sammanfatta” skickar vår server texten vidare till Anthropic, med Cloudflare som reserv, bara för att skriva sammanfattningen.",
+      "Dina texter sparas på telefonen och du kan radera dem när du vill.",
+      "Inget konto och ingen registrering.",
+    ],
+    privacyLink: "Läs integritetspolicyn (på engelska)",
+    faqTitle: "Frågor och svar",
+    faq: [
+      {
+        q: "Fungerar det med min chattapp?",
+        a: "Ja, om du kan dela röstmeddelanden från din chattapp. Om du bara kan spara dem där väljer du den sparade filen i appen.",
+      },
+      {
+        q: "Kan jag göra om en ljudfil till text?",
+        a: "Ja. Tryck på ”Välj ljud” i appen och välj en inspelning på telefonen, upp till 25 MB. För längden gäller samma gränser som för röstmeddelanden.",
+      },
+      {
+        q: "Går det med långa röstmeddelanden?",
+        a: "Gratis upp till 3 minuter per meddelande, och upp till 15 minuter med Plus.",
+      },
+      {
+        q: "Hur väl stämmer texten?",
+        a: "Det beror på hur tydligt ljudet är. Kontrollera texten innan du använder den till något viktigt.",
+      },
+      {
+        q: "Fungerar appen utan internet?",
+        a: "Nej. Det behövs internet för att göra om ljudet till text.",
+      },
+      {
+        q: "Måste jag säga upp något?",
+        a: "Inte 30-dagarspaketet, det upphör av sig självt. Prenumerationer förnyas automatiskt tills du säger upp dem i ditt Google Play-konto, och det kan du göra när du vill.",
+      },
+      {
+        q: "Går det på iPhone?",
+        a: "Vår app finns bara för Android. På en iPhone med iOS 17 eller senare kan WhatsApp själv göra om röstmeddelanden till text, även på svenska.",
+      },
+    ],
+    closing: "Läs dina röstmeddelanden i stället",
+    languagesTitle: "Den här sidan på andra språk",
+    madeBy: "Skapad av Saeed Aldosary",
+  },
+
+  da: {
+    hreflang: "da",
+    ogLocale: "da_DK",
+    langName: "Dansk",
+    appName: "Talebesked til tekst",
+    title: "Lyd til tekst: sådan laver du en talebesked om til tekst",
+    description: "WhatsApp laver ikke danske talebeskeder om til tekst på Android. Se, hvilke muligheder du har i stedet, hvad de kan, og hvor grænserne går.",
+    h1: "Sådan laver du en talebesked om til tekst",
+    lead: "WhatsApp kan selv lave talebeskeder om til tekst, men på Android ikke på dansk. Du kan prøve knappen i Telegram, eller du kan dele talebeskeden med en app som denne og læse den i stedet. Det virker også med lydfiler.",
+    install: "Hent på Google Play",
+    installNote: "Til Android. Gratis at bruge hver dag, med reklamer.",
+    example: {
+      label: "Eksempel",
+      time: "0:18",
+      text: "Hej! Jeg er lige landet, flyet var lidt forsinket. Kan du hente mig ved ottetiden ved udgang B? Hvis ikke, er det helt fint, så tager jeg en taxa. Nå ja, og på fredag spiser vi alle sammen hos mor.",
+    },
+    waysTitle: "Seks måder at læse en talebesked på",
+    waysIntro: "Start med det, din telefon allerede kan. Måske er det nok.",
+    ways: [
+      {
+        name: "WhatsApp: ikke på dansk på Android",
+        text: "Du slår funktionen til i WhatsApps indstillinger under chats. På Android nævner WhatsApp kun engelsk, portugisisk, spansk og russisk. Får du beskeder på et af de sprog, er den værd at slå til: Vælg sprog, hold fingeren på talebeskeden, tryk på de tre prikker, og vælg at transskribere den. Teksten bliver lavet på din telefon.",
+      },
+      {
+        name: "Telegram: et par gratis om ugen",
+        text: "Tryk på →A ved talebeskeden. Ifølge Telegram kan alle lave 2 beskeder om ugen om til tekst gratis. Ubegrænset brug kræver Telegram Premium. Der står ikke, hvilke sprog der virker, så prøv dig frem.",
+      },
+      {
+        name: "Google Beskeder",
+        text: "Åbn chatten, og tryk på ”Se transskription” øverst i talebeskeden. Er den der ikke, så kig i indstillingerne for Beskeder under ”Transskription af talebesked”. Google skriver ikke på hjælpesiden, hvilke sprog det gælder.",
+      },
+      {
+        name: "Livetekstning: ikke til dansk",
+        text: "Pixel-telefoner og nogle andre Android-telefoner kan vise det, der bliver sagt, som tekst på skærmen, mens lyden afspilles, i mange apps. Dansk er ikke blandt sprogene, men det er engelsk og fra Pixel 4 også tysk, fransk og spansk. Du skal dog afspille hele beskeden, og teksten bliver ikke gemt.",
+      },
+      {
+        name: "Bed afsenderen om at diktere",
+        text: "De fleste tastaturer på telefoner har en mikrofonknap, der skriver det, man siger. Den, der hellere vil tale end skrive, kan diktere sin besked, og du får almindelig tekst.",
+      },
+      {
+        name: "En app til transskribering",
+        text: "God, når talebeskederne er på dansk, eller når du vil kunne kopiere og gemme teksten. Hvordan det foregår med vores app, kan du læse herunder.",
+      },
+    ],
+    sourcesTitle: "Tjekket den 25. december 2026 på hjælpesiderne hos",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google Beskeder", url: "https://support.google.com/messages/answer/6080324?hl=da" },
+      { name: "Livetekstning", url: "https://support.google.com/accessibility/android/answer/9350862?hl=da" },
+    ],
+    independent: "Den slags funktioner ændrer sig og er ikke ens på alle telefoner. Vores app er uafhængig: Ingen af de nævnte virksomheder står bag den eller anbefaler den.",
+    stepsTitle: "Med denne app i tre trin",
+    steps: [
+      "Hold fingeren på talebeskeden i din chatapp",
+      "Tryk på ”Del”",
+      "Vælg ”Lyd til tekst”, og så kommer teksten",
+    ],
+    stepsMore: "Du kan også vælge en lydfil på din telefon eller optage direkte i appen.",
+    stepsAlt: "Appens startskærm med de tre trin til at lave en talebesked fra en chat om til tekst",
+    doesTitle: "Det kan appen",
+    does: [
+      "Tale til tekst på dansk, engelsk, tysk, fransk, spansk, hindi, urdu, tyrkisk, arabisk og flere sprog. Sproget genkendes automatisk.",
+      "Arabiske dialekter, skrevet, som de tales.",
+      "Almindelige lydformater: opus, ogg, m4a, mp3, aac og wav.",
+      "Kopiér eller del teksten med ét tryk.",
+      "Dine seneste tekster, gemt på din telefon.",
+    ],
+    freeTitle: "Det er gratis",
+    free: [
+      "5 talebeskeder om dagen, hver på op til 3 minutter",
+      "5 mere, hvis du ser en reklame, op til to gange om dagen",
+      "Gratisversionen viser reklamer",
+    ],
+    plusTitle: "Det koster penge: Plus",
+    plus: [
+      "Ubegrænset antal talebeskeder (der er en daglig grænse for rimelig brug)",
+      "Talebeskeder på op til 15 minutter",
+      "Opsummer: det vigtigste i en besked i få punkter",
+      "Ingen reklamer",
+    ],
+    plusPay:
+      "Vælg en 30-dages pakke med engangsbetaling, eller tegn et måneds- eller årsabonnement. Du ser prisen i din egen valuta, før du køber.",
+    plusAlt: "En talebesked som tekst med det vigtigste i få punkter nedenunder",
+    privacyTitle: "Dit privatliv",
+    privacy: [
+      "Lyden sendes via en krypteret forbindelse til vores server. Den sender kun lyden videre til vores leverandører af talegenkendelse for at få teksten: ElevenLabs, med Cloudflare som reserve. Vi gemmer aldrig lyden, og vores server gemmer heller ikke teksten.",
+      "Hvis du trykker på ”Opsummer”, sender vores server teksten videre til Anthropic, med Cloudflare som reserve, kun for at skrive opsummeringen.",
+      "Dine tekster ligger på din telefon, og du kan altid slette dem.",
+      "Ingen konto og ingen tilmelding.",
+    ],
+    privacyLink: "Læs privatlivspolitikken (på engelsk)",
+    faqTitle: "Spørgsmål og svar",
+    faq: [
+      {
+        q: "Virker det med min chatapp?",
+        a: "Ja, hvis du kan dele talebeskeder fra din chatapp. Hvis du kun kan gemme dem der, så vælg den gemte fil i appen.",
+      },
+      {
+        q: "Kan jeg lave en lydfil om til tekst?",
+        a: "Ja. Tryk på ”Vælg lyd” i appen, og vælg en optagelse på din telefon på op til 25 MB. For længden gælder de samme grænser som for talebeskeder.",
+      },
+      {
+        q: "Kan den klare lange talebeskeder?",
+        a: "Gratis op til 3 minutter pr. besked og op til 15 minutter med Plus.",
+      },
+      {
+        q: "Hvor præcis er teksten?",
+        a: "Det afhænger af, hvor tydelig lyden er. Tjek teksten, før du bruger den til noget vigtigt.",
+      },
+      {
+        q: "Virker appen uden internet?",
+        a: "Nej. Det kræver internet at lave lyd om til tekst.",
+      },
+      {
+        q: "Skal jeg opsige noget?",
+        a: "Ikke 30-dages pakken, den slutter af sig selv. Abonnementer fornyes automatisk, indtil du opsiger dem på din Google Play-konto, og det kan du altid gøre.",
+      },
+      {
+        q: "Kan man gøre det på iPhone?",
+        a: "Vores app findes kun til Android. På en iPhone med iOS 17 eller nyere kan WhatsApp selv lave talebeskeder om til tekst, også på dansk.",
+      },
+    ],
+    closing: "Læs dine talebeskeder i stedet",
+    languagesTitle: "Denne side på andre sprog",
+    madeBy: "Lavet af Saeed Aldosary",
+  },
+
+  no: {
+    hreflang: "no",
+    ogLocale: "nb_NO",
+    langName: "Norsk",
+    appName: "Lyd til tekst: talemeldinger",
+    title: "Lyd til tekst: slik gjør du om en talemelding til tekst",
+    description: "WhatsApp gjør ikke om norske talemeldinger til tekst på Android. Se hvilke muligheter du har i stedet, hva de kan, og hvor grensene går.",
+    h1: "Slik gjør du om en talemelding til tekst",
+    lead: "WhatsApp kan selv gjøre om talemeldinger til tekst, men på Android ikke på norsk. Du kan prøve knappen i Telegram, eller dele talemeldingen med en app som denne og lese den i stedet. Det fungerer også med lydfiler.",
+    install: "Last ned på Google Play",
+    installNote: "For Android. Gratis å bruke hver dag, med annonser.",
+    example: {
+      label: "Eksempel",
+      time: "0:18",
+      text: "Hei! Jeg har akkurat landet, flyet var litt forsinket. Kan du hente meg rundt åtte, ved utgang B? Hvis det ikke passer, går det helt fint, da tar jeg en taxi. Å ja, på fredag spiser vi middag hos mamma.",
+    },
+    waysTitle: "Seks måter å lese en talemelding på",
+    waysIntro: "Begynn med det telefonen din allerede kan. Kanskje det er nok.",
+    ways: [
+      {
+        name: "WhatsApp: ikke på norsk på Android",
+        text: "Du slår på funksjonen i innstillingene i WhatsApp, under chatter. På Android oppgir WhatsApp bare engelsk, portugisisk, spansk og russisk. Får du meldinger på et av de språkene, er den verdt å slå på: Velg språk, hold inne talemeldingen, trykk på de tre prikkene og velg å transkribere den. Teksten lages på telefonen din.",
+      },
+      {
+        name: "Telegram: et par gratis i uken",
+        text: "Trykk på →A ved talemeldingen. Ifølge Telegram kan alle gjøre om 2 meldinger i uken til tekst gratis. Ubegrenset bruk krever Telegram Premium. Det står ikke hvilke språk som fungerer, så prøv deg frem.",
+      },
+      {
+        name: "Google Meldinger",
+        text: "Åpne chatten og trykk på «Se transkripsjonen» øverst i talemeldingen. Finner du det ikke, kan du se i innstillingene for Meldinger under «Transkripsjon av talemeldinger». Google skriver ikke på hjelpesiden hvilke språk det gjelder.",
+      },
+      {
+        name: "Direkteteksting: ikke for norsk",
+        text: "Pixel-telefoner og noen andre Android-telefoner kan vise det som blir sagt, som tekst på skjermen mens lyden spilles av, i mange apper. Norsk er ikke blant språkene, men det er engelsk og fra Pixel 4 også fransk og spansk. Du må riktignok spille av hele meldingen, og teksten blir ikke lagret.",
+      },
+      {
+        name: "Be avsenderen om å diktere",
+        text: "De fleste mobiltastaturer har en mikrofonknapp som skriver det man sier. Den som heller vil snakke enn skrive, kan diktere meldingen sin, og du får vanlig tekst.",
+      },
+      {
+        name: "En app for transkribering",
+        text: "Nyttig når talemeldingene er på norsk, eller når du vil kunne kopiere og ta vare på teksten. Hvordan det gjøres med appen vår, kan du lese nedenfor.",
+      },
+    ],
+    sourcesTitle: "Sjekket 25. desember 2026 på hjelpesidene hos",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google Meldinger", url: "https://support.google.com/messages/answer/6080324?hl=no" },
+      { name: "Direkteteksting", url: "https://support.google.com/accessibility/android/answer/9350862?hl=no" },
+    ],
+    independent: "Slike funksjoner endrer seg og er ikke like på alle telefoner. Appen vår er uavhengig: Ingen av selskapene som er nevnt her, står bak den eller anbefaler den.",
+    stepsTitle: "Med denne appen i tre trinn",
+    steps: [
+      "Hold inne talemeldingen i chatteappen din",
+      "Trykk på «Del»",
+      "Velg «Lyd til tekst», så kommer teksten",
+    ],
+    stepsMore: "Du kan også velge en lydfil på telefonen eller ta opp direkte i appen.",
+    stepsAlt: "Startskjermen i appen med de tre trinnene for å gjøre om en talemelding fra en chat til tekst",
+    doesTitle: "Dette gjør appen",
+    does: [
+      "Tale til tekst på norsk, engelsk, tysk, fransk, spansk, hindi, urdu, tyrkisk, arabisk og flere språk. Språket gjenkjennes automatisk.",
+      "Arabiske dialekter, skrevet slik de snakkes.",
+      "Vanlige lydformater: opus, ogg, m4a, mp3, aac og wav.",
+      "Kopier eller del teksten med ett trykk.",
+      "De siste tekstene dine, lagret på telefonen.",
+    ],
+    freeTitle: "Dette er gratis",
+    free: [
+      "5 talemeldinger om dagen, hver på opptil 3 minutter",
+      "5 til hvis du ser en annonse, opptil to ganger om dagen",
+      "Gratisversjonen viser annonser",
+    ],
+    plusTitle: "Dette koster penger: Plus",
+    plus: [
+      "Ubegrenset antall talemeldinger (det er en daglig grense for rimelig bruk)",
+      "Talemeldinger på opptil 15 minutter",
+      "Oppsummer: det viktigste i en melding i noen få punkter",
+      "Ingen annonser",
+    ],
+    plusPay:
+      "Velg en 30-dagerspakke med engangsbetaling, eller abonner per måned eller år. Du ser prisen i din egen valuta før du kjøper.",
+    plusAlt: "En talemelding som tekst, med det viktigste i noen få punkter under",
+    privacyTitle: "Personvernet ditt",
+    privacy: [
+      "Lyden sendes over en kryptert forbindelse til serveren vår. Den sender bare lyden videre til våre leverandører av talegjenkjenning for å få teksten: ElevenLabs, med Cloudflare som reserve. Vi lagrer aldri lyden, og serveren vår lagrer heller ikke teksten.",
+      "Hvis du trykker på «Oppsummer», sender serveren vår teksten videre til Anthropic, med Cloudflare som reserve, bare for å skrive oppsummeringen.",
+      "Tekstene ligger på telefonen din, og du kan slette dem når som helst.",
+      "Ingen konto og ingen registrering.",
+    ],
+    privacyLink: "Les personvernerklæringen (på engelsk)",
+    faqTitle: "Spørsmål og svar",
+    faq: [
+      {
+        q: "Fungerer det med chatteappen min?",
+        a: "Ja, hvis du kan dele talemeldinger fra chatteappen din. Hvis du bare kan lagre dem der, velger du den lagrede filen i appen.",
+      },
+      {
+        q: "Kan jeg gjøre om en lydfil til tekst?",
+        a: "Ja. Trykk på «Velg lyd» i appen og velg et opptak på telefonen, på opptil 25 MB. For lengden gjelder de samme grensene som for talemeldinger.",
+      },
+      {
+        q: "Fungerer det med lange talemeldinger?",
+        a: "Gratis opptil 3 minutter per melding, og opptil 15 minutter med Plus.",
+      },
+      {
+        q: "Hvor nøyaktig er teksten?",
+        a: "Det avhenger av hvor tydelig lyden er. Sjekk teksten før du bruker den til noe viktig.",
+      },
+      {
+        q: "Fungerer appen uten internett?",
+        a: "Nei. Appen trenger internett for å gjøre om lyd til tekst.",
+      },
+      {
+        q: "Må jeg si opp noe?",
+        a: "Ikke 30-dagerspakken, den slutter av seg selv. Abonnementer fornyes automatisk til du sier dem opp i Google Play-kontoen din, og det kan du gjøre når som helst.",
+      },
+      {
+        q: "Kan jeg gjøre det på iPhone?",
+        a: "Appen vår finnes bare for Android. På en iPhone med iOS 17 eller nyere kan WhatsApp selv gjøre om talemeldinger til tekst, også på norsk.",
+      },
+    ],
+    closing: "Les talemeldingene dine i stedet",
+    languagesTitle: "Denne siden på andre språk",
+    madeBy: "Laget av Saeed Aldosary",
+  },
+
+  pl: {
+    hreflang: "pl",
+    ogLocale: "pl_PL",
+    langName: "Polski",
+    appName: "Wiadomość głosowa na tekst",
+    title: "Wiadomość głosowa na tekst: jak ją zamienić?",
+    description: "WhatsApp na Androidzie nie zamienia polskich głosówek na tekst. Sprawdź, jakie są inne sposoby, co potrafią i gdzie mają ograniczenia.",
+    h1: "Jak zamienić wiadomość głosową na tekst",
+    lead: "WhatsApp potrafi sam zamieniać wiadomości głosowe na tekst, ale na Androidzie nie po polsku. Możesz użyć napisów na żywo, jeśli Twój telefon ma je po polsku, wypróbować przycisk w Telegramie albo udostępnić głosówkę takiej aplikacji jak ta i po prostu ją przeczytać.",
+    install: "Pobierz z Google Play",
+    installNote: "Na Androida. Codziennie za darmo, z reklamami.",
+    example: {
+      label: "Przykład",
+      time: "0:18",
+      text: "Hej, samolot właśnie wylądował, lot był trochę opóźniony. Możesz mnie odebrać około ósmej przy wyjściu B? Jak nie dasz rady, to nic, wezmę taksówkę. Aha, w piątek wszyscy jemy kolację u mamy.",
+    },
+    waysTitle: "Sześć sposobów, żeby przeczytać głosówkę",
+    waysIntro: "Zacznij od tego, co telefon już potrafi. Może to wystarczy.",
+    ways: [
+      {
+        name: "WhatsApp: na Androidzie bez polskiego",
+        text: "W sekcji Ustawienia > Czaty jest opcja „Transkrypcje wiadomości głosowych”. Na Androidzie WhatsApp podaje jednak tylko angielski, hiszpański, portugalski i rosyjski. Jeśli dostajesz wiadomości w jednym z tych języków, włącz tę opcję i wybierz język. Potem przytrzymaj wiadomość głosową, kliknij trzy kropki i wybierz „Transkrybuj”. Tekst powstaje na Twoim telefonie.",
+      },
+      {
+        name: "Telegram: parę wiadomości tygodniowo za darmo",
+        text: "Kliknij →A przy wiadomości głosowej. Według Telegrama każdy może zamienić na tekst 2 wiadomości tygodniowo za darmo, a bez limitu działa to z Telegram Premium. Nie podano, jakie języki są obsługiwane, więc po prostu spróbuj.",
+      },
+      {
+        name: "Wiadomości Google",
+        text: "Otwórz czat i kliknij „Wyświetl transkrypcję” u góry wiadomości głosowej. Nie ma tej opcji? Zajrzyj w ustawieniach Wiadomości do sekcji „Transkrypcja wiadomości głosowych”. Na stronie pomocy Google nie podaje, jakich języków to dotyczy.",
+      },
+      {
+        name: "Napisy na żywo: po polsku, w wielu aplikacjach",
+        text: "Naciśnij przycisk głośności, otwórz menu pod suwakiem, wybierz „Napisy na żywo” i odtwórz wiadomość. Działa to po polsku na Pixelach 6 i nowszych oraz na wybranych telefonach z Androidem 14 lub nowszym. Po pobraniu języka internet nie jest potrzebny. Wiadomość trzeba jednak odtworzyć do końca, a napisy nie są zapisywane.",
+      },
+      {
+        name: "Prośba o podyktowanie",
+        text: "Większość klawiatur w telefonach ma przycisk mikrofonu, który zapisuje to, co mówisz. Kto woli mówić, niż pisać, może podyktować wiadomość, a do Ciebie dotrze zwykły tekst.",
+      },
+      {
+        name: "Aplikacja do transkrypcji",
+        text: "Przydaje się, gdy Twój telefon nie ma napisów na żywo po polsku albo gdy chcesz skopiować i zachować tekst. Jak to zrobić w naszej aplikacji, przeczytasz niżej.",
+      },
+    ],
+    sourcesTitle: "Sprawdzone 25 grudnia 2026 r. na stronach pomocy:",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Wiadomości Google", url: "https://support.google.com/messages/answer/6080324?hl=pl" },
+      { name: "Napisy na żywo", url: "https://support.google.com/accessibility/android/answer/9350862?hl=pl" },
+    ],
+    independent: "Takie funkcje się zmieniają i zależą od telefonu. Nasza aplikacja jest niezależna: żadna z wymienionych firm jej nie tworzy ani nie poleca.",
+    stepsTitle: "Z tą aplikacją w trzech krokach",
+    steps: [
+      "Przytrzymaj wiadomość głosową w komunikatorze",
+      "Kliknij „Udostępnij”",
+      "Wybierz „Głos w tekst”, a pojawi się tekst",
+    ],
+    stepsMore: "Możesz też wybrać plik audio z telefonu albo nagrać coś w aplikacji.",
+    stepsAlt: "Ekran główny aplikacji z trzema krokami zamiany wiadomości głosowej z czatu na tekst",
+    doesTitle: "Co robi aplikacja",
+    does: [
+      "Zamienia mowę na tekst po polsku, angielsku, niemiecku, francusku, hiszpańsku, turecku, arabsku, w hindi, urdu i innych językach. Język rozpoznaje automatycznie.",
+      "Zapisuje arabskie dialekty tak, jak się nimi mówi.",
+      "Obsługuje popularne formaty audio: opus, ogg, m4a, mp3, aac i wav.",
+      "Kopiuje lub udostępnia tekst jednym kliknięciem.",
+      "Przechowuje ostatnie teksty na Twoim telefonie.",
+    ],
+    freeTitle: "Co jest za darmo",
+    free: [
+      "5 wiadomości głosowych dziennie, każda do 3 minut",
+      "5 kolejnych po obejrzeniu reklamy, do dwóch razy dziennie",
+      "Bezpłatna aplikacja wyświetla reklamy",
+    ],
+    plusTitle: "Co jest płatne: Plus",
+    plus: [
+      "Wiadomości głosowe bez limitu (obowiązuje dzienny limit uczciwego korzystania)",
+      "Wiadomości głosowe do 15 minut",
+      "Podsumuj: to, co w wiadomości najważniejsze, w kilku punktach",
+      "Bez reklam",
+    ],
+    plusPay:
+      "Wybierz pakiet na 30 dni, za który płacisz raz, albo subskrypcję miesięczną lub roczną. Cenę w swojej walucie widzisz przed zakupem.",
+    plusAlt: "Wiadomość głosowa jako tekst, a pod nią to, co najważniejsze, w kilku punktach",
+    privacyTitle: "Twoja prywatność",
+    privacy: [
+      "Dźwięk trafia szyfrowanym połączeniem na nasz serwer. Serwer przekazuje go naszym dostawcom rozpoznawania mowy tylko po to, żeby powstał tekst: ElevenLabs, a zapasowo Cloudflare. Nigdy nie zapisujemy dźwięku, a nasz serwer nie przechowuje też tekstu.",
+      "Gdy klikniesz „Podsumuj”, nasz serwer przekaże tekst firmie Anthropic, a zapasowo Cloudflare, tylko po to, żeby powstało podsumowanie.",
+      "Teksty są zapisane na Twoim telefonie i możesz je usunąć w każdej chwili.",
+      "Bez konta i bez rejestracji.",
+    ],
+    privacyLink: "Przeczytaj politykę prywatności (po angielsku)",
+    faqTitle: "Pytania i odpowiedzi",
+    faq: [
+      {
+        q: "Czy to działa z moim komunikatorem?",
+        a: "Tak, jeśli komunikator pozwala udostępnić wiadomość głosową. Jeśli pozwala ją tylko zapisać, wybierz zapisany plik w aplikacji.",
+      },
+      {
+        q: "Czy mogę zamienić na tekst plik audio?",
+        a: "Tak. Kliknij w aplikacji „Wybierz audio” i wskaż nagranie z telefonu, do 25 MB. Limity długości są takie same jak dla wiadomości głosowych.",
+      },
+      {
+        q: "Czy da się zamienić długą głosówkę?",
+        a: "Za darmo do 3 minut na wiadomość, a z Plusem do 15 minut.",
+      },
+      {
+        q: "Jak dokładny jest tekst?",
+        a: "To zależy od tego, jak wyraźne jest nagranie. Sprawdź tekst, zanim zaufasz mu w ważnej sprawie.",
+      },
+      {
+        q: "Czy aplikacja działa bez internetu?",
+        a: "Nie. Do zamiany dźwięku na tekst potrzebny jest internet.",
+      },
+      {
+        q: "Czy muszę coś anulować?",
+        a: "Pakietu na 30 dni nie, kończy się sam. Subskrypcje odnawiają się automatycznie, dopóki nie anulujesz ich na swoim koncie Google Play. Możesz to zrobić w każdej chwili.",
+      },
+      {
+        q: "A na iPhonie?",
+        a: "Nasza aplikacja jest tylko na Androida. Na iPhonie WhatsApp też potrafi zamieniać wiadomości głosowe na tekst, ale polskiego nie ma na liście języków.",
+      },
+    ],
+    closing: "Czytaj głosówki, zamiast ich słuchać",
+    languagesTitle: "Ta strona w innych językach",
+    madeBy: "Autor: Saeed Aldosary",
+  },
 } satisfies Record<string, VoicePage>;
 
 export type VoiceLang = keyof typeof voicePages;
