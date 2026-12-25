@@ -1,0 +1,6252 @@
+[
+ {
+  "id": "it-emoji-001",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🩺🏥",
+  "answer": "Medico",
+  "wrong": [
+   "Insegnante",
+   "Pilota",
+   "Cuoco"
+  ],
+  "why": "Uno stetoscopio in ospedale: è un medico.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-002",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🍳🍝🍽️",
+  "answer": "Cuoco",
+  "wrong": [
+   "Dentista",
+   "Pilota",
+   "Idraulico"
+  ],
+  "why": "Prepara e serve i piatti: è un cuoco.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-003",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🕹️✈️",
+  "answer": "Pilota",
+  "wrong": [
+   "Agricoltore",
+   "Fornaio",
+   "Insegnante"
+  ],
+  "why": "È ai comandi dell’aereo: è il pilota.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-004",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🔥🚒",
+  "answer": "Pompiere",
+  "wrong": [
+   "Idraulico",
+   "Cuoco",
+   "Dentista"
+  ],
+  "why": "Un camion rosso verso il fuoco: un pompiere.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-005",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "👮🚓",
+  "answer": "Poliziotto",
+  "wrong": [
+   "Fornaio",
+   "Medico",
+   "Pittore"
+  ],
+  "why": "Divisa e volante: è un poliziotto.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-006",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🦷🩺",
+  "answer": "Dentista",
+  "wrong": [
+   "Parrucchiere",
+   "Fornaio",
+   "Sarto"
+  ],
+  "why": "Il medico dei denti è il dentista.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-007",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🍞🥐",
+  "answer": "Fornaio",
+  "wrong": [
+   "Sarto",
+   "Idraulico",
+   "Pilota"
+  ],
+  "why": "Fa il pane e i cornetti: è un fornaio.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-008",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🧵✂️👔",
+  "answer": "Sarto",
+  "wrong": [
+   "Pittore",
+   "Fornaio",
+   "Elettricista"
+  ],
+  "why": "Filo, forbici e camicia: è un sarto.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-009",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "✂️💇",
+  "answer": "Parrucchiere",
+  "wrong": [
+   "Cuoco",
+   "Pilota",
+   "Meccanico"
+  ],
+  "why": "Taglia i capelli: è un parrucchiere.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-010",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🚜🌾",
+  "answer": "Agricoltore",
+  "wrong": [
+   "Insegnante",
+   "Dentista",
+   "Pilota"
+  ],
+  "why": "Un trattore in un campo di grano.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-011",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🔧🚿",
+  "answer": "Idraulico",
+  "wrong": [
+   "Elettricista",
+   "Pittore",
+   "Fornaio"
+  ],
+  "why": "Ripara la doccia: è un idraulico.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-012",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🔌💡",
+  "answer": "Elettricista",
+  "wrong": [
+   "Idraulico",
+   "Agricoltore",
+   "Sarto"
+  ],
+  "why": "Prese e lampadine: è un elettricista.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-013",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🚀🌕",
+  "answer": "Astronauta",
+  "wrong": [
+   "Agricoltore",
+   "Fornaio",
+   "Cuoco"
+  ],
+  "why": "In razzo verso la Luna: un astronauta.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-014",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🚗🔧",
+  "answer": "Meccanico",
+  "wrong": [
+   "Fornaio",
+   "Pittore",
+   "Dentista"
+  ],
+  "why": "Ripara le auto: è un meccanico.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-015",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🧪🥼",
+  "answer": "Scienziato",
+  "wrong": [
+   "Pilota",
+   "Agricoltore",
+   "Cuoco"
+  ],
+  "why": "Camice e provetta: è uno scienziato.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-016",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "📐📚🏫",
+  "answer": "Insegnante",
+  "wrong": [
+   "Pilota",
+   "Fornaio",
+   "Idraulico"
+  ],
+  "why": "Lavora a scuola: è un insegnante.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-017",
+  "type": "emoji",
+  "q": "Che mestiere è?",
+  "big": "🎨🖼️",
+  "answer": "Pittore",
+  "wrong": [
+   "Medico",
+   "Agricoltore",
+   "Meccanico"
+  ],
+  "why": "Una tavolozza e un quadro: è un pittore.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-emoji-018",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "✈️🧳🛂",
+  "answer": "Aeroporto",
+  "wrong": [
+   "Biblioteca",
+   "Fattoria",
+   "Porto"
+  ],
+  "why": "Aerei, valigie e passaporti: l’aeroporto.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-019",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "⛱️🌊🐚",
+  "answer": "Spiaggia",
+  "wrong": [
+   "Biblioteca",
+   "Stazione dei treni",
+   "Museo"
+  ],
+  "why": "Ombrellone, onde e conchiglie: la spiaggia.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-020",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🌵🐪☀️",
+  "answer": "Deserto",
+  "wrong": [
+   "Acquario",
+   "Panetteria",
+   "Porto"
+  ],
+  "why": "Cactus, cammello e tanto sole: il deserto.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-021",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "📚🤫",
+  "answer": "Biblioteca",
+  "wrong": [
+   "Panetteria",
+   "Aeroporto",
+   "Zoo"
+  ],
+  "why": "Tanti libri e silenzio: la biblioteca.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-022",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🦁🐘🦒",
+  "answer": "Zoo",
+  "wrong": [
+   "Fattoria",
+   "Acquario",
+   "Panetteria"
+  ],
+  "why": "Leone, elefante e giraffa nello stesso posto: lo zoo.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-023",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🐠🐙🦈",
+  "answer": "Acquario",
+  "wrong": [
+   "Biblioteca",
+   "Aeroporto",
+   "Fattoria"
+  ],
+  "why": "Pesci, polpo e squalo: l’acquario.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-024",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🐄🐓🚜",
+  "answer": "Fattoria",
+  "wrong": [
+   "Porto",
+   "Biblioteca",
+   "Ospedale"
+  ],
+  "why": "Mucche, galline e un trattore: la fattoria.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-025",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🛒🍎🥖",
+  "answer": "Supermercato",
+  "wrong": [
+   "Biblioteca",
+   "Palestra",
+   "Aeroporto"
+  ],
+  "why": "Carrello e spesa: il supermercato.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-026",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🏋️💪",
+  "answer": "Palestra",
+  "wrong": [
+   "Ospedale",
+   "Biblioteca",
+   "Cinema"
+  ],
+  "why": "Pesi e muscoli: la palestra.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-027",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🎬🍿🎟️",
+  "answer": "Cinema",
+  "wrong": [
+   "Farmacia",
+   "Panetteria",
+   "Museo"
+  ],
+  "why": "Film, popcorn e biglietti: il cinema.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-028",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "⚽🏟️",
+  "answer": "Stadio",
+  "wrong": [
+   "Cinema",
+   "Biblioteca",
+   "Ospedale"
+  ],
+  "why": "Calcio davanti ai tifosi: lo stadio.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-029",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🏥🚑",
+  "answer": "Ospedale",
+  "wrong": [
+   "Panetteria",
+   "Scuola",
+   "Stazione dei treni"
+  ],
+  "why": "L’ambulanza arriva in ospedale.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-030",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🏫🎒✏️",
+  "answer": "Scuola",
+  "wrong": [
+   "Ospedale",
+   "Supermercato",
+   "Palestra"
+  ],
+  "why": "Zaino e matita: la scuola.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-031",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🏔️⛷️",
+  "answer": "Stazione sciistica",
+  "wrong": [
+   "Spiaggia",
+   "Deserto",
+   "Fattoria"
+  ],
+  "why": "Si scia in montagna: una stazione sciistica.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-032",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "⛺🔥🌲",
+  "answer": "Campeggio",
+  "wrong": [
+   "Cinema",
+   "Aeroporto",
+   "Stadio"
+  ],
+  "why": "Una tenda e un fuoco nel bosco: il campeggio.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-033",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🚂🎫🕒",
+  "answer": "Stazione dei treni",
+  "wrong": [
+   "Porto",
+   "Biblioteca",
+   "Palestra"
+  ],
+  "why": "Treni, biglietti e orari: la stazione dei treni.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-034",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "⚓🚢",
+  "answer": "Porto",
+  "wrong": [
+   "Aeroporto",
+   "Deserto",
+   "Biblioteca"
+  ],
+  "why": "Navi e ancore: il porto.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-035",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🖼️🏛️",
+  "answer": "Museo",
+  "wrong": [
+   "Palestra",
+   "Farmacia",
+   "Fattoria"
+  ],
+  "why": "Quadri in un grande edificio: il museo.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-036",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "💊🏪",
+  "answer": "Farmacia",
+  "wrong": [
+   "Scuola",
+   "Fattoria",
+   "Cinema"
+  ],
+  "why": "Lì si comprano le medicine: la farmacia.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-037",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🥖🥐🏪",
+  "answer": "Panetteria",
+  "wrong": [
+   "Farmacia",
+   "Palestra",
+   "Biblioteca"
+  ],
+  "why": "Il negozio del pane: la panetteria.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-038",
+  "type": "emoji",
+  "q": "Che luogo è?",
+  "big": "🍽️🧾",
+  "answer": "Ristorante",
+  "wrong": [
+   "Biblioteca",
+   "Ospedale",
+   "Stadio"
+  ],
+  "why": "Il pasto e poi il conto: il ristorante.",
+  "cat": "places"
+ },
+ {
+  "id": "it-emoji-039",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "☀️🌧️",
+  "answer": "Arcobaleno",
+  "wrong": [
+   "Vulcano",
+   "Pupazzo di neve",
+   "Eclissi"
+  ],
+  "why": "Sole e pioggia insieme fanno l’arcobaleno.",
+  "cat": "nature"
+ },
+ {
+  "id": "it-emoji-040",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🏔️🔥",
+  "answer": "Vulcano",
+  "wrong": [
+   "Arcobaleno",
+   "Pupazzo di neve",
+   "Castello di sabbia"
+  ],
+  "why": "Una montagna con il fuoco dentro: un vulcano.",
+  "cat": "nature"
+ },
+ {
+  "id": "it-emoji-041",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "☀️⬆️",
+  "answer": "Alba",
+  "wrong": [
+   "Luna piena",
+   "Vulcano",
+   "Pupazzo di neve"
+  ],
+  "why": "Il sole sale: è l’alba.",
+  "cat": "nature"
+ },
+ {
+  "id": "it-emoji-042",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "❄️👨🥕",
+  "answer": "Pupazzo di neve",
+  "wrong": [
+   "Vulcano",
+   "Castello di sabbia",
+   "Alveare"
+  ],
+  "why": "Neve, un omino e il naso di carota.",
+  "cat": "nature"
+ },
+ {
+  "id": "it-emoji-043",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "☀️🌑",
+  "answer": "Eclissi",
+  "wrong": [
+   "Alba",
+   "Arcobaleno",
+   "Vulcano"
+  ],
+  "why": "La Luna passa davanti al Sole: un’eclissi.",
+  "cat": "nature"
+ },
+ {
+  "id": "it-emoji-044",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🌍🌡️⬆️",
+  "answer": "Riscaldamento globale",
+  "wrong": [
+   "Alba",
+   "Eclissi",
+   "Arcobaleno"
+  ],
+  "why": "La temperatura della Terra sale.",
+  "cat": "nature"
+ },
+ {
+  "id": "it-emoji-045",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🐝🏠",
+  "answer": "Alveare",
+  "wrong": [
+   "Casa sull’albero",
+   "Cuccia",
+   "Castello di sabbia"
+  ],
+  "why": "La casa delle api è l’alveare.",
+  "cat": "nature"
+ },
+ {
+  "id": "it-emoji-046",
+  "type": "emoji",
+  "q": "Che tempo fa?",
+  "big": "⚡🌧️💨",
+  "answer": "Temporale",
+  "wrong": [
+   "Nebbia",
+   "Ondata di caldo",
+   "Nevicata"
+  ],
+  "why": "Fulmini, pioggia e vento: un temporale.",
+  "cat": "nature"
+ },
+ {
+  "id": "it-emoji-047",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🌳🏠",
+  "answer": "Casa sull’albero",
+  "wrong": [
+   "Alveare",
+   "Cuccia",
+   "Castello di sabbia"
+  ],
+  "why": "Albero più casa: casa sull’albero.",
+  "cat": "objects"
+ },
+ {
+  "id": "it-emoji-048",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🐶🏠",
+  "answer": "Cuccia",
+  "wrong": [
+   "Alveare",
+   "Casa sull’albero",
+   "Castello di sabbia"
+  ],
+  "why": "La casa del cane è la cuccia.",
+  "cat": "objects"
+ },
+ {
+  "id": "it-emoji-049",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🏖️🏰",
+  "answer": "Castello di sabbia",
+  "wrong": [
+   "Casa sull’albero",
+   "Pupazzo di neve",
+   "Cuccia"
+  ],
+  "why": "Un castello in spiaggia: castello di sabbia.",
+  "cat": "objects"
+ },
+ {
+  "id": "it-emoji-050",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🦷🖌️",
+  "answer": "Spazzolino da denti",
+  "wrong": [
+   "Sveglia",
+   "Impermeabile",
+   "Occhiali da sole"
+  ],
+  "why": "Uno spazzolino per i denti.",
+  "cat": "objects"
+ },
+ {
+  "id": "it-emoji-051",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🌧️🧥",
+  "answer": "Impermeabile",
+  "wrong": [
+   "Occhiali da sole",
+   "Spazzolino da denti",
+   "Sveglia"
+  ],
+  "why": "Il cappotto per la pioggia è l’impermeabile.",
+  "cat": "objects"
+ },
+ {
+  "id": "it-emoji-052",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "☀️👓",
+  "answer": "Occhiali da sole",
+  "wrong": [
+   "Impermeabile",
+   "Spazzolino da denti",
+   "Sveglia"
+  ],
+  "why": "Sole più occhiali: occhiali da sole.",
+  "cat": "objects"
+ },
+ {
+  "id": "it-emoji-053",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🔔🕖",
+  "answer": "Sveglia",
+  "wrong": [
+   "Occhiali da sole",
+   "Spazzolino da denti",
+   "Impermeabile"
+  ],
+  "why": "Un orologio che suona: una sveglia.",
+  "cat": "objects"
+ },
+ {
+  "id": "it-emoji-054",
+  "type": "emoji",
+  "q": "Che animale è?",
+  "big": "🐻❄️",
+  "answer": "Orso polare",
+  "wrong": [
+   "Ghepardo",
+   "Koala",
+   "Tartaruga"
+  ],
+  "why": "Un orso nella neve: l’orso polare.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-emoji-055",
+  "type": "emoji",
+  "q": "Che animale è?",
+  "big": "🐆💨",
+  "answer": "Ghepardo",
+  "wrong": [
+   "Tartaruga",
+   "Koala",
+   "Pinguino"
+  ],
+  "why": "Un felino a macchie velocissimo: il ghepardo.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-emoji-056",
+  "type": "emoji",
+  "q": "Che animale è?",
+  "big": "🐕🦯",
+  "answer": "Cane guida",
+  "wrong": [
+   "Ghepardo",
+   "Pinguino",
+   "Koala"
+  ],
+  "why": "Aiuta le persone che non vedono.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-emoji-057",
+  "type": "emoji",
+  "q": "Che cosa hanno in comune?",
+  "big": "🐶🐱🐹",
+  "answer": "Animali domestici",
+  "wrong": [
+   "Animali della fattoria",
+   "Animali marini",
+   "Insetti"
+  ],
+  "why": "Cane, gatto e criceto vivono in casa con noi.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-emoji-058",
+  "type": "emoji",
+  "q": "Che cosa hanno in comune?",
+  "big": "🐄🐑🐓",
+  "answer": "Animali della fattoria",
+  "wrong": [
+   "Animali domestici",
+   "Animali marini",
+   "Insetti"
+  ],
+  "why": "Mucca, pecora e gallina vivono in fattoria.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-emoji-059",
+  "type": "emoji",
+  "q": "Che cosa hanno in comune?",
+  "big": "🐙🐠🐬",
+  "answer": "Animali marini",
+  "wrong": [
+   "Animali della fattoria",
+   "Animali domestici",
+   "Insetti"
+  ],
+  "why": "Polpo, pesce e delfino vivono in mare.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-emoji-060",
+  "type": "emoji",
+  "q": "Che cosa hanno in comune?",
+  "big": "🐜🐝🦋",
+  "answer": "Insetti",
+  "wrong": [
+   "Animali marini",
+   "Animali della fattoria",
+   "Animali domestici"
+  ],
+  "why": "Formica, ape e farfalla sono insetti.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-emoji-061",
+  "type": "emoji",
+  "q": "Che cibo è?",
+  "big": "🍓🍌🥝🥣",
+  "answer": "Macedonia",
+  "wrong": [
+   "Zuppa di pomodoro",
+   "Popcorn",
+   "Pizza"
+  ],
+  "why": "Tanta frutta in una ciotola: la macedonia.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-062",
+  "type": "emoji",
+  "q": "Che cibo è?",
+  "big": "🌽💥",
+  "answer": "Popcorn",
+  "wrong": [
+   "Macedonia",
+   "Torta di mele",
+   "Pizza"
+  ],
+  "why": "Mais che scoppia: popcorn.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-063",
+  "type": "emoji",
+  "q": "Che cibo è?",
+  "big": "🍎🥧",
+  "answer": "Torta di mele",
+  "wrong": [
+   "Torta al cioccolato",
+   "Popcorn",
+   "Macedonia"
+  ],
+  "why": "Mela più torta: torta di mele.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-064",
+  "type": "emoji",
+  "q": "Che cibo è?",
+  "big": "🍫🎂",
+  "answer": "Torta al cioccolato",
+  "wrong": [
+   "Torta di mele",
+   "Gelato alla fragola",
+   "Macedonia"
+  ],
+  "why": "Cioccolato più torta.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-065",
+  "type": "emoji",
+  "q": "Che cibo è?",
+  "big": "🥕🎂",
+  "answer": "Torta di carote",
+  "wrong": [
+   "Torta di mele",
+   "Gelato alla fragola",
+   "Popcorn"
+  ],
+  "why": "Carota più torta.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-066",
+  "type": "emoji",
+  "q": "Che cibo è?",
+  "big": "🍓🍨",
+  "answer": "Gelato alla fragola",
+  "wrong": [
+   "Torta di mele",
+   "Torta al cioccolato",
+   "Popcorn"
+  ],
+  "why": "Fragola più gelato.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-067",
+  "type": "emoji",
+  "q": "Che cibo è?",
+  "big": "🍅🥣",
+  "answer": "Zuppa di pomodoro",
+  "wrong": [
+   "Macedonia",
+   "Popcorn",
+   "Torta di mele"
+  ],
+  "why": "Pomodori in una ciotola di zuppa.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-068",
+  "type": "emoji",
+  "q": "Che cibo è?",
+  "big": "🧀🍔",
+  "answer": "Cheeseburger",
+  "wrong": [
+   "Pizza",
+   "Zuppa di pomodoro",
+   "Macedonia"
+  ],
+  "why": "Formaggio nell’hamburger: cheeseburger.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-069",
+  "type": "emoji",
+  "q": "Che bevanda è?",
+  "big": "🍊🧃",
+  "answer": "Succo d’arancia",
+  "wrong": [
+   "Limonata",
+   "Cioccolata calda",
+   "Latte alla fragola"
+  ],
+  "why": "Arance in un cartone di succo.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-070",
+  "type": "emoji",
+  "q": "Che bevanda è?",
+  "big": "🍋🥤",
+  "answer": "Limonata",
+  "wrong": [
+   "Succo d’arancia",
+   "Cioccolata calda",
+   "Latte alla fragola"
+  ],
+  "why": "Limone nel bicchiere: limonata.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-071",
+  "type": "emoji",
+  "q": "Che bevanda è?",
+  "big": "🍫☕",
+  "answer": "Cioccolata calda",
+  "wrong": [
+   "Succo d’arancia",
+   "Limonata",
+   "Latte alla fragola"
+  ],
+  "why": "Cioccolato in una tazza calda.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-072",
+  "type": "emoji",
+  "q": "Che bevanda è?",
+  "big": "🍓🥛",
+  "answer": "Latte alla fragola",
+  "wrong": [
+   "Limonata",
+   "Succo d’arancia",
+   "Cioccolata calda"
+  ],
+  "why": "Fragola più latte.",
+  "cat": "food"
+ },
+ {
+  "id": "it-emoji-073",
+  "type": "emoji",
+  "q": "Che cosa si dice qui?",
+  "big": "🎂🎉",
+  "answer": "Buon compleanno",
+  "wrong": [
+   "Buonanotte",
+   "Guarisci presto",
+   "A presto"
+  ],
+  "why": "Torta e festa: buon compleanno!",
+  "cat": "phrases"
+ },
+ {
+  "id": "it-emoji-074",
+  "type": "emoji",
+  "q": "Che cosa si dice qui?",
+  "big": "🌅☕",
+  "answer": "Buongiorno",
+  "wrong": [
+   "Buonanotte",
+   "Buon compleanno",
+   "Guarisci presto"
+  ],
+  "why": "Sorge il sole e c’è il caffè: buongiorno!",
+  "cat": "phrases"
+ },
+ {
+  "id": "it-emoji-075",
+  "type": "emoji",
+  "q": "Che cosa si dice qui?",
+  "big": "🌙😴",
+  "answer": "Buonanotte",
+  "wrong": [
+   "Buongiorno",
+   "Buon appetito",
+   "Buona fortuna"
+  ],
+  "why": "La luna in cielo e tanto sonno: buonanotte!",
+  "cat": "phrases"
+ },
+ {
+  "id": "it-emoji-076",
+  "type": "emoji",
+  "q": "Che cosa si dice qui?",
+  "big": "🎓🎉",
+  "answer": "Congratulazioni",
+  "wrong": [
+   "Guarisci presto",
+   "Buonanotte",
+   "A presto"
+  ],
+  "why": "Una laurea e una festa: congratulazioni!",
+  "cat": "phrases"
+ },
+ {
+  "id": "it-emoji-077",
+  "type": "emoji",
+  "q": "Che cosa si dice qui?",
+  "big": "🤒💐",
+  "answer": "Guarisci presto",
+  "wrong": [
+   "Buongiorno",
+   "Buon appetito",
+   "Congratulazioni"
+  ],
+  "why": "Fiori per chi è malato: guarisci presto!",
+  "cat": "phrases"
+ },
+ {
+  "id": "it-emoji-078",
+  "type": "emoji",
+  "q": "Che cosa si dice qui?",
+  "big": "🍽️😋",
+  "answer": "Buon appetito",
+  "wrong": [
+   "Buonanotte",
+   "A presto",
+   "Guarisci presto"
+  ],
+  "why": "Un piatto e l’acquolina in bocca: buon appetito!",
+  "cat": "phrases"
+ },
+ {
+  "id": "it-emoji-079",
+  "type": "emoji",
+  "q": "Che cosa si dice qui?",
+  "big": "👋🔜",
+  "answer": "A presto",
+  "wrong": [
+   "Buongiorno",
+   "Buon appetito",
+   "Buona fortuna"
+  ],
+  "why": "Un saluto e «presto»: a presto!",
+  "cat": "phrases"
+ },
+ {
+  "id": "it-emoji-080",
+  "type": "emoji",
+  "q": "Che cosa si dice qui?",
+  "big": "🍀🤞",
+  "answer": "Buona fortuna",
+  "wrong": [
+   "Buon appetito",
+   "Guarisci presto",
+   "Buonanotte"
+  ],
+  "why": "Quadrifoglio e dita incrociate: buona fortuna!",
+  "cat": "phrases"
+ },
+ {
+  "id": "it-emoji-081",
+  "type": "emoji",
+  "q": "Che cosa si dice qui?",
+  "big": "✈️👋",
+  "answer": "Buon viaggio",
+  "wrong": [
+   "Buon compleanno",
+   "Buon appetito",
+   "Guarisci presto"
+  ],
+  "why": "Qualcuno prende l’aereo: buon viaggio!",
+  "cat": "phrases"
+ },
+ {
+  "id": "it-emoji-082",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🔄☀️🌼",
+  "answer": "Girasole",
+  "wrong": [
+   "Margherita",
+   "Tulipano",
+   "Papavero"
+  ],
+  "why": "Si gira verso il sole: girasole.",
+  "cat": "words"
+ },
+ {
+  "id": "it-emoji-083",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🌧️☂️",
+  "answer": "Ombrello",
+  "wrong": [
+   "Ombrellone",
+   "Paracadute",
+   "Impermeabile"
+  ],
+  "why": "Ripara dalla pioggia: l’ombrello.",
+  "cat": "words"
+ },
+ {
+  "id": "it-emoji-084",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🧽🍽️",
+  "answer": "Lavastoviglie",
+  "wrong": [
+   "Lavatrice",
+   "Frigorifero",
+   "Aspirapolvere"
+  ],
+  "why": "Lava le stoviglie: lavastoviglie.",
+  "cat": "words"
+ },
+ {
+  "id": "it-emoji-085",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "💨💇",
+  "answer": "Asciugacapelli",
+  "wrong": [
+   "Lavastoviglie",
+   "Ventilatore",
+   "Spazzola"
+  ],
+  "why": "Asciuga i capelli: asciugacapelli.",
+  "cat": "words"
+ },
+ {
+  "id": "it-emoji-086",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🔑👜",
+  "answer": "Portachiavi",
+  "wrong": [
+   "Portafoglio",
+   "Portaombrelli",
+   "Serratura"
+  ],
+  "why": "Porta le chiavi: portachiavi.",
+  "cat": "words"
+ },
+ {
+  "id": "it-emoji-087",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "💶👛",
+  "answer": "Portafoglio",
+  "wrong": [
+   "Portachiavi",
+   "Portaombrelli",
+   "Salvadanaio"
+  ],
+  "why": "Ci tieni i soldi: portafoglio.",
+  "cat": "words"
+ },
+ {
+  "id": "it-emoji-088",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "☁️🏢",
+  "answer": "Grattacielo",
+  "wrong": [
+   "Faro",
+   "Ponte",
+   "Castello"
+  ],
+  "why": "Un palazzo così alto che «gratta» il cielo.",
+  "cat": "words"
+ },
+ {
+  "id": "it-emoji-089",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "🧠💥🧩",
+  "answer": "Rompicapo",
+  "wrong": [
+   "Scioglilingua",
+   "Cruciverba",
+   "Barzelletta"
+  ],
+  "why": "Un gioco che fa pensare: rompicapo.",
+  "cat": "words"
+ },
+ {
+  "id": "it-emoji-090",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "👅🌀",
+  "answer": "Scioglilingua",
+  "wrong": [
+   "Rompicapo",
+   "Proverbio",
+   "Cruciverba"
+  ],
+  "why": "Una frase difficile da dire: scioglilingua.",
+  "cat": "words"
+ },
+ {
+  "id": "it-emoji-091",
+  "type": "emoji",
+  "q": "Qual è la parola?",
+  "big": "👂💍",
+  "answer": "Orecchino",
+  "wrong": [
+   "Collana",
+   "Braccialetto",
+   "Cuffie"
+  ],
+  "why": "Un gioiello per l’orecchio: orecchino.",
+  "cat": "words"
+ },
+ {
+  "id": "it-emoji-092",
+  "type": "emoji",
+  "q": "Che animale è?",
+  "big": "🌊⭐",
+  "answer": "Stella marina",
+  "wrong": [
+   "Cavalluccio marino",
+   "Medusa",
+   "Granchio"
+  ],
+  "why": "Stella più mare: stella marina.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-emoji-093",
+  "type": "emoji",
+  "q": "Che animale è?",
+  "big": "🌊🐴",
+  "answer": "Cavalluccio marino",
+  "wrong": [
+   "Stella marina",
+   "Medusa",
+   "Delfino"
+  ],
+  "why": "Cavalluccio più mare: cavalluccio marino.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-emoji-094",
+  "type": "emoji",
+  "q": "Qual è il modo di dire?",
+  "big": "🐟🚫💧",
+  "answer": "Un pesce fuor d’acqua",
+  "wrong": [
+   "Una fame da lupi",
+   "La pecora nera",
+   "Il tempo vola"
+  ],
+  "why": "Chi si sente fuori posto è un pesce fuor d’acqua.",
+  "cat": "sayings"
+ },
+ {
+  "id": "it-emoji-095",
+  "type": "emoji",
+  "q": "Qual è il modo di dire?",
+  "big": "🐺🍽️",
+  "answer": "Una fame da lupi",
+  "wrong": [
+   "La pecora nera",
+   "Un freddo cane",
+   "Il tempo vola"
+  ],
+  "why": "Avere tantissima fame: una fame da lupi.",
+  "cat": "sayings"
+ },
+ {
+  "id": "it-emoji-096",
+  "type": "emoji",
+  "q": "Qual è il modo di dire?",
+  "big": "🥶🐶",
+  "answer": "Un freddo cane",
+  "wrong": [
+   "Una fame da lupi",
+   "La pecora nera",
+   "Il tempo vola"
+  ],
+  "why": "Quando fa freddissimo, fa un freddo cane.",
+  "cat": "sayings"
+ },
+ {
+  "id": "it-emoji-097",
+  "type": "emoji",
+  "q": "Qual è il modo di dire?",
+  "big": "⬛🐑",
+  "answer": "La pecora nera",
+  "wrong": [
+   "Un freddo cane",
+   "Il tempo vola",
+   "Acqua in bocca"
+  ],
+  "why": "Chi è diverso dagli altri è la pecora nera.",
+  "cat": "sayings"
+ },
+ {
+  "id": "it-emoji-098",
+  "type": "emoji",
+  "q": "Qual è il modo di dire?",
+  "big": "💧👄🤫",
+  "answer": "Acqua in bocca",
+  "wrong": [
+   "Il tempo vola",
+   "Una fame da lupi",
+   "La pecora nera"
+  ],
+  "why": "Acqua in bocca vuol dire: non dirlo a nessuno.",
+  "cat": "sayings"
+ },
+ {
+  "id": "it-emoji-099",
+  "type": "emoji",
+  "q": "Qual è il modo di dire?",
+  "big": "⏰✈️",
+  "answer": "Il tempo vola",
+  "wrong": [
+   "Il tempo è denaro",
+   "La pecora nera",
+   "Acqua in bocca"
+  ],
+  "why": "Un orologio che vola: il tempo vola.",
+  "cat": "sayings"
+ },
+ {
+  "id": "it-emoji-100",
+  "type": "emoji",
+  "q": "Qual è il modo di dire?",
+  "big": "⏰💰",
+  "answer": "Il tempo è denaro",
+  "wrong": [
+   "Il tempo vola",
+   "Acqua in bocca",
+   "La pecora nera"
+  ],
+  "why": "Un orologio e i soldi: il tempo è denaro.",
+  "cat": "sayings"
+ },
+ {
+  "id": "it-emoji-101",
+  "type": "emoji",
+  "q": "Qual è il modo di dire?",
+  "big": "🌧️🌧️🥣",
+  "answer": "Piove a catinelle",
+  "wrong": [
+   "Un freddo cane",
+   "Il tempo vola",
+   "Acqua in bocca"
+  ],
+  "why": "Quando piove fortissimo, piove a catinelle.",
+  "cat": "sayings"
+ },
+ {
+  "id": "it-quiz-001",
+  "type": "quiz",
+  "q": "Qual è la capitale della Francia?",
+  "answer": "Parigi",
+  "wrong": [
+   "Lione",
+   "Marsiglia",
+   "Nizza"
+  ],
+  "why": "Parigi è la capitale e la città più grande.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-002",
+  "type": "quiz",
+  "q": "Qual è la capitale del Giappone?",
+  "answer": "Tokyo",
+  "wrong": [
+   "Osaka",
+   "Kyoto",
+   "Nagoya"
+  ],
+  "why": "Tokyo è la capitale del Giappone.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-003",
+  "type": "quiz",
+  "q": "Qual è la capitale del Canada?",
+  "answer": "Ottawa",
+  "wrong": [
+   "Toronto",
+   "Vancouver",
+   "Montréal"
+  ],
+  "why": "È Ottawa, anche se Toronto è più grande.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-004",
+  "type": "quiz",
+  "q": "Qual è la capitale dell’Australia?",
+  "answer": "Canberra",
+  "wrong": [
+   "Sydney",
+   "Melbourne",
+   "Perth"
+  ],
+  "why": "Canberra è stata costruita per essere la capitale.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-005",
+  "type": "quiz",
+  "q": "Qual è la capitale della Spagna?",
+  "answer": "Madrid",
+  "wrong": [
+   "Barcellona",
+   "Siviglia",
+   "Valencia"
+  ],
+  "why": "Madrid si trova quasi al centro del paese.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-006",
+  "type": "quiz",
+  "q": "Qual è la capitale della Germania?",
+  "answer": "Berlino",
+  "wrong": [
+   "Monaco di Baviera",
+   "Amburgo",
+   "Francoforte"
+  ],
+  "why": "Berlino è la capitale della Germania.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-007",
+  "type": "quiz",
+  "q": "Qual è la capitale del Brasile?",
+  "answer": "Brasilia",
+  "wrong": [
+   "Rio de Janeiro",
+   "San Paolo",
+   "Salvador"
+  ],
+  "why": "Brasilia è stata costruita per essere la capitale.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-008",
+  "type": "quiz",
+  "q": "Qual è la capitale della Turchia?",
+  "answer": "Ankara",
+  "wrong": [
+   "Istanbul",
+   "Smirne",
+   "Adalia"
+  ],
+  "why": "La capitale è Ankara, la città più grande è Istanbul.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-009",
+  "type": "quiz",
+  "q": "Qual è la capitale del Kenya?",
+  "answer": "Nairobi",
+  "wrong": [
+   "Mombasa",
+   "Kisumu",
+   "Nakuru"
+  ],
+  "why": "Nairobi è la capitale del Kenya.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-010",
+  "type": "quiz",
+  "q": "Qual è la capitale della Grecia?",
+  "answer": "Atene",
+  "wrong": [
+   "Salonicco",
+   "Patrasso",
+   "Candia"
+  ],
+  "why": "Atene è la capitale della Grecia.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-011",
+  "type": "quiz",
+  "q": "Qual è la capitale del Marocco?",
+  "answer": "Rabat",
+  "wrong": [
+   "Casablanca",
+   "Marrakech",
+   "Fès"
+  ],
+  "why": "La capitale è Rabat, la città più grande è Casablanca.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-012",
+  "type": "quiz",
+  "q": "Qual è la capitale dell’India?",
+  "answer": "Nuova Delhi",
+  "wrong": [
+   "Mumbai",
+   "Calcutta",
+   "Chennai"
+  ],
+  "why": "Nuova Delhi è la capitale dell’India.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-013",
+  "type": "quiz",
+  "q": "Qual è la capitale della Corea del Sud?",
+  "answer": "Seul",
+  "wrong": [
+   "Busan",
+   "Incheon",
+   "Daegu"
+  ],
+  "why": "Seul è la capitale della Corea del Sud.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-014",
+  "type": "quiz",
+  "q": "Qual è la capitale dell’Egitto?",
+  "answer": "Il Cairo",
+  "wrong": [
+   "Alessandria",
+   "Giza",
+   "Luxor"
+  ],
+  "why": "Il Cairo si trova sulle rive del Nilo.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-015",
+  "type": "quiz",
+  "q": "Qual è la capitale della Nuova Zelanda?",
+  "answer": "Wellington",
+  "wrong": [
+   "Auckland",
+   "Christchurch",
+   "Hamilton"
+  ],
+  "why": "È Wellington, anche se Auckland è più grande.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-016",
+  "type": "quiz",
+  "q": "Quale oceano c’è tra l’Africa e l’Australia?",
+  "answer": "Oceano Indiano",
+  "wrong": [
+   "Oceano Atlantico",
+   "Oceano Pacifico",
+   "Oceano Artico"
+  ],
+  "why": "L’Indiano va dall’Africa orientale all’Australia.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-017",
+  "type": "quiz",
+  "q": "Quale oceano sorvoli da Londra a New York?",
+  "answer": "Oceano Atlantico",
+  "wrong": [
+   "Oceano Pacifico",
+   "Oceano Indiano",
+   "Oceano Artico"
+  ],
+  "why": "L’Atlantico separa l’Europa dal Nord America.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-018",
+  "type": "quiz",
+  "q": "In quale catena montuosa si trova l’Everest?",
+  "answer": "Himalaya",
+  "wrong": [
+   "Ande",
+   "Alpi",
+   "Montagne Rocciose"
+  ],
+  "why": "La cima più alta sul livello del mare è nell’Himalaya.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-019",
+  "type": "quiz",
+  "q": "In quale paese si trova Machu Picchu?",
+  "answer": "Perù",
+  "wrong": [
+   "Cile",
+   "Messico",
+   "Colombia"
+  ],
+  "why": "Machu Picchu è sulle Ande, in Perù.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-020",
+  "type": "quiz",
+  "q": "In quale oceano sfocia il Rio delle Amazzoni?",
+  "answer": "Oceano Atlantico",
+  "wrong": [
+   "Oceano Pacifico",
+   "Oceano Indiano",
+   "Oceano Artico"
+  ],
+  "why": "Arriva nell’Atlantico nel nord del Brasile.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-021",
+  "type": "quiz",
+  "q": "Davanti a quale paese è la Grande barriera corallina?",
+  "answer": "Australia",
+  "wrong": [
+   "Nuova Zelanda",
+   "Indonesia",
+   "Figi"
+  ],
+  "why": "Si estende lungo la costa nord-est dell’Australia.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-022",
+  "type": "quiz",
+  "q": "Qual è l’oceano più grande del mondo?",
+  "answer": "Oceano Pacifico",
+  "wrong": [
+   "Oceano Atlantico",
+   "Oceano Indiano",
+   "Oceano Artico"
+  ],
+  "why": "Il Pacifico è il più grande e il più profondo.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-023",
+  "type": "quiz",
+  "q": "In quale paese si trova il Kilimangiaro?",
+  "answer": "Tanzania",
+  "wrong": [
+   "Kenya",
+   "Uganda",
+   "Etiopia"
+  ],
+  "why": "È nel nord della Tanzania, vicino al Kenya.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-024",
+  "type": "quiz",
+  "q": "In quale paese si trova l’antica città di Petra?",
+  "answer": "Giordania",
+  "wrong": [
+   "Egitto",
+   "Libano",
+   "Oman"
+  ],
+  "why": "Petra è scavata nella roccia, nel sud della Giordania.",
+  "cat": "geography"
+ },
+ {
+  "id": "it-quiz-025",
+  "type": "quiz",
+  "q": "Qual è il pianeta più grande del sistema solare?",
+  "answer": "Giove",
+  "wrong": [
+   "Saturno",
+   "Nettuno",
+   "Urano"
+  ],
+  "why": "Dentro Giove ci starebbero più di 1000 Terre.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-026",
+  "type": "quiz",
+  "q": "Quale pianeta è il più vicino al Sole?",
+  "answer": "Mercurio",
+  "wrong": [
+   "Venere",
+   "Marte",
+   "Terra"
+  ],
+  "why": "Mercurio è il primo pianeta a partire dal Sole.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-027",
+  "type": "quiz",
+  "q": "Quale pianeta è chiamato il pianeta rosso?",
+  "answer": "Marte",
+  "wrong": [
+   "Venere",
+   "Giove",
+   "Mercurio"
+  ],
+  "why": "È la ruggine del suolo a dargli quel colore.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-028",
+  "type": "quiz",
+  "q": "Qual è la formula chimica dell’acqua?",
+  "answer": "H₂O",
+  "wrong": [
+   "CO₂",
+   "O₂",
+   "NaCl"
+  ],
+  "why": "Due atomi di idrogeno e uno di ossigeno.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-029",
+  "type": "quiz",
+  "q": "Quale gas assorbono le piante per la fotosintesi?",
+  "answer": "Anidride carbonica",
+  "wrong": [
+   "Ossigeno",
+   "Azoto",
+   "Elio"
+  ],
+  "why": "Con quel gas, acqua e luce producono zuccheri.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-030",
+  "type": "quiz",
+  "q": "A che temperatura bolle l’acqua al livello del mare?",
+  "answer": "100 °C",
+  "wrong": [
+   "50 °C",
+   "80 °C",
+   "120 °C"
+  ],
+  "why": "A pressione normale l’acqua pura bolle a 100 °C.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-031",
+  "type": "quiz",
+  "q": "Quale organo pompa il sangue nel corpo?",
+  "answer": "Cuore",
+  "wrong": [
+   "Polmoni",
+   "Fegato",
+   "Reni"
+  ],
+  "why": "Il cuore è un muscolo che pompa il sangue.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-032",
+  "type": "quiz",
+  "q": "Quante ossa ha di solito un adulto?",
+  "answer": "206",
+  "wrong": [
+   "186",
+   "226",
+   "306"
+  ],
+  "why": "Lo scheletro adulto ha di solito 206 ossa.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-033",
+  "type": "quiz",
+  "q": "Qual è l’organo più grande del corpo umano?",
+  "answer": "Pelle",
+  "wrong": [
+   "Cuore",
+   "Cervello",
+   "Stomaco"
+  ],
+  "why": "La pelle ricopre tutto il corpo.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-034",
+  "type": "quiz",
+  "q": "Quale forza attira gli oggetti verso terra?",
+  "answer": "Gravità",
+  "wrong": [
+   "Magnetismo",
+   "Attrito",
+   "Elettricità"
+  ],
+  "why": "È per la gravità che le cose cadono.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-035",
+  "type": "quiz",
+  "q": "Come si chiama il centro di un atomo?",
+  "answer": "Nucleo",
+  "wrong": [
+   "Elettrone",
+   "Molecola",
+   "Orbita"
+  ],
+  "why": "Il nucleo è minuscolo ma ha quasi tutta la massa.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-036",
+  "type": "quiz",
+  "q": "Quale pianeta è famoso per i suoi grandi anelli?",
+  "answer": "Saturno",
+  "wrong": [
+   "Marte",
+   "Mercurio",
+   "Venere"
+  ],
+  "why": "Gli anelli di Saturno sono di ghiaccio e roccia.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-037",
+  "type": "quiz",
+  "q": "Qual è il simbolo chimico dell’oro?",
+  "answer": "Au",
+  "wrong": [
+   "Ag",
+   "Or",
+   "Gd"
+  ],
+  "why": "Au viene dalla parola latina «aurum».",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-038",
+  "type": "quiz",
+  "q": "Quanto impiega la Terra a girare intorno al Sole?",
+  "answer": "Circa un anno",
+  "wrong": [
+   "Circa un giorno",
+   "Circa un mese",
+   "Circa una settimana"
+  ],
+  "why": "Un giro completo dura circa 365 giorni.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-039",
+  "type": "quiz",
+  "q": "Come si chiama il passaggio da vapore ad acqua?",
+  "answer": "Condensazione",
+  "wrong": [
+   "Evaporazione",
+   "Fusione",
+   "Solidificazione"
+  ],
+  "why": "Come le gocce che si formano su un bicchiere freddo.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-040",
+  "type": "quiz",
+  "q": "Quali cellule del sangue trasportano l’ossigeno?",
+  "answer": "Globuli rossi",
+  "wrong": [
+   "Globuli bianchi",
+   "Piastrine",
+   "Neuroni"
+  ],
+  "why": "Portano l’ossigeno dai polmoni a tutto il corpo.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-041",
+  "type": "quiz",
+  "q": "Che cosa misura un termometro?",
+  "answer": "Temperatura",
+  "wrong": [
+   "Pressione",
+   "Peso",
+   "Velocità"
+  ],
+  "why": "Dice quanto qualcosa è caldo o freddo.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-042",
+  "type": "quiz",
+  "q": "Quale gas forma la maggior parte dell’aria?",
+  "answer": "Azoto",
+  "wrong": [
+   "Ossigeno",
+   "Anidride carbonica",
+   "Argon"
+  ],
+  "why": "Circa il 78% dell’aria è azoto.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-043",
+  "type": "quiz",
+  "q": "Quale vitamina produce la pelle con la luce del sole?",
+  "answer": "Vitamina D",
+  "wrong": [
+   "Vitamina C",
+   "Vitamina A",
+   "Vitamina K"
+  ],
+  "why": "Il sole aiuta la pelle a produrre vitamina D.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-044",
+  "type": "quiz",
+  "q": "Quante cavità ha il cuore umano?",
+  "answer": "4",
+  "wrong": [
+   "2",
+   "3",
+   "6"
+  ],
+  "why": "Due atri e due ventricoli.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-045",
+  "type": "quiz",
+  "q": "Quale metallo è liquido a temperatura ambiente?",
+  "answer": "Mercurio",
+  "wrong": [
+   "Ferro",
+   "Rame",
+   "Argento"
+  ],
+  "why": "Il mercurio resta liquido a temperatura ambiente.",
+  "cat": "science"
+ },
+ {
+  "id": "it-quiz-046",
+  "type": "quiz",
+  "q": "Qual è l’animale terrestre più veloce?",
+  "answer": "Ghepardo",
+  "wrong": [
+   "Leone",
+   "Cavallo",
+   "Gazzella"
+  ],
+  "why": "Nessun altro animale terrestre corre così veloce.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-047",
+  "type": "quiz",
+  "q": "Qual è l’animale più grande del mondo?",
+  "answer": "Balenottera azzurra",
+  "wrong": [
+   "Elefante",
+   "Squalo balena",
+   "Giraffa"
+  ],
+  "why": "È il più grande animale vivente.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-048",
+  "type": "quiz",
+  "q": "Qual è l’animale più alto del mondo?",
+  "answer": "Giraffa",
+  "wrong": [
+   "Elefante",
+   "Cammello",
+   "Struzzo"
+  ],
+  "why": "Merito delle zampe e del collo lunghissimi.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-049",
+  "type": "quiz",
+  "q": "Quante zampe ha un ragno?",
+  "answer": "8",
+  "wrong": [
+   "6",
+   "10",
+   "12"
+  ],
+  "why": "I ragni hanno otto zampe, gli insetti sei.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-050",
+  "type": "quiz",
+  "q": "Quante zampe ha un insetto adulto?",
+  "answer": "6",
+  "wrong": [
+   "4",
+   "8",
+   "10"
+  ],
+  "why": "Gli insetti hanno tre paia di zampe.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-051",
+  "type": "quiz",
+  "q": "Che cosa diventa un bruco?",
+  "answer": "Farfalla",
+  "wrong": [
+   "Ape",
+   "Coccinella",
+   "Libellula"
+  ],
+  "why": "Il bruco si trasforma in farfalla.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-052",
+  "type": "quiz",
+  "q": "Quale di questi uccelli non vola?",
+  "answer": "Pinguino",
+  "wrong": [
+   "Aquila",
+   "Gufo",
+   "Passero"
+  ],
+  "why": "Il pinguino usa le ali per nuotare.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-053",
+  "type": "quiz",
+  "q": "Quale mammifero sa volare davvero?",
+  "answer": "Pipistrello",
+  "wrong": [
+   "Scoiattolo volante",
+   "Petauro dello zucchero",
+   "Procione"
+  ],
+  "why": "Il pipistrello vola, lo scoiattolo volante plana.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-054",
+  "type": "quiz",
+  "q": "Che cosa mangia soprattutto il panda gigante?",
+  "answer": "Bambù",
+  "wrong": [
+   "Pesce",
+   "Insetti",
+   "Frutta"
+  ],
+  "why": "Il bambù è quasi tutta la sua dieta.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-055",
+  "type": "quiz",
+  "q": "Come si chiamano gli animali che mangiano solo piante?",
+  "answer": "Erbivori",
+  "wrong": [
+   "Carnivori",
+   "Onnivori",
+   "Predatori"
+  ],
+  "why": "La mucca e il coniglio sono erbivori.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-056",
+  "type": "quiz",
+  "q": "A quale gruppo di animali appartengono le rane?",
+  "answer": "Anfibi",
+  "wrong": [
+   "Rettili",
+   "Mammiferi",
+   "Pesci"
+  ],
+  "why": "Come le salamandre e i tritoni.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-057",
+  "type": "quiz",
+  "q": "A quale gruppo di animali appartengono le balene?",
+  "answer": "Mammiferi",
+  "wrong": [
+   "Pesci",
+   "Rettili",
+   "Anfibi"
+  ],
+  "why": "Respirano aria e allattano i piccoli.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-058",
+  "type": "quiz",
+  "q": "Quanti cuori ha un polpo?",
+  "answer": "3",
+  "wrong": [
+   "1",
+   "2",
+   "8"
+  ],
+  "why": "Il polpo ha tre cuori.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-059",
+  "type": "quiz",
+  "q": "Come si chiama il piccolo della rana?",
+  "answer": "Girino",
+  "wrong": [
+   "Pulcino",
+   "Cucciolo",
+   "Bruco"
+  ],
+  "why": "Il girino vive in acqua finché diventa rana.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-060",
+  "type": "quiz",
+  "q": "Quale insetto fa il miele?",
+  "answer": "Ape",
+  "wrong": [
+   "Farfalla",
+   "Coccinella",
+   "Cavalletta"
+  ],
+  "why": "Le api fanno il miele con il nettare dei fiori.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-061",
+  "type": "quiz",
+  "q": "Qual è l’uccello vivente più grande?",
+  "answer": "Struzzo",
+  "wrong": [
+   "Emù",
+   "Aquila",
+   "Pinguino"
+  ],
+  "why": "Lo struzzo è l’uccello più grande e più pesante.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-062",
+  "type": "quiz",
+  "q": "Qual è il felino più grande del mondo?",
+  "answer": "Tigre",
+  "wrong": [
+   "Leone",
+   "Leopardo",
+   "Giaguaro"
+  ],
+  "why": "La tigre è il più grande di tutti i felini.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-063",
+  "type": "quiz",
+  "q": "Dove vivono gli orsi polari in natura?",
+  "answer": "Artide",
+  "wrong": [
+   "Antartide",
+   "Sahara",
+   "Amazzonia"
+  ],
+  "why": "Vivono intorno al Polo Nord, non al Polo Sud.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-064",
+  "type": "quiz",
+  "q": "Quale di questi animali è un marsupiale?",
+  "answer": "Koala",
+  "wrong": [
+   "Panda gigante",
+   "Gorilla",
+   "Zebra"
+  ],
+  "why": "Il koala porta il piccolo in una tasca.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-065",
+  "type": "quiz",
+  "q": "Con che cosa respirano i delfini?",
+  "answer": "Polmoni",
+  "wrong": [
+   "Branchie",
+   "Pelle",
+   "Pinne"
+  ],
+  "why": "Sono mammiferi e risalgono per respirare.",
+  "cat": "animals"
+ },
+ {
+  "id": "it-quiz-066",
+  "type": "quiz",
+  "q": "Con quale cereale si fa il sushi?",
+  "answer": "Riso",
+  "wrong": [
+   "Grano",
+   "Avena",
+   "Orzo"
+  ],
+  "why": "Il riso del sushi è condito con aceto.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-067",
+  "type": "quiz",
+  "q": "Con quale frutto si fa il guacamole?",
+  "answer": "Avocado",
+  "wrong": [
+   "Mango",
+   "Banana",
+   "Papaya"
+  ],
+  "why": "Il guacamole è avocado schiacciato e condito.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-068",
+  "type": "quiz",
+  "q": "Di che cosa è fatto soprattutto l’hummus?",
+  "answer": "Ceci",
+  "wrong": [
+   "Lenticchie",
+   "Arachidi",
+   "Mais"
+  ],
+  "why": "Ceci schiacciati con sesamo e limone.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-069",
+  "type": "quiz",
+  "q": "Da quale paese viene la paella?",
+  "answer": "Spagna",
+  "wrong": [
+   "Francia",
+   "Messico",
+   "Grecia"
+  ],
+  "why": "La paella viene dalla zona di Valencia.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-070",
+  "type": "quiz",
+  "q": "Che cosa si sbatte per fare il burro?",
+  "answer": "Panna",
+  "wrong": [
+   "Acqua",
+   "Olio",
+   "Succo"
+  ],
+  "why": "La panna sbattuta a lungo diventa burro.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-071",
+  "type": "quiz",
+  "q": "Da quale pianta viene il cioccolato?",
+  "answer": "Cacao",
+  "wrong": [
+   "Caffè",
+   "Vaniglia",
+   "Cocco"
+  ],
+  "why": "Si fa con semi di cacao tostati.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-072",
+  "type": "quiz",
+  "q": "Con quale frutta secca si fa il marzapane?",
+  "answer": "Mandorle",
+  "wrong": [
+   "Noci",
+   "Anacardi",
+   "Pistacchi"
+  ],
+  "why": "Mandorle tritate e zucchero.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-073",
+  "type": "quiz",
+  "q": "Con che cosa si fa il tofu?",
+  "answer": "Soia",
+  "wrong": [
+   "Fagioli rossi",
+   "Lenticchie",
+   "Ceci"
+  ],
+  "why": "Si fa con latte di soia cagliato e pressato.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-074",
+  "type": "quiz",
+  "q": "Su quale albero crescono i datteri?",
+  "answer": "Palma",
+  "wrong": [
+   "Quercia",
+   "Pino",
+   "Melo"
+  ],
+  "why": "Crescono in grappoli sulla palma da dattero.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-075",
+  "type": "quiz",
+  "q": "Di quale cucina è tipico il kimchi?",
+  "answer": "Coreana",
+  "wrong": [
+   "Giapponese",
+   "Thailandese",
+   "Indiana"
+  ],
+  "why": "Sono verdure fermentate, comuni in Corea.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-076",
+  "type": "quiz",
+  "q": "Con quali semi si fa la tahina?",
+  "answer": "Sesamo",
+  "wrong": [
+   "Girasole",
+   "Zucca",
+   "Lino"
+  ],
+  "why": "La tahina è una crema di sesamo macinato.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-077",
+  "type": "quiz",
+  "q": "Quale ortaggio fa piangere quando lo tagli?",
+  "answer": "Cipolla",
+  "wrong": [
+   "Carota",
+   "Patata",
+   "Cetriolo"
+  ],
+  "why": "Libera un gas che irrita gli occhi.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-078",
+  "type": "quiz",
+  "q": "Da quale paese vengono i tacos?",
+  "answer": "Messico",
+  "wrong": [
+   "Spagna",
+   "Perù",
+   "Brasile"
+  ],
+  "why": "Sono tortillas farcite, tipiche del Messico.",
+  "cat": "food"
+ },
+ {
+  "id": "it-quiz-079",
+  "type": "quiz",
+  "q": "Quanti giocatori ha in campo una squadra di calcio?",
+  "answer": "11",
+  "wrong": [
+   "9",
+   "10",
+   "12"
+  ],
+  "why": "Dieci giocatori di movimento e un portiere.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-080",
+  "type": "quiz",
+  "q": "Quanti giocatori per squadra ci sono in campo nel basket?",
+  "answer": "5",
+  "wrong": [
+   "4",
+   "6",
+   "7"
+  ],
+  "why": "Nel basket si gioca cinque contro cinque.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-081",
+  "type": "quiz",
+  "q": "Quanti giocatori per squadra ci sono nella pallavolo?",
+  "answer": "6",
+  "wrong": [
+   "4",
+   "5",
+   "7"
+  ],
+  "why": "Ogni squadra ha sei giocatori in campo.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-082",
+  "type": "quiz",
+  "q": "Quante buche ha un giro completo di golf?",
+  "answer": "18",
+  "wrong": [
+   "9",
+   "12",
+   "24"
+  ],
+  "why": "Un giro completo è di 18 buche.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-083",
+  "type": "quiz",
+  "q": "Quale pezzo degli scacchi si muove a L?",
+  "answer": "Cavallo",
+  "wrong": [
+   "Torre",
+   "Regina",
+   "Pedone"
+  ],
+  "why": "Due caselle in un verso e una di lato.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-084",
+  "type": "quiz",
+  "q": "In quale sport si gioca con un disco sul ghiaccio?",
+  "answer": "Hockey su ghiaccio",
+  "wrong": [
+   "Curling",
+   "Pattinaggio",
+   "Sci"
+  ],
+  "why": "Il disco è piatto e fatto di gomma dura.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-085",
+  "type": "quiz",
+  "q": "Quanto è lunga all’incirca una maratona?",
+  "answer": "42 km",
+  "wrong": [
+   "10 km",
+   "21 km",
+   "100 km"
+  ],
+  "why": "Per la precisione, 42,195 chilometri.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-086",
+  "type": "quiz",
+  "q": "In quale stile si nuota a pancia in su?",
+  "answer": "Dorso",
+  "wrong": [
+   "Farfalla",
+   "Rana",
+   "Stile libero"
+  ],
+  "why": "Nel dorso si nuota guardando in alto.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-087",
+  "type": "quiz",
+  "q": "Quanti giocatori difendono in un campo da baseball?",
+  "answer": "9",
+  "wrong": [
+   "7",
+   "10",
+   "11"
+  ],
+  "why": "La squadra in difesa ha nove giocatori.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-088",
+  "type": "quiz",
+  "q": "Quanto dura una partita di calcio senza recupero?",
+  "answer": "90 minuti",
+  "wrong": [
+   "60 minuti",
+   "80 minuti",
+   "100 minuti"
+  ],
+  "why": "Due tempi da 45 minuti.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-089",
+  "type": "quiz",
+  "q": "In quale sport si conta 15, 30, 40?",
+  "answer": "Tennis",
+  "wrong": [
+   "Badminton",
+   "Ping pong",
+   "Pallavolo"
+  ],
+  "why": "Dopo il 40 si vince il gioco.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-090",
+  "type": "quiz",
+  "q": "Quanto misura un giro della pista di atletica?",
+  "answer": "400 m",
+  "wrong": [
+   "200 m",
+   "800 m",
+   "1000 m"
+  ],
+  "why": "Si misura nella corsia interna.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-091",
+  "type": "quiz",
+  "q": "Con quale cartellino viene espulso un calciatore?",
+  "answer": "Cartellino rosso",
+  "wrong": [
+   "Cartellino giallo",
+   "Cartellino blu",
+   "Cartellino verde"
+  ],
+  "why": "Con il rosso diretto lascia il campo.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-092",
+  "type": "quiz",
+  "q": "Quanti punti vale un tiro libero nel basket?",
+  "answer": "1",
+  "wrong": [
+   "2",
+   "3",
+   "4"
+  ],
+  "why": "Ogni tiro libero segnato vale un punto.",
+  "cat": "sport"
+ },
+ {
+  "id": "it-quiz-093",
+  "type": "quiz",
+  "q": "Qual è il plurale di «uovo»?",
+  "answer": "uova",
+  "wrong": [
+   "uovi",
+   "uove",
+   "uovoi"
+  ],
+  "why": "Un uovo, due uova.",
+  "cat": "language"
+ },
+ {
+  "id": "it-quiz-094",
+  "type": "quiz",
+  "q": "Quale parola è scritta bene?",
+  "answer": "Conoscenza",
+  "wrong": [
+   "Conoscienza",
+   "Conosenza",
+   "Connoscenza"
+  ],
+  "why": "Conoscenza si scrive senza la i.",
+  "cat": "language"
+ },
+ {
+  "id": "it-quiz-095",
+  "type": "quiz",
+  "q": "Qual è il contrario di «generoso»?",
+  "answer": "avaro",
+  "wrong": [
+   "gentile",
+   "allegro",
+   "affettuoso"
+  ],
+  "why": "Chi è generoso dà, chi è avaro tiene tutto.",
+  "cat": "language"
+ },
+ {
+  "id": "it-quiz-096",
+  "type": "quiz",
+  "q": "Quale parola vuol dire lo stesso di «rapido»?",
+  "answer": "veloce",
+  "wrong": [
+   "lento",
+   "pesante",
+   "calmo"
+  ],
+  "why": "Rapido e veloce sono sinonimi.",
+  "cat": "language"
+ },
+ {
+  "id": "it-quiz-097",
+  "type": "quiz",
+  "q": "Qual è il fiume più lungo d’Italia?",
+  "answer": "Po",
+  "wrong": [
+   "Adige",
+   "Tevere",
+   "Arno"
+  ],
+  "why": "Il Po è lungo circa 650 chilometri.",
+  "cat": "language"
+ },
+ {
+  "id": "it-quiz-098",
+  "type": "quiz",
+  "q": "Quante regioni ha l’Italia?",
+  "answer": "20",
+  "wrong": [
+   "18",
+   "19",
+   "21"
+  ],
+  "why": "Sono 20 regioni.",
+  "cat": "language"
+ },
+ {
+  "id": "it-quiz-099",
+  "type": "quiz",
+  "q": "Completa: «Ieri io … un libro.»",
+  "answer": "ho letto",
+  "wrong": [
+   "ho leggiuto",
+   "sono letto",
+   "ho leggere"
+  ],
+  "why": "Leggere è irregolare: letto.",
+  "cat": "language"
+ },
+ {
+  "id": "it-quiz-100",
+  "type": "quiz",
+  "q": "Come si scrive correttamente?",
+  "answer": "Soqquadro",
+  "wrong": [
+   "Socquadro",
+   "Soquadro",
+   "Soccuadro"
+  ],
+  "why": "Mettere a soqquadro: si scrive con due q.",
+  "cat": "language"
+ },
+ {
+  "id": "it-quiz-101",
+  "type": "quiz",
+  "q": "Quante lettere ha l’alfabeto italiano tradizionale?",
+  "answer": "21",
+  "wrong": [
+   "24",
+   "26",
+   "19"
+  ],
+  "why": "Sono 21, senza j, k, w, x e y.",
+  "cat": "language"
+ },
+ {
+  "id": "it-quiz-102",
+  "type": "quiz",
+  "q": "Qual è l’isola più grande del Mediterraneo?",
+  "answer": "Sicilia",
+  "wrong": [
+   "Sardegna",
+   "Corsica",
+   "Creta"
+  ],
+  "why": "La Sicilia è di poco più grande della Sardegna.",
+  "cat": "language"
+ },
+ {
+  "id": "it-odd-001",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "33",
+  "wrong": [
+   "26",
+   "24",
+   "28"
+  ],
+  "why": "33 è dispari. Gli altri tre numeri sono pari.",
+  "cat": "numbers"
+ },
+ {
+  "id": "it-odd-002",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "51",
+  "wrong": [
+   "75",
+   "70",
+   "50"
+  ],
+  "why": "51 non è un multiplo di 5. Gli altri tre sì.",
+  "cat": "numbers"
+ },
+ {
+  "id": "it-odd-003",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "47",
+  "wrong": [
+   "28",
+   "48",
+   "24"
+  ],
+  "why": "47 è dispari. Gli altri tre numeri sono pari.",
+  "cat": "numbers"
+ },
+ {
+  "id": "it-odd-004",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "29",
+  "wrong": [
+   "85",
+   "20",
+   "80"
+  ],
+  "why": "29 non è un multiplo di 5. Gli altri tre sì.",
+  "cat": "numbers"
+ },
+ {
+  "id": "it-odd-005",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "49",
+  "wrong": [
+   "44",
+   "28",
+   "22"
+  ],
+  "why": "49 è dispari. Gli altri tre numeri sono pari.",
+  "cat": "numbers"
+ },
+ {
+  "id": "it-odd-006",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "31",
+  "wrong": [
+   "30",
+   "95",
+   "90"
+  ],
+  "why": "31 non è un multiplo di 5. Gli altri tre sì.",
+  "cat": "numbers"
+ },
+ {
+  "id": "it-odd-007",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "87",
+  "wrong": [
+   "32",
+   "34",
+   "84"
+  ],
+  "why": "87 è dispari. Gli altri tre numeri sono pari.",
+  "cat": "numbers"
+ },
+ {
+  "id": "it-odd-008",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "91",
+  "wrong": [
+   "90",
+   "35",
+   "30"
+  ],
+  "why": "91 non è un multiplo di 5. Gli altri tre sì.",
+  "cat": "numbers"
+ },
+ {
+  "id": "it-odd-009",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "49",
+  "wrong": [
+   "92",
+   "48",
+   "96"
+  ],
+  "why": "49 è dispari. Gli altri tre numeri sono pari.",
+  "cat": "numbers"
+ },
+ {
+  "id": "it-odd-010",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Colino",
+  "wrong": [
+   "Pennarello",
+   "Matita",
+   "Temperamatite"
+  ],
+  "why": "L’intruso è «Colino». Gli altri tre sono cose per la scuola.",
+  "cat": "stationery"
+ },
+ {
+  "id": "it-odd-011",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Pallamano",
+  "wrong": [
+   "Cuoco",
+   "Agricoltore",
+   "Infermiere"
+  ],
+  "why": "L’intruso è «Pallamano». Gli altri tre sono mestieri.",
+  "cat": "jobs"
+ },
+ {
+  "id": "it-odd-012",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Piede",
+  "wrong": [
+   "Quadrato",
+   "Pentagono",
+   "Ovale"
+  ],
+  "why": "L’intruso è «Piede». Gli altri tre sono forme geometriche.",
+  "cat": "shapes"
+ },
+ {
+  "id": "it-odd-013",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Microonde",
+  "wrong": [
+   "Autobus",
+   "Moto",
+   "Barca"
+  ],
+  "why": "L’intruso è «Microonde». Gli altri tre sono mezzi di trasporto.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "it-odd-014",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Sedano",
+  "wrong": [
+   "Falco",
+   "Pavone",
+   "Fenicottero"
+  ],
+  "why": "L’intruso è «Sedano». Gli altri tre sono uccelli.",
+  "cat": "birds"
+ },
+ {
+  "id": "it-odd-015",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Pioggia",
+  "wrong": [
+   "Venerdì",
+   "Mercoledì",
+   "Martedì"
+  ],
+  "why": "L’intruso è «Pioggia». Gli altri tre sono giorni della settimana.",
+  "cat": "days"
+ },
+ {
+  "id": "it-odd-016",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Pinza",
+  "wrong": [
+   "Caffè",
+   "Cioccolata calda",
+   "Succo"
+  ],
+  "why": "L’intruso è «Pinza». Gli altri tre sono bevande.",
+  "cat": "drinks"
+ },
+ {
+  "id": "it-odd-017",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Barca",
+  "wrong": [
+   "Banana",
+   "Mango",
+   "Melograno"
+  ],
+  "why": "L’intruso è «Barca». Gli altri tre sono frutti.",
+  "cat": "fruits"
+ },
+ {
+  "id": "it-odd-018",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Triangolo",
+  "wrong": [
+   "Turchese",
+   "Verde",
+   "Giallo"
+  ],
+  "why": "L’intruso è «Triangolo». Gli altri tre sono colori.",
+  "cat": "colors"
+ },
+ {
+  "id": "it-odd-019",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Ananas",
+  "wrong": [
+   "Sedia",
+   "Tavolo",
+   "Armadio"
+  ],
+  "why": "L’intruso è «Ananas». Gli altri tre sono mobili.",
+  "cat": "furniture"
+ },
+ {
+  "id": "it-odd-020",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Ingegnere",
+  "wrong": [
+   "Nettuno",
+   "Urano",
+   "Saturno"
+  ],
+  "why": "L’intruso è «Ingegnere». Gli altri tre sono pianeti.",
+  "cat": "planets"
+ },
+ {
+  "id": "it-odd-021",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Pantaloni",
+  "wrong": [
+   "Sardina",
+   "Sgombro",
+   "Merluzzo"
+  ],
+  "why": "L’intruso è «Pantaloni». Gli altri tre sono pesci.",
+  "cat": "fish"
+ },
+ {
+  "id": "it-odd-022",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Temporale",
+  "wrong": [
+   "Seghetto",
+   "Chiave inglese",
+   "Trapano"
+  ],
+  "why": "L’intruso è «Temporale». Gli altri tre sono attrezzi.",
+  "cat": "tools"
+ },
+ {
+  "id": "it-odd-023",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Agosto",
+  "wrong": [
+   "Temperamatite",
+   "Gomma",
+   "Pennarello"
+  ],
+  "why": "L’intruso è «Agosto». Gli altri tre sono cose per la scuola.",
+  "cat": "stationery"
+ },
+ {
+  "id": "it-odd-024",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Esagono",
+  "wrong": [
+   "Frigorifero",
+   "Ventilatore",
+   "Microonde"
+  ],
+  "why": "L’intruso è «Esagono». Gli altri tre sono elettrodomestici.",
+  "cat": "appliances"
+ },
+ {
+  "id": "it-odd-025",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Cavolo",
+  "wrong": [
+   "Cioccolata calda",
+   "Limonata",
+   "Caffè"
+  ],
+  "why": "L’intruso è «Cavolo». Gli altri tre sono bevande.",
+  "cat": "drinks"
+ },
+ {
+  "id": "it-odd-026",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Turchese",
+  "wrong": [
+   "Scarabeo",
+   "Farfalla",
+   "Ape"
+  ],
+  "why": "L’intruso è «Turchese». Gli altri tre sono insetti.",
+  "cat": "insects"
+ },
+ {
+  "id": "it-odd-027",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Matita",
+  "wrong": [
+   "Aspirapolvere",
+   "Condizionatore",
+   "Lavatrice"
+  ],
+  "why": "L’intruso è «Matita». Gli altri tre sono elettrodomestici.",
+  "cat": "appliances"
+ },
+ {
+  "id": "it-odd-028",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Pioggia",
+  "wrong": [
+   "Novembre",
+   "Gennaio",
+   "Luglio"
+  ],
+  "why": "L’intruso è «Pioggia». Gli altri tre sono mesi.",
+  "cat": "months"
+ },
+ {
+  "id": "it-odd-029",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Armadio",
+  "wrong": [
+   "Caffè",
+   "Latte",
+   "Acqua"
+  ],
+  "why": "L’intruso è «Armadio». Gli altri tre sono bevande.",
+  "cat": "drinks"
+ },
+ {
+  "id": "it-odd-030",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Triangolo",
+  "wrong": [
+   "Gennaio",
+   "Luglio",
+   "Dicembre"
+  ],
+  "why": "L’intruso è «Triangolo». Gli altri tre sono mesi.",
+  "cat": "months"
+ },
+ {
+  "id": "it-odd-031",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Succo",
+  "wrong": [
+   "Ottobre",
+   "Settembre",
+   "Agosto"
+  ],
+  "why": "L’intruso è «Succo». Gli altri tre sono mesi.",
+  "cat": "months"
+ },
+ {
+  "id": "it-odd-032",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Squalo",
+  "wrong": [
+   "Tè",
+   "Acqua",
+   "Cioccolata calda"
+  ],
+  "why": "L’intruso è «Squalo». Gli altri tre sono bevande.",
+  "cat": "drinks"
+ },
+ {
+  "id": "it-odd-033",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Scarabeo",
+  "wrong": [
+   "Pesce rosso",
+   "Tonno",
+   "Merluzzo"
+  ],
+  "why": "L’intruso è «Scarabeo». Gli altri tre sono pesci.",
+  "cat": "fish"
+ },
+ {
+  "id": "it-odd-034",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Judo",
+  "wrong": [
+   "Bianco",
+   "Nero",
+   "Verde"
+  ],
+  "why": "L’intruso è «Judo». Gli altri tre sono colori.",
+  "cat": "colors"
+ },
+ {
+  "id": "it-odd-035",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Passero",
+  "wrong": [
+   "Coccinella",
+   "Ape",
+   "Cavalletta"
+  ],
+  "why": "L’intruso è «Passero». Gli altri tre sono insetti.",
+  "cat": "insects"
+ },
+ {
+  "id": "it-odd-036",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Sabato",
+  "wrong": [
+   "Pinza",
+   "Cacciavite",
+   "Martello"
+  ],
+  "why": "L’intruso è «Sabato». Gli altri tre sono attrezzi.",
+  "cat": "tools"
+ },
+ {
+  "id": "it-odd-037",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Judo",
+  "wrong": [
+   "Latte",
+   "Limonata",
+   "Cioccolata calda"
+  ],
+  "why": "L’intruso è «Judo». Gli altri tre sono bevande.",
+  "cat": "drinks"
+ },
+ {
+  "id": "it-odd-038",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Sardina",
+  "wrong": [
+   "Ape",
+   "Scarabeo",
+   "Cavalletta"
+  ],
+  "why": "L’intruso è «Sardina». Gli altri tre sono insetti.",
+  "cat": "insects"
+ },
+ {
+  "id": "it-odd-039",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Quadrato",
+  "wrong": [
+   "Chiave inglese",
+   "Seghetto",
+   "Pinza"
+  ],
+  "why": "L’intruso è «Quadrato». Gli altri tre sono attrezzi.",
+  "cat": "tools"
+ },
+ {
+  "id": "it-odd-040",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Giove",
+  "wrong": [
+   "Triangolo",
+   "Esagono",
+   "Quadrato"
+  ],
+  "why": "L’intruso è «Giove». Gli altri tre sono forme geometriche.",
+  "cat": "shapes"
+ },
+ {
+  "id": "it-odd-041",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Marzo",
+  "wrong": [
+   "Condizionatore",
+   "Aspirapolvere",
+   "Frigorifero"
+  ],
+  "why": "L’intruso è «Marzo». Gli altri tre sono elettrodomestici.",
+  "cat": "appliances"
+ },
+ {
+  "id": "it-odd-042",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Lampone",
+  "wrong": [
+   "Quaderno",
+   "Temperamatite",
+   "Colla"
+  ],
+  "why": "L’intruso è «Lampone». Gli altri tre sono cose per la scuola.",
+  "cat": "stationery"
+ },
+ {
+  "id": "it-odd-043",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Melograno",
+  "wrong": [
+   "Chiave inglese",
+   "Pinza",
+   "Metro a nastro"
+  ],
+  "why": "L’intruso è «Melograno». Gli altri tre sono attrezzi.",
+  "cat": "tools"
+ },
+ {
+  "id": "it-odd-044",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Padella",
+  "wrong": [
+   "Uva",
+   "Ciliegia",
+   "Pera"
+  ],
+  "why": "L’intruso è «Padella». Gli altri tre sono frutti.",
+  "cat": "fruits"
+ },
+ {
+  "id": "it-odd-045",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Berretto",
+  "wrong": [
+   "Tennis",
+   "Calcio",
+   "Pallamano"
+  ],
+  "why": "L’intruso è «Berretto». Gli altri tre sono sport.",
+  "cat": "sports"
+ },
+ {
+  "id": "it-odd-046",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Forchetta",
+  "wrong": [
+   "Sedia",
+   "Armadio",
+   "Tavolo"
+  ],
+  "why": "L’intruso è «Forchetta». Gli altri tre sono mobili.",
+  "cat": "furniture"
+ },
+ {
+  "id": "it-odd-047",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Grigio",
+  "wrong": [
+   "Giugno",
+   "Luglio",
+   "Aprile"
+  ],
+  "why": "L’intruso è «Grigio». Gli altri tre sono mesi.",
+  "cat": "months"
+ },
+ {
+  "id": "it-odd-048",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Zanzara",
+  "wrong": [
+   "Berretto",
+   "Gonna",
+   "Pantaloni"
+  ],
+  "why": "L’intruso è «Zanzara». Gli altri tre sono vestiti.",
+  "cat": "clothes"
+ },
+ {
+  "id": "it-odd-049",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Cavalletta",
+  "wrong": [
+   "Domenica",
+   "Venerdì",
+   "Martedì"
+  ],
+  "why": "L’intruso è «Cavalletta». Gli altri tre sono giorni della settimana.",
+  "cat": "days"
+ },
+ {
+  "id": "it-odd-050",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Autobus",
+  "wrong": [
+   "Forno",
+   "Lavatrice",
+   "Frigorifero"
+  ],
+  "why": "L’intruso è «Autobus». Gli altri tre sono elettrodomestici.",
+  "cat": "appliances"
+ },
+ {
+  "id": "it-odd-051",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Ravanello",
+  "wrong": [
+   "Marte",
+   "Terra",
+   "Nettuno"
+  ],
+  "why": "L’intruso è «Ravanello». Gli altri tre sono pianeti.",
+  "cat": "planets"
+ },
+ {
+  "id": "it-odd-052",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Tavolo",
+  "wrong": [
+   "Banana",
+   "Pera",
+   "Ciliegia"
+  ],
+  "why": "L’intruso è «Tavolo». Gli altri tre sono frutti.",
+  "cat": "fruits"
+ },
+ {
+  "id": "it-odd-053",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Cappotto",
+  "wrong": [
+   "Tazza",
+   "Cucchiaio",
+   "Mestolo"
+  ],
+  "why": "L’intruso è «Cappotto». Gli altri tre sono utensili da cucina.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "it-odd-054",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Fornaio",
+  "wrong": [
+   "Calcio",
+   "Pallavolo",
+   "Nuoto"
+  ],
+  "why": "L’intruso è «Fornaio». Gli altri tre sono sport.",
+  "cat": "sports"
+ },
+ {
+  "id": "it-odd-055",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Neve",
+  "wrong": [
+   "Ravanello",
+   "Sedano",
+   "Aglio"
+  ],
+  "why": "L’intruso è «Neve». Gli altri tre sono verdure.",
+  "cat": "vegetables"
+ },
+ {
+  "id": "it-odd-056",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Forno",
+  "wrong": [
+   "Matita",
+   "Quaderno",
+   "Gomma"
+  ],
+  "why": "L’intruso è «Forno». Gli altri tre sono cose per la scuola.",
+  "cat": "stationery"
+ },
+ {
+  "id": "it-odd-057",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Succo",
+  "wrong": [
+   "Cavolo",
+   "Cavolfiore",
+   "Aglio"
+  ],
+  "why": "L’intruso è «Succo». Gli altri tre sono verdure.",
+  "cat": "vegetables"
+ },
+ {
+  "id": "it-odd-058",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Aquila",
+  "wrong": [
+   "Merluzzo",
+   "Trota",
+   "Tonno"
+  ],
+  "why": "L’intruso è «Aquila». Gli altri tre sono pesci.",
+  "cat": "fish"
+ },
+ {
+  "id": "it-odd-059",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Anguria",
+  "wrong": [
+   "Bocca",
+   "Mano",
+   "Ginocchio"
+  ],
+  "why": "L’intruso è «Anguria». Gli altri tre sono parti del corpo.",
+  "cat": "body"
+ },
+ {
+  "id": "it-odd-060",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Zaino",
+  "wrong": [
+   "Elicottero",
+   "Automobile",
+   "Aereo"
+  ],
+  "why": "L’intruso è «Zaino». Gli altri tre sono mezzi di trasporto.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "it-odd-061",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Letto",
+  "wrong": [
+   "Trapano",
+   "Seghetto",
+   "Martello"
+  ],
+  "why": "L’intruso è «Letto». Gli altri tre sono attrezzi.",
+  "cat": "tools"
+ },
+ {
+  "id": "it-odd-062",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Ananas",
+  "wrong": [
+   "Lunedì",
+   "Sabato",
+   "Mercoledì"
+  ],
+  "why": "L’intruso è «Ananas». Gli altri tre sono giorni della settimana.",
+  "cat": "days"
+ },
+ {
+  "id": "it-odd-063",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Aquila",
+  "wrong": [
+   "Pallavolo",
+   "Nuoto",
+   "Atletica"
+  ],
+  "why": "L’intruso è «Aquila». Gli altri tre sono sport.",
+  "cat": "sports"
+ },
+ {
+  "id": "it-odd-064",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Neve",
+  "wrong": [
+   "Caffè",
+   "Acqua",
+   "Cioccolata calda"
+  ],
+  "why": "L’intruso è «Neve». Gli altri tre sono bevande.",
+  "cat": "drinks"
+ },
+ {
+  "id": "it-odd-065",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Tonno",
+  "wrong": [
+   "Dicembre",
+   "Gennaio",
+   "Aprile"
+  ],
+  "why": "L’intruso è «Tonno». Gli altri tre sono mesi.",
+  "cat": "months"
+ },
+ {
+  "id": "it-odd-066",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Chiave inglese",
+  "wrong": [
+   "Mercoledì",
+   "Domenica",
+   "Martedì"
+  ],
+  "why": "L’intruso è «Chiave inglese». Gli altri tre sono giorni della settimana.",
+  "cat": "days"
+ },
+ {
+  "id": "it-odd-067",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Cappotto",
+  "wrong": [
+   "Grandine",
+   "Temporale",
+   "Neve"
+  ],
+  "why": "L’intruso è «Cappotto». Gli altri tre sono fenomeni atmosferici.",
+  "cat": "weather"
+ },
+ {
+  "id": "it-odd-068",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Scaffale",
+  "wrong": [
+   "Saturno",
+   "Urano",
+   "Mercurio"
+  ],
+  "why": "L’intruso è «Scaffale». Gli altri tre sono pianeti.",
+  "cat": "planets"
+ },
+ {
+  "id": "it-odd-069",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Falegname",
+  "wrong": [
+   "Neve",
+   "Brina",
+   "Vento"
+  ],
+  "why": "L’intruso è «Falegname». Gli altri tre sono fenomeni atmosferici.",
+  "cat": "weather"
+ },
+ {
+  "id": "it-odd-070",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Frigorifero",
+  "wrong": [
+   "Trota",
+   "Salmone",
+   "Tonno"
+  ],
+  "why": "L’intruso è «Frigorifero». Gli altri tre sono pesci.",
+  "cat": "fish"
+ },
+ {
+  "id": "it-odd-071",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Naso",
+  "wrong": [
+   "Matita",
+   "Quaderno",
+   "Colla"
+  ],
+  "why": "L’intruso è «Naso». Gli altri tre sono cose per la scuola.",
+  "cat": "stationery"
+ },
+ {
+  "id": "it-odd-072",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Pallamano",
+  "wrong": [
+   "Saturno",
+   "Nettuno",
+   "Urano"
+  ],
+  "why": "L’intruso è «Pallamano». Gli altri tre sono pianeti.",
+  "cat": "planets"
+ },
+ {
+  "id": "it-odd-073",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Spalla",
+  "wrong": [
+   "Elicottero",
+   "Bicicletta",
+   "Nave"
+  ],
+  "why": "L’intruso è «Spalla». Gli altri tre sono mezzi di trasporto.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "it-odd-074",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Dito",
+  "wrong": [
+   "Camicia",
+   "Maglione",
+   "Cappotto"
+  ],
+  "why": "L’intruso è «Dito». Gli altri tre sono vestiti.",
+  "cat": "clothes"
+ },
+ {
+  "id": "it-odd-075",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Esagono",
+  "wrong": [
+   "Caffè",
+   "Limonata",
+   "Succo"
+  ],
+  "why": "L’intruso è «Esagono». Gli altri tre sono bevande.",
+  "cat": "drinks"
+ },
+ {
+  "id": "it-odd-076",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Maglione",
+  "wrong": [
+   "Automobile",
+   "Aereo",
+   "Moto"
+  ],
+  "why": "L’intruso è «Maglione». Gli altri tre sono mezzi di trasporto.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "it-odd-077",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Lampone",
+  "wrong": [
+   "Merluzzo",
+   "Sgombro",
+   "Squalo"
+  ],
+  "why": "L’intruso è «Lampone». Gli altri tre sono pesci.",
+  "cat": "fish"
+ },
+ {
+  "id": "it-odd-078",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Pallacanestro",
+  "wrong": [
+   "Scarabeo",
+   "Coccinella",
+   "Formica"
+  ],
+  "why": "L’intruso è «Pallacanestro». Gli altri tre sono insetti.",
+  "cat": "insects"
+ },
+ {
+  "id": "it-odd-079",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Dicembre",
+  "wrong": [
+   "Scarabeo",
+   "Ape",
+   "Cavalletta"
+  ],
+  "why": "L’intruso è «Dicembre». Gli altri tre sono insetti.",
+  "cat": "insects"
+ },
+ {
+  "id": "it-odd-080",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Aquila",
+  "wrong": [
+   "Cioccolata calda",
+   "Latte",
+   "Acqua"
+  ],
+  "why": "L’intruso è «Aquila». Gli altri tre sono bevande.",
+  "cat": "drinks"
+ },
+ {
+  "id": "it-odd-081",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Vento",
+  "wrong": [
+   "Marte",
+   "Nettuno",
+   "Terra"
+  ],
+  "why": "L’intruso è «Vento». Gli altri tre sono pianeti.",
+  "cat": "planets"
+ },
+ {
+  "id": "it-odd-082",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Medico",
+  "wrong": [
+   "Moto",
+   "Barca",
+   "Bicicletta"
+  ],
+  "why": "L’intruso è «Medico». Gli altri tre sono mezzi di trasporto.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "it-odd-083",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Squalo",
+  "wrong": [
+   "Ciliegia",
+   "Mela",
+   "Mango"
+  ],
+  "why": "L’intruso è «Squalo». Gli altri tre sono frutti.",
+  "cat": "fruits"
+ },
+ {
+  "id": "it-odd-084",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Insegnante",
+  "wrong": [
+   "Gufo",
+   "Piccione",
+   "Pappagallo"
+  ],
+  "why": "L’intruso è «Insegnante». Gli altri tre sono uccelli.",
+  "cat": "birds"
+ },
+ {
+  "id": "it-odd-085",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Urano",
+  "wrong": [
+   "Neve",
+   "Brina",
+   "Grandine"
+  ],
+  "why": "L’intruso è «Urano». Gli altri tre sono fenomeni atmosferici.",
+  "cat": "weather"
+ },
+ {
+  "id": "it-odd-086",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Pennarello",
+  "wrong": [
+   "Melograno",
+   "Pera",
+   "Ciliegia"
+  ],
+  "why": "L’intruso è «Pennarello». Gli altri tre sono frutti.",
+  "cat": "fruits"
+ },
+ {
+  "id": "it-odd-087",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Treno",
+  "wrong": [
+   "Trota",
+   "Pesce rosso",
+   "Merluzzo"
+  ],
+  "why": "L’intruso è «Treno». Gli altri tre sono pesci.",
+  "cat": "fish"
+ },
+ {
+  "id": "it-odd-088",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Seghetto",
+  "wrong": [
+   "Tavolo",
+   "Armadio",
+   "Scrivania"
+  ],
+  "why": "L’intruso è «Seghetto». Gli altri tre sono mobili.",
+  "cat": "furniture"
+ },
+ {
+  "id": "it-odd-089",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Acqua",
+  "wrong": [
+   "Aspirapolvere",
+   "Lavatrice",
+   "Condizionatore"
+  ],
+  "why": "L’intruso è «Acqua». Gli altri tre sono elettrodomestici.",
+  "cat": "appliances"
+ },
+ {
+  "id": "it-odd-090",
+  "type": "odd",
+  "q": "Qual è l’intruso?",
+  "answer": "Turchese",
+  "wrong": [
+   "Aereo",
+   "Nave",
+   "Moto"
+  ],
+  "why": "L’intruso è «Turchese». Gli altri tre sono mezzi di trasporto.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "it-scramble-001",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "M B O L A A B",
+  "answer": "Bambola",
+  "wrong": [
+   "Tamburo",
+   "Cavallo",
+   "Cipolla"
+  ],
+  "why": "Le lettere formano la parola «Bambola»."
+ },
+ {
+  "id": "it-scramble-002",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "N C G O O I L I",
+  "answer": "Coniglio",
+  "wrong": [
+   "Occhiali",
+   "Orologio",
+   "Cammello"
+  ],
+  "why": "Le lettere formano la parola «Coniglio»."
+ },
+ {
+  "id": "it-scramble-003",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "R O S R S O I",
+  "answer": "Sorriso",
+  "wrong": [
+   "Violino",
+   "Inverno",
+   "Pioggia"
+  ],
+  "why": "Le lettere formano la parola «Sorriso»."
+ },
+ {
+  "id": "it-scramble-004",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "F G A A R F I",
+  "answer": "Giraffa",
+  "wrong": [
+   "Lampada",
+   "Valigia",
+   "Pioggia"
+  ],
+  "why": "Le lettere formano la parola «Giraffa»."
+ },
+ {
+  "id": "it-scramble-005",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A Q A I U L",
+  "answer": "Aquila",
+  "wrong": [
+   "Matita",
+   "Scuola",
+   "Giacca"
+  ],
+  "why": "Le lettere formano la parola «Aquila»."
+ },
+ {
+  "id": "it-scramble-006",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "U L L E O C C",
+  "answer": "Uccello",
+  "wrong": [
+   "Mercato",
+   "Cavallo",
+   "Cuscino"
+  ],
+  "why": "Le lettere formano la parola «Uccello»."
+ },
+ {
+  "id": "it-scramble-007",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "I R B C O F I",
+  "answer": "Forbici",
+  "wrong": [
+   "Giraffa",
+   "Violino",
+   "Cuscino"
+  ],
+  "why": "Le lettere formano la parola «Forbici»."
+ },
+ {
+  "id": "it-scramble-008",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A T E O M S R",
+  "answer": "Maestro",
+  "wrong": [
+   "Mercato",
+   "Bottone",
+   "Bambola"
+  ],
+  "why": "Le lettere formano la parola «Maestro»."
+ },
+ {
+  "id": "it-scramble-009",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E T P I A A N",
+  "answer": "Pianeta",
+  "wrong": [
+   "Arancia",
+   "Tappeto",
+   "Candela"
+  ],
+  "why": "Le lettere formano la parola «Pianeta»."
+ },
+ {
+  "id": "it-scramble-010",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "T O A V L O",
+  "answer": "Tavolo",
+  "wrong": [
+   "Gelato",
+   "Matita",
+   "Anatra"
+  ],
+  "why": "Le lettere formano la parola «Tavolo»."
+ },
+ {
+  "id": "it-scramble-011",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E N I O L M",
+  "answer": "Limone",
+  "wrong": [
+   "Nuvola",
+   "Stella",
+   "Cinema"
+  ],
+  "why": "Le lettere formano la parola «Limone»."
+ },
+ {
+  "id": "it-scramble-012",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "T I T C À",
+  "answer": "Città",
+  "wrong": [
+   "Tigre",
+   "Torta",
+   "Latte"
+  ],
+  "why": "Le lettere formano la parola «Città»."
+ },
+ {
+  "id": "it-scramble-013",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "N E N R I O V",
+  "answer": "Inverno",
+  "wrong": [
+   "Orologio",
+   "Bottone",
+   "Delfino"
+  ],
+  "why": "Le lettere formano la parola «Inverno»."
+ },
+ {
+  "id": "it-scramble-014",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E S M U O",
+  "answer": "Museo",
+  "wrong": [
+   "Miele",
+   "Pesce",
+   "Fiume"
+  ],
+  "why": "Le lettere formano la parola «Museo»."
+ },
+ {
+  "id": "it-scramble-015",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "I D A G N R I O",
+  "answer": "Giardino",
+  "wrong": [
+   "Montagna",
+   "Coniglio",
+   "Pomodoro"
+  ],
+  "why": "Le lettere formano la parola «Giardino»."
+ },
+ {
+  "id": "it-scramble-016",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "R T T O A",
+  "answer": "Torta",
+  "wrong": [
+   "Barca",
+   "Carta",
+   "Gatto"
+  ],
+  "why": "Le lettere formano la parola «Torta»."
+ },
+ {
+  "id": "it-scramble-017",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A R Z Z O",
+  "answer": "Razzo",
+  "wrong": [
+   "Zaino",
+   "Burro",
+   "Barca"
+  ],
+  "why": "Le lettere formano la parola «Razzo»."
+ },
+ {
+  "id": "it-scramble-018",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "O N I D F L E",
+  "answer": "Delfino",
+  "wrong": [
+   "Telefono",
+   "Cipolla",
+   "Forbici"
+  ],
+  "why": "Le lettere formano la parola «Delfino»."
+ },
+ {
+  "id": "it-scramble-019",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "U E O H Z C R C",
+  "answer": "Zucchero",
+  "wrong": [
+   "Telefono",
+   "Quaderno",
+   "Specchio"
+  ],
+  "why": "Le lettere formano la parola «Zucchero»."
+ },
+ {
+  "id": "it-scramble-020",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "T G T A O",
+  "answer": "Gatto",
+  "wrong": [
+   "Porta",
+   "Torta",
+   "Amico"
+  ],
+  "why": "Le lettere formano la parola «Gatto»."
+ },
+ {
+  "id": "it-scramble-021",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "F E M U I",
+  "answer": "Fiume",
+  "wrong": [
+   "Fiore",
+   "Miele",
+   "Museo"
+  ],
+  "why": "Le lettere formano la parola «Fiume»."
+ },
+ {
+  "id": "it-scramble-022",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "R C A B A",
+  "answer": "Barca",
+  "wrong": [
+   "Torta",
+   "Burro",
+   "Mucca"
+  ],
+  "why": "Le lettere formano la parola «Barca»."
+ },
+ {
+  "id": "it-scramble-023",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A H C I R A R T",
+  "answer": "Chitarra",
+  "wrong": [
+   "Giardino",
+   "Spiaggia",
+   "Zucchero"
+  ],
+  "why": "Le lettere formano la parola «Chitarra»."
+ },
+ {
+  "id": "it-scramble-024",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "P T A I O T",
+  "answer": "Piatto",
+  "wrong": [
+   "Scarpa",
+   "Anatra",
+   "Matita"
+  ],
+  "why": "Le lettere formano la parola «Piatto»."
+ },
+ {
+  "id": "it-scramble-025",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E R O I F",
+  "answer": "Fiore",
+  "wrong": [
+   "Miele",
+   "Tigre",
+   "Aereo"
+  ],
+  "why": "Le lettere formano la parola «Fiore»."
+ },
+ {
+  "id": "it-scramble-026",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "O M A T N G N A",
+  "answer": "Montagna",
+  "wrong": [
+   "Pomodoro",
+   "Giardino",
+   "Coniglio"
+  ],
+  "why": "Le lettere formano la parola «Montagna»."
+ },
+ {
+  "id": "it-scramble-027",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "G O L O I O O R",
+  "answer": "Orologio",
+  "wrong": [
+   "Occhiali",
+   "Coniglio",
+   "Giardino"
+  ],
+  "why": "Le lettere formano la parola «Orologio»."
+ },
+ {
+  "id": "it-scramble-028",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "B O R A E L",
+  "answer": "Albero",
+  "wrong": [
+   "Stella",
+   "Anatra",
+   "Pecora"
+  ],
+  "why": "Le lettere formano la parola «Albero»."
+ },
+ {
+  "id": "it-scramble-029",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "R O E C A P",
+  "answer": "Pecora",
+  "wrong": [
+   "Giacca",
+   "Albero",
+   "Carota"
+  ],
+  "why": "Le lettere formano la parola «Pecora»."
+ },
+ {
+  "id": "it-scramble-030",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "B O C O S",
+  "answer": "Bosco",
+  "wrong": [
+   "Amico",
+   "Museo",
+   "Isola"
+  ],
+  "why": "Le lettere formano la parola «Bosco»."
+ },
+ {
+  "id": "it-scramble-031",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "U C C A I N",
+  "answer": "Cucina",
+  "wrong": [
+   "Aquila",
+   "Banana",
+   "Giacca"
+  ],
+  "why": "Le lettere formano la parola «Cucina»."
+ },
+ {
+  "id": "it-scramble-032",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "L V N A U O",
+  "answer": "Nuvola",
+  "wrong": [
+   "Aquila",
+   "Anatra",
+   "Banana"
+  ],
+  "why": "Le lettere formano la parola «Nuvola»."
+ },
+ {
+  "id": "it-scramble-033",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A A R T C",
+  "answer": "Carta",
+  "wrong": [
+   "Gatto",
+   "Città",
+   "Porta"
+  ],
+  "why": "Le lettere formano la parola «Carta»."
+ },
+ {
+  "id": "it-scramble-034",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "L P L I C O A",
+  "answer": "Cipolla",
+  "wrong": [
+   "Cavallo",
+   "Violino",
+   "Uccello"
+  ],
+  "why": "Le lettere formano la parola «Cipolla»."
+ },
+ {
+  "id": "it-scramble-035",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "H C S E P O C I",
+  "answer": "Specchio",
+  "wrong": [
+   "Zucchero",
+   "Pomodoro",
+   "Coniglio"
+  ],
+  "why": "Le lettere formano la parola «Specchio»."
+ },
+ {
+  "id": "it-scramble-036",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A L M A A D P",
+  "answer": "Lampada",
+  "wrong": [
+   "Bambola",
+   "Fragola",
+   "Cavallo"
+  ],
+  "why": "Le lettere formano la parola «Lampada»."
+ },
+ {
+  "id": "it-scramble-037",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "I A N A A R C",
+  "answer": "Arancia",
+  "wrong": [
+   "Forbici",
+   "Valigia",
+   "Pianeta"
+  ],
+  "why": "Le lettere formano la parola «Arancia»."
+ },
+ {
+  "id": "it-scramble-038",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A P T R O",
+  "answer": "Porta",
+  "wrong": [
+   "Carta",
+   "Gatto",
+   "Torta"
+  ],
+  "why": "Le lettere formano la parola «Porta»."
+ },
+ {
+  "id": "it-scramble-039",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "O L C A S L E T",
+  "answer": "Castello",
+  "wrong": [
+   "Cammello",
+   "Orologio",
+   "Elefante"
+  ],
+  "why": "Le lettere formano la parola «Castello»."
+ },
+ {
+  "id": "it-scramble-040",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "B T E T N O O",
+  "answer": "Bottone",
+  "wrong": [
+   "Inverno",
+   "Tamburo",
+   "Bambola"
+  ],
+  "why": "Le lettere formano la parola «Bottone»."
+ },
+ {
+  "id": "it-scramble-041",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "R L O A F G A",
+  "answer": "Fragola",
+  "wrong": [
+   "Cavallo",
+   "Bambola",
+   "Orologio"
+  ],
+  "why": "Le lettere formano la parola «Fragola»."
+ },
+ {
+  "id": "it-scramble-042",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "T L T A E",
+  "answer": "Latte",
+  "wrong": [
+   "Scala",
+   "Aereo",
+   "Gatto"
+  ],
+  "why": "Le lettere formano la parola «Latte»."
+ },
+ {
+  "id": "it-scramble-043",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "S I L O A",
+  "answer": "Isola",
+  "wrong": [
+   "Scala",
+   "Amico",
+   "Bosco"
+  ],
+  "why": "Le lettere formano la parola «Isola»."
+ },
+ {
+  "id": "it-scramble-044",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "O O D O O P R M",
+  "answer": "Pomodoro",
+  "wrong": [
+   "Cammello",
+   "Giardino",
+   "Quaderno"
+  ],
+  "why": "Le lettere formano la parola «Pomodoro»."
+ },
+ {
+  "id": "it-scramble-045",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A G I O P I G",
+  "answer": "Pioggia",
+  "wrong": [
+   "Tappeto",
+   "Valigia",
+   "Spiaggia"
+  ],
+  "why": "Le lettere formano la parola «Pioggia»."
+ },
+ {
+  "id": "it-scramble-046",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "N A A L E C D",
+  "answer": "Candela",
+  "wrong": [
+   "Cipolla",
+   "Cavallo",
+   "Pianeta"
+  ],
+  "why": "Le lettere formano la parola «Candela»."
+ },
+ {
+  "id": "it-scramble-047",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "R T O N E",
+  "answer": "Treno",
+  "wrong": [
+   "Leone",
+   "Torta",
+   "Ponte"
+  ],
+  "why": "Le lettere formano la parola «Treno»."
+ },
+ {
+  "id": "it-scramble-048",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "N A S F R T E I",
+  "answer": "Finestra",
+  "wrong": [
+   "Montagna",
+   "Spiaggia",
+   "Chitarra"
+  ],
+  "why": "Le lettere formano la parola «Finestra»."
+ },
+ {
+  "id": "it-scramble-049",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "H C I V E A",
+  "answer": "Chiave",
+  "wrong": [
+   "Banana",
+   "Anatra",
+   "Cinema"
+  ],
+  "why": "Le lettere formano la parola «Chiave»."
+ },
+ {
+  "id": "it-scramble-050",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "L A C A S",
+  "answer": "Scala",
+  "wrong": [
+   "Latte",
+   "Isola",
+   "Sedia"
+  ],
+  "why": "Le lettere formano la parola «Scala»."
+ },
+ {
+  "id": "it-scramble-051",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A S E I D",
+  "answer": "Sedia",
+  "wrong": [
+   "Miele",
+   "Aereo",
+   "Scala"
+  ],
+  "why": "Le lettere formano la parola «Sedia»."
+ },
+ {
+  "id": "it-scramble-052",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "T O P N E",
+  "answer": "Ponte",
+  "wrong": [
+   "Aereo",
+   "Torta",
+   "Leone"
+  ],
+  "why": "Le lettere formano la parola «Ponte»."
+ },
+ {
+  "id": "it-scramble-053",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A A V L I I G",
+  "answer": "Valigia",
+  "wrong": [
+   "Lampada",
+   "Giraffa",
+   "Fragola"
+  ],
+  "why": "Le lettere formano la parola «Valigia»."
+ },
+ {
+  "id": "it-scramble-054",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E N A T F E E L",
+  "answer": "Elefante",
+  "wrong": [
+   "Finestra",
+   "Montagna",
+   "Cappello"
+  ],
+  "why": "Le lettere formano la parola «Elefante»."
+ },
+ {
+  "id": "it-scramble-055",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "I I N L O O V",
+  "answer": "Violino",
+  "wrong": [
+   "Delfino",
+   "Cipolla",
+   "Valigia"
+  ],
+  "why": "Le lettere formano la parola «Violino»."
+ },
+ {
+  "id": "it-scramble-056",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "B R O U T M A",
+  "answer": "Tamburo",
+  "wrong": [
+   "Mercato",
+   "Autunno",
+   "Maestro"
+  ],
+  "why": "Le lettere formano la parola «Tamburo»."
+ },
+ {
+  "id": "it-scramble-057",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "O A P E T P T",
+  "answer": "Tappeto",
+  "wrong": [
+   "Pianeta",
+   "Cipolla",
+   "Mercato"
+  ],
+  "why": "Le lettere formano la parola «Tappeto»."
+ },
+ {
+  "id": "it-scramble-058",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "L I E G A I C I",
+  "answer": "Ciliegia",
+  "wrong": [
+   "Elefante",
+   "Cammello",
+   "Coniglio"
+  ],
+  "why": "Le lettere formano la parola «Ciliegia»."
+ },
+ {
+  "id": "it-scramble-059",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "I A A C G C",
+  "answer": "Giacca",
+  "wrong": [
+   "Scarpa",
+   "Matita",
+   "Banana"
+  ],
+  "why": "Le lettere formano la parola «Giacca»."
+ },
+ {
+  "id": "it-scramble-060",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "T M A O E C R",
+  "answer": "Mercato",
+  "wrong": [
+   "Bottone",
+   "Tappeto",
+   "Maestro"
+  ],
+  "why": "Le lettere formano la parola «Mercato»."
+ },
+ {
+  "id": "it-scramble-061",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "C N E I M A",
+  "answer": "Cinema",
+  "wrong": [
+   "Matita",
+   "Cucina",
+   "Anatra"
+  ],
+  "why": "Le lettere formano la parola «Cinema»."
+ },
+ {
+  "id": "it-scramble-062",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "M L O L E A M C",
+  "answer": "Cammello",
+  "wrong": [
+   "Castello",
+   "Occhiali",
+   "Telefono"
+  ],
+  "why": "Le lettere formano la parola «Cammello»."
+ },
+ {
+  "id": "it-scramble-063",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A R C S P A",
+  "answer": "Scarpa",
+  "wrong": [
+   "Pecora",
+   "Anatra",
+   "Banana"
+  ],
+  "why": "Le lettere formano la parola «Scarpa»."
+ },
+ {
+  "id": "it-scramble-064",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E N C A",
+  "answer": "Cane",
+  "wrong": [
+   "Aereo",
+   "Leone",
+   "Barca"
+  ],
+  "why": "Le lettere formano la parola «Cane»."
+ },
+ {
+  "id": "it-scramble-065",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "C C M A U",
+  "answer": "Mucca",
+  "wrong": [
+   "Barca",
+   "Fiume",
+   "Amico"
+  ],
+  "why": "Le lettere formano la parola «Mucca»."
+ },
+ {
+  "id": "it-scramble-066",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A V L O C A L",
+  "answer": "Cavallo",
+  "wrong": [
+   "Arancia",
+   "Candela",
+   "Uccello"
+  ],
+  "why": "Le lettere formano la parola «Cavallo»."
+ },
+ {
+  "id": "it-scramble-067",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "U A C O L S",
+  "answer": "Scuola",
+  "wrong": [
+   "Tavolo",
+   "Nuvola",
+   "Cucina"
+  ],
+  "why": "Le lettere formano la parola «Scuola»."
+ },
+ {
+  "id": "it-scramble-068",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E I M E L",
+  "answer": "Miele",
+  "wrong": [
+   "Leone",
+   "Fiore",
+   "Pesce"
+  ],
+  "why": "Le lettere formano la parola «Miele»."
+ },
+ {
+  "id": "it-scramble-069",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "R R U O B",
+  "answer": "Burro",
+  "wrong": [
+   "Museo",
+   "Porta",
+   "Bosco"
+  ],
+  "why": "Le lettere formano la parola «Burro»."
+ },
+ {
+  "id": "it-scramble-070",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "U A O N T U N",
+  "answer": "Autunno",
+  "wrong": [
+   "Montagna",
+   "Tappeto",
+   "Tamburo"
+  ],
+  "why": "Le lettere formano la parola «Autunno»."
+ },
+ {
+  "id": "it-scramble-071",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "Q O D N R U E A",
+  "answer": "Quaderno",
+  "wrong": [
+   "Giardino",
+   "Elefante",
+   "Montagna"
+  ],
+  "why": "Le lettere formano la parola «Quaderno»."
+ },
+ {
+  "id": "it-scramble-072",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A M C O I",
+  "answer": "Amico",
+  "wrong": [
+   "Barca",
+   "Mucca",
+   "Zaino"
+  ],
+  "why": "Le lettere formano la parola «Amico»."
+ },
+ {
+  "id": "it-scramble-073",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "B A A A N N",
+  "answer": "Banana",
+  "wrong": [
+   "Carota",
+   "Matita",
+   "Cucina"
+  ],
+  "why": "Le lettere formano la parola «Banana»."
+ },
+ {
+  "id": "it-scramble-074",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A I A P G G S I",
+  "answer": "Spiaggia",
+  "wrong": [
+   "Cappello",
+   "Specchio",
+   "Ciliegia"
+  ],
+  "why": "Le lettere formano la parola «Spiaggia»."
+ },
+ {
+  "id": "it-scramble-075",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "I O Z N A",
+  "answer": "Zaino",
+  "wrong": [
+   "Fiore",
+   "Porta",
+   "Barca"
+  ],
+  "why": "Le lettere formano la parola «Zaino»."
+ },
+ {
+  "id": "it-scramble-076",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "L P C E P O A L",
+  "answer": "Cappello",
+  "wrong": [
+   "Orologio",
+   "Occhiali",
+   "Pomodoro"
+  ],
+  "why": "Le lettere formano la parola «Cappello»."
+ },
+ {
+  "id": "it-scramble-077",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "C L O C I H A I",
+  "answer": "Occhiali",
+  "wrong": [
+   "Coniglio",
+   "Ciliegia",
+   "Orologio"
+  ],
+  "why": "Le lettere formano la parola «Occhiali»."
+ },
+ {
+  "id": "it-scramble-078",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E R E O A",
+  "answer": "Aereo",
+  "wrong": [
+   "Razzo",
+   "Carta",
+   "Burro"
+  ],
+  "why": "Le lettere formano la parola «Aereo»."
+ },
+ {
+  "id": "it-scramble-079",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "G T R E I",
+  "answer": "Tigre",
+  "wrong": [
+   "Miele",
+   "Gatto",
+   "Aereo"
+  ],
+  "why": "Le lettere formano la parola «Tigre»."
+ },
+ {
+  "id": "it-scramble-080",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "T T A M A I",
+  "answer": "Matita",
+  "wrong": [
+   "Anatra",
+   "Estate",
+   "Cinema"
+  ],
+  "why": "Le lettere formano la parola «Matita»."
+ },
+ {
+  "id": "it-scramble-081",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "S E T L A L",
+  "answer": "Stella",
+  "wrong": [
+   "Banana",
+   "Matita",
+   "Estate"
+  ],
+  "why": "Le lettere formano la parola «Stella»."
+ },
+ {
+  "id": "it-scramble-082",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E O E F O T L N",
+  "answer": "Telefono",
+  "wrong": [
+   "Pomodoro",
+   "Elefante",
+   "Orologio"
+  ],
+  "why": "Le lettere formano la parola «Telefono»."
+ },
+ {
+  "id": "it-scramble-083",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E N E L O",
+  "answer": "Leone",
+  "wrong": [
+   "Aereo",
+   "Miele",
+   "Ponte"
+  ],
+  "why": "Le lettere formano la parola «Leone»."
+ },
+ {
+  "id": "it-scramble-084",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E E N V",
+  "answer": "Neve",
+  "wrong": [
+   "Miele",
+   "Pesce",
+   "Cane"
+  ],
+  "why": "Le lettere formano la parola «Neve»."
+ },
+ {
+  "id": "it-scramble-085",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A A N T R A",
+  "answer": "Anatra",
+  "wrong": [
+   "Estate",
+   "Scarpa",
+   "Piatto"
+  ],
+  "why": "Le lettere formano la parola «Anatra»."
+ },
+ {
+  "id": "it-scramble-086",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "O C N C S U I",
+  "answer": "Cuscino",
+  "wrong": [
+   "Autunno",
+   "Uccello",
+   "Sorriso"
+  ],
+  "why": "Le lettere formano la parola «Cuscino»."
+ },
+ {
+  "id": "it-scramble-087",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "O A A C T R",
+  "answer": "Carota",
+  "wrong": [
+   "Anatra",
+   "Piatto",
+   "Giacca"
+  ],
+  "why": "Le lettere formano la parola «Carota»."
+ },
+ {
+  "id": "it-scramble-088",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E P S E C",
+  "answer": "Pesce",
+  "wrong": [
+   "Sedia",
+   "Ponte",
+   "Miele"
+  ],
+  "why": "Le lettere formano la parola «Pesce»."
+ },
+ {
+  "id": "it-scramble-089",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "E M L A",
+  "answer": "Mela",
+  "wrong": [
+   "Scala",
+   "Aereo",
+   "Miele"
+  ],
+  "why": "Le lettere formano la parola «Mela»."
+ },
+ {
+  "id": "it-scramble-090",
+  "type": "scramble",
+  "q": "Rimetti in ordine le lettere",
+  "big": "A O L T E G",
+  "answer": "Gelato",
+  "wrong": [
+   "Tavolo",
+   "Albero",
+   "Stella"
+  ],
+  "why": "Le lettere formano la parola «Gelato»."
+ },
+ {
+  "id": "it-math-001",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "41 + 17 = ?",
+  "answer": "58",
+  "wrong": [
+   "57",
+   "56",
+   "48"
+  ],
+  "why": "41 + 17 = 58"
+ },
+ {
+  "id": "it-math-002",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "46 + 63 = ?",
+  "answer": "109",
+  "wrong": [
+   "110",
+   "107",
+   "114"
+  ],
+  "why": "46 + 63 = 109"
+ },
+ {
+  "id": "it-math-003",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "28 + 61 = ?",
+  "answer": "89",
+  "wrong": [
+   "87",
+   "99",
+   "79"
+  ],
+  "why": "28 + 61 = 89"
+ },
+ {
+  "id": "it-math-004",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "41 + 35 = ?",
+  "answer": "76",
+  "wrong": [
+   "74",
+   "86",
+   "81"
+  ],
+  "why": "41 + 35 = 76"
+ },
+ {
+  "id": "it-math-005",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "37 + 84 = ?",
+  "answer": "121",
+  "wrong": [
+   "131",
+   "122",
+   "111"
+  ],
+  "why": "37 + 84 = 121"
+ },
+ {
+  "id": "it-math-006",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "29 + 79 = ?",
+  "answer": "108",
+  "wrong": [
+   "107",
+   "103",
+   "113"
+  ],
+  "why": "29 + 79 = 108"
+ },
+ {
+  "id": "it-math-007",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "56 + 17 = ?",
+  "answer": "73",
+  "wrong": [
+   "78",
+   "63",
+   "71"
+  ],
+  "why": "56 + 17 = 73"
+ },
+ {
+  "id": "it-math-008",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "51 + 17 = ?",
+  "answer": "68",
+  "wrong": [
+   "67",
+   "78",
+   "58"
+  ],
+  "why": "51 + 17 = 68"
+ },
+ {
+  "id": "it-math-009",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "46 + 51 = ?",
+  "answer": "97",
+  "wrong": [
+   "102",
+   "95",
+   "79"
+  ],
+  "why": "46 + 51 = 97"
+ },
+ {
+  "id": "it-math-010",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "63 + 33 = ?",
+  "answer": "96",
+  "wrong": [
+   "94",
+   "95",
+   "91"
+  ],
+  "why": "63 + 33 = 96"
+ },
+ {
+  "id": "it-math-011",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "37 + 71 = ?",
+  "answer": "108",
+  "wrong": [
+   "98",
+   "110",
+   "107"
+  ],
+  "why": "37 + 71 = 108"
+ },
+ {
+  "id": "it-math-012",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "49 + 48 = ?",
+  "answer": "97",
+  "wrong": [
+   "102",
+   "96",
+   "95"
+  ],
+  "why": "49 + 48 = 97"
+ },
+ {
+  "id": "it-math-013",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "26 + 37 = ?",
+  "answer": "63",
+  "wrong": [
+   "62",
+   "68",
+   "58"
+  ],
+  "why": "26 + 37 = 63"
+ },
+ {
+  "id": "it-math-014",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "83 + 30 = ?",
+  "answer": "113",
+  "wrong": [
+   "103",
+   "118",
+   "111"
+  ],
+  "why": "83 + 30 = 113"
+ },
+ {
+  "id": "it-math-015",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "41 + 52 = ?",
+  "answer": "93",
+  "wrong": [
+   "39",
+   "83",
+   "103"
+  ],
+  "why": "41 + 52 = 93"
+ },
+ {
+  "id": "it-math-016",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "63 + 71 = ?",
+  "answer": "134",
+  "wrong": [
+   "129",
+   "132",
+   "135"
+  ],
+  "why": "63 + 71 = 134"
+ },
+ {
+  "id": "it-math-017",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "86 + 11 = ?",
+  "answer": "97",
+  "wrong": [
+   "107",
+   "87",
+   "96"
+  ],
+  "why": "86 + 11 = 97"
+ },
+ {
+  "id": "it-math-018",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "68 + 61 = ?",
+  "answer": "129",
+  "wrong": [
+   "127",
+   "134",
+   "131"
+  ],
+  "why": "68 + 61 = 129"
+ },
+ {
+  "id": "it-math-019",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "39 + 16 = ?",
+  "answer": "55",
+  "wrong": [
+   "60",
+   "57",
+   "56"
+  ],
+  "why": "39 + 16 = 55"
+ },
+ {
+  "id": "it-math-020",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "17 + 55 = ?",
+  "answer": "72",
+  "wrong": [
+   "73",
+   "62",
+   "27"
+  ],
+  "why": "17 + 55 = 72"
+ },
+ {
+  "id": "it-math-021",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "40 − 32 = ?",
+  "answer": "8",
+  "wrong": [
+   "18",
+   "7",
+   "6"
+  ],
+  "why": "40 − 32 = 8"
+ },
+ {
+  "id": "it-math-022",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "73 − 62 = ?",
+  "answer": "11",
+  "wrong": [
+   "1",
+   "10",
+   "9"
+  ],
+  "why": "73 − 62 = 11"
+ },
+ {
+  "id": "it-math-023",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "92 − 87 = ?",
+  "answer": "5",
+  "wrong": [
+   "6",
+   "15",
+   "7"
+  ],
+  "why": "92 − 87 = 5"
+ },
+ {
+  "id": "it-math-024",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "40 − 13 = ?",
+  "answer": "27",
+  "wrong": [
+   "22",
+   "32",
+   "28"
+  ],
+  "why": "40 − 13 = 27"
+ },
+ {
+  "id": "it-math-025",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "74 − 53 = ?",
+  "answer": "21",
+  "wrong": [
+   "20",
+   "12",
+   "11"
+  ],
+  "why": "74 − 53 = 21"
+ },
+ {
+  "id": "it-math-026",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "61 − 37 = ?",
+  "answer": "24",
+  "wrong": [
+   "19",
+   "14",
+   "34"
+  ],
+  "why": "61 − 37 = 24"
+ },
+ {
+  "id": "it-math-027",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "72 − 33 = ?",
+  "answer": "39",
+  "wrong": [
+   "41",
+   "49",
+   "34"
+  ],
+  "why": "72 − 33 = 39"
+ },
+ {
+  "id": "it-math-028",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "41 − 23 = ?",
+  "answer": "18",
+  "wrong": [
+   "8",
+   "19",
+   "81"
+  ],
+  "why": "41 − 23 = 18"
+ },
+ {
+  "id": "it-math-029",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "82 − 37 = ?",
+  "answer": "45",
+  "wrong": [
+   "47",
+   "43",
+   "55"
+  ],
+  "why": "82 − 37 = 45"
+ },
+ {
+  "id": "it-math-030",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "71 − 21 = ?",
+  "answer": "50",
+  "wrong": [
+   "48",
+   "55",
+   "40"
+  ],
+  "why": "71 − 21 = 50"
+ },
+ {
+  "id": "it-math-031",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "96 − 42 = ?",
+  "answer": "54",
+  "wrong": [
+   "56",
+   "64",
+   "53"
+  ],
+  "why": "96 − 42 = 54"
+ },
+ {
+  "id": "it-math-032",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "49 − 33 = ?",
+  "answer": "16",
+  "wrong": [
+   "21",
+   "14",
+   "26"
+  ],
+  "why": "49 − 33 = 16"
+ },
+ {
+  "id": "it-math-033",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "94 − 57 = ?",
+  "answer": "37",
+  "wrong": [
+   "38",
+   "42",
+   "32"
+  ],
+  "why": "94 − 57 = 37"
+ },
+ {
+  "id": "it-math-034",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "31 − 11 = ?",
+  "answer": "20",
+  "wrong": [
+   "21",
+   "22",
+   "18"
+  ],
+  "why": "31 − 11 = 20"
+ },
+ {
+  "id": "it-math-035",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "36 − 28 = ?",
+  "answer": "8",
+  "wrong": [
+   "13",
+   "9",
+   "18"
+  ],
+  "why": "36 − 28 = 8"
+ },
+ {
+  "id": "it-math-036",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "6 × 12 = ?",
+  "answer": "72",
+  "wrong": [
+   "73",
+   "27",
+   "70"
+  ],
+  "why": "6 × 12 = 72"
+ },
+ {
+  "id": "it-math-037",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "9 × 4 = ?",
+  "answer": "36",
+  "wrong": [
+   "38",
+   "35",
+   "41"
+  ],
+  "why": "9 × 4 = 36"
+ },
+ {
+  "id": "it-math-038",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "11 × 8 = ?",
+  "answer": "88",
+  "wrong": [
+   "93",
+   "89",
+   "83"
+  ],
+  "why": "11 × 8 = 88"
+ },
+ {
+  "id": "it-math-039",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "7 × 10 = ?",
+  "answer": "70",
+  "wrong": [
+   "75",
+   "68",
+   "80"
+  ],
+  "why": "7 × 10 = 70"
+ },
+ {
+  "id": "it-math-040",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "3 × 10 = ?",
+  "answer": "30",
+  "wrong": [
+   "32",
+   "31",
+   "35"
+  ],
+  "why": "3 × 10 = 30"
+ },
+ {
+  "id": "it-math-041",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "9 × 9 = ?",
+  "answer": "81",
+  "wrong": [
+   "82",
+   "76",
+   "91"
+  ],
+  "why": "9 × 9 = 81"
+ },
+ {
+  "id": "it-math-042",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "8 × 8 = ?",
+  "answer": "64",
+  "wrong": [
+   "59",
+   "65",
+   "46"
+  ],
+  "why": "8 × 8 = 64"
+ },
+ {
+  "id": "it-math-043",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "9 × 12 = ?",
+  "answer": "108",
+  "wrong": [
+   "107",
+   "109",
+   "118"
+  ],
+  "why": "9 × 12 = 108"
+ },
+ {
+  "id": "it-math-044",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "10 × 11 = ?",
+  "answer": "110",
+  "wrong": [
+   "120",
+   "105",
+   "109"
+  ],
+  "why": "10 × 11 = 110"
+ },
+ {
+  "id": "it-math-045",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "9 × 7 = ?",
+  "answer": "63",
+  "wrong": [
+   "73",
+   "36",
+   "65"
+  ],
+  "why": "9 × 7 = 63"
+ },
+ {
+  "id": "it-math-046",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "5 × 9 = ?",
+  "answer": "45",
+  "wrong": [
+   "40",
+   "55",
+   "43"
+  ],
+  "why": "5 × 9 = 45"
+ },
+ {
+  "id": "it-math-047",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "6 × 6 = ?",
+  "answer": "36",
+  "wrong": [
+   "31",
+   "38",
+   "37"
+  ],
+  "why": "6 × 6 = 36"
+ },
+ {
+  "id": "it-math-048",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "6 × 9 = ?",
+  "answer": "54",
+  "wrong": [
+   "55",
+   "49",
+   "52"
+  ],
+  "why": "6 × 9 = 54"
+ },
+ {
+  "id": "it-math-049",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "5 × 11 = ?",
+  "answer": "55",
+  "wrong": [
+   "60",
+   "54",
+   "50"
+  ],
+  "why": "5 × 11 = 55"
+ },
+ {
+  "id": "it-math-050",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "9 × 8 = ?",
+  "answer": "72",
+  "wrong": [
+   "77",
+   "27",
+   "62"
+  ],
+  "why": "9 × 8 = 72"
+ },
+ {
+  "id": "it-math-051",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "7 × 3 = ?",
+  "answer": "21",
+  "wrong": [
+   "26",
+   "22",
+   "23"
+  ],
+  "why": "7 × 3 = 21"
+ },
+ {
+  "id": "it-math-052",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "64 ÷ 8 = ?",
+  "answer": "8",
+  "wrong": [
+   "3",
+   "18",
+   "10"
+  ],
+  "why": "Perché 8 × 8 = 64"
+ },
+ {
+  "id": "it-math-053",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "70 ÷ 10 = ?",
+  "answer": "7",
+  "wrong": [
+   "9",
+   "12",
+   "17"
+  ],
+  "why": "Perché 7 × 10 = 70"
+ },
+ {
+  "id": "it-math-054",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "36 ÷ 3 = ?",
+  "answer": "12",
+  "wrong": [
+   "7",
+   "10",
+   "14"
+  ],
+  "why": "Perché 12 × 3 = 36"
+ },
+ {
+  "id": "it-math-055",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "80 ÷ 8 = ?",
+  "answer": "10",
+  "wrong": [
+   "20",
+   "8",
+   "9"
+  ],
+  "why": "Perché 10 × 8 = 80"
+ },
+ {
+  "id": "it-math-056",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "100 ÷ 10 = ?",
+  "answer": "10",
+  "wrong": [
+   "20",
+   "9",
+   "11"
+  ],
+  "why": "Perché 10 × 10 = 100"
+ },
+ {
+  "id": "it-math-057",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "24 ÷ 6 = ?",
+  "answer": "4",
+  "wrong": [
+   "14",
+   "2",
+   "9"
+  ],
+  "why": "Perché 4 × 6 = 24"
+ },
+ {
+  "id": "it-math-058",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "16 ÷ 8 = ?",
+  "answer": "2",
+  "wrong": [
+   "12",
+   "4",
+   "1"
+  ],
+  "why": "Perché 2 × 8 = 16"
+ },
+ {
+  "id": "it-math-059",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "66 ÷ 6 = ?",
+  "answer": "11",
+  "wrong": [
+   "1",
+   "10",
+   "21"
+  ],
+  "why": "Perché 11 × 6 = 66"
+ },
+ {
+  "id": "it-math-060",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "30 ÷ 5 = ?",
+  "answer": "6",
+  "wrong": [
+   "11",
+   "4",
+   "7"
+  ],
+  "why": "Perché 6 × 5 = 30"
+ },
+ {
+  "id": "it-math-061",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "40 ÷ 5 = ?",
+  "answer": "8",
+  "wrong": [
+   "13",
+   "6",
+   "9"
+  ],
+  "why": "Perché 8 × 5 = 40"
+ },
+ {
+  "id": "it-math-062",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "3, 13, 23, 33, ?",
+  "answer": "43",
+  "wrong": [
+   "53",
+   "34",
+   "44"
+  ],
+  "why": "Si aggiunge 10 ogni volta."
+ },
+ {
+  "id": "it-math-063",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "60, 58, 56, 54, ?",
+  "answer": "52",
+  "wrong": [
+   "42",
+   "62",
+   "25"
+  ],
+  "why": "Si toglie 2 ogni volta."
+ },
+ {
+  "id": "it-math-064",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "5, 10, 20, 40, ?",
+  "answer": "80",
+  "wrong": [
+   "81",
+   "82",
+   "78"
+  ],
+  "why": "Ogni numero è il doppio del precedente."
+ },
+ {
+  "id": "it-math-065",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "12, 19, 26, 33, ?",
+  "answer": "40",
+  "wrong": [
+   "45",
+   "41",
+   "42"
+  ],
+  "why": "Si aggiunge 7 ogni volta."
+ },
+ {
+  "id": "it-math-066",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "12, 14, 16, 18, ?",
+  "answer": "20",
+  "wrong": [
+   "18",
+   "30",
+   "21"
+  ],
+  "why": "Si aggiunge 2 ogni volta."
+ },
+ {
+  "id": "it-math-067",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "91, 86, 81, 76, ?",
+  "answer": "71",
+  "wrong": [
+   "72",
+   "73",
+   "66"
+  ],
+  "why": "Si toglie 5 ogni volta."
+ },
+ {
+  "id": "it-math-068",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "1, 2, 4, 8, ?",
+  "answer": "16",
+  "wrong": [
+   "61",
+   "21",
+   "6"
+  ],
+  "why": "Ogni numero è il doppio del precedente."
+ },
+ {
+  "id": "it-math-069",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "16, 23, 30, 37, ?",
+  "answer": "44",
+  "wrong": [
+   "54",
+   "39",
+   "43"
+  ],
+  "why": "Si aggiunge 7 ogni volta."
+ },
+ {
+  "id": "it-math-070",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "9, 13, 17, 21, ?",
+  "answer": "25",
+  "wrong": [
+   "20",
+   "15",
+   "23"
+  ],
+  "why": "Si aggiunge 4 ogni volta."
+ },
+ {
+  "id": "it-math-071",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "75, 70, 65, 60, ?",
+  "answer": "55",
+  "wrong": [
+   "65",
+   "53",
+   "57"
+  ],
+  "why": "Si toglie 5 ogni volta."
+ },
+ {
+  "id": "it-math-072",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "4, 8, 16, 32, ?",
+  "answer": "64",
+  "wrong": [
+   "54",
+   "65",
+   "66"
+  ],
+  "why": "Ogni numero è il doppio del precedente."
+ },
+ {
+  "id": "it-math-073",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "14, 18, 22, 26, ?",
+  "answer": "30",
+  "wrong": [
+   "28",
+   "35",
+   "32"
+  ],
+  "why": "Si aggiunge 4 ogni volta."
+ },
+ {
+  "id": "it-math-074",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "10, 12, 14, 16, ?",
+  "answer": "18",
+  "wrong": [
+   "17",
+   "81",
+   "8"
+  ],
+  "why": "Si aggiunge 2 ogni volta."
+ },
+ {
+  "id": "it-math-075",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "95, 92, 89, 86, ?",
+  "answer": "83",
+  "wrong": [
+   "78",
+   "81",
+   "84"
+  ],
+  "why": "Si toglie 3 ogni volta."
+ },
+ {
+  "id": "it-math-076",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "3, 6, 12, 24, ?",
+  "answer": "48",
+  "wrong": [
+   "38",
+   "58",
+   "50"
+  ],
+  "why": "Ogni numero è il doppio del precedente."
+ },
+ {
+  "id": "it-math-077",
+  "type": "math",
+  "q": "Quale numero viene dopo?",
+  "big": "16, 26, 36, 46, ?",
+  "answer": "56",
+  "wrong": [
+   "61",
+   "54",
+   "57"
+  ],
+  "why": "Si aggiunge 10 ogni volta."
+ },
+ {
+  "id": "it-math-078",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "7 × 3 + 10 = ?",
+  "answer": "31",
+  "wrong": [
+   "33",
+   "21",
+   "36"
+  ],
+  "why": "Prima la moltiplicazione: 21 + 10 = 31"
+ },
+ {
+  "id": "it-math-079",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "3 × 9 + 9 = ?",
+  "answer": "36",
+  "wrong": [
+   "35",
+   "38",
+   "26"
+  ],
+  "why": "Prima la moltiplicazione: 27 + 9 = 36"
+ },
+ {
+  "id": "it-math-080",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "8 × 4 + 4 = ?",
+  "answer": "36",
+  "wrong": [
+   "35",
+   "26",
+   "34"
+  ],
+  "why": "Prima la moltiplicazione: 32 + 4 = 36"
+ },
+ {
+  "id": "it-math-081",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "2 × 3 + 3 = ?",
+  "answer": "9",
+  "wrong": [
+   "8",
+   "11",
+   "10"
+  ],
+  "why": "Prima la moltiplicazione: 6 + 3 = 9"
+ },
+ {
+  "id": "it-math-082",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "5 × 5 + 6 = ?",
+  "answer": "31",
+  "wrong": [
+   "26",
+   "41",
+   "13"
+  ],
+  "why": "Prima la moltiplicazione: 25 + 6 = 31"
+ },
+ {
+  "id": "it-math-083",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "9 × 3 + 4 = ?",
+  "answer": "31",
+  "wrong": [
+   "30",
+   "33",
+   "26"
+  ],
+  "why": "Prima la moltiplicazione: 27 + 4 = 31"
+ },
+ {
+  "id": "it-math-084",
+  "type": "math",
+  "q": "Calcolo veloce",
+  "big": "3 × 2 + 6 = ?",
+  "answer": "12",
+  "wrong": [
+   "2",
+   "7",
+   "10"
+  ],
+  "why": "Prima la moltiplicazione: 6 + 6 = 12"
+ },
+ {
+  "id": "it-math-085",
+  "type": "math",
+  "q": "Qual è la metà di 28?",
+  "big": "28 ÷ 2",
+  "answer": "14",
+  "wrong": [
+   "13",
+   "9",
+   "12"
+  ],
+  "why": "14 + 14 = 28"
+ },
+ {
+  "id": "it-math-086",
+  "type": "math",
+  "q": "Qual è la metà di 18?",
+  "big": "18 ÷ 2",
+  "answer": "9",
+  "wrong": [
+   "7",
+   "10",
+   "8"
+  ],
+  "why": "9 + 9 = 18"
+ },
+ {
+  "id": "it-math-087",
+  "type": "math",
+  "q": "Qual è la metà di 48?",
+  "big": "48 ÷ 2",
+  "answer": "24",
+  "wrong": [
+   "42",
+   "22",
+   "23"
+  ],
+  "why": "24 + 24 = 48"
+ },
+ {
+  "id": "it-math-088",
+  "type": "math",
+  "q": "Qual è la metà di 74?",
+  "big": "74 ÷ 2",
+  "answer": "37",
+  "wrong": [
+   "35",
+   "73",
+   "39"
+  ],
+  "why": "37 + 37 = 74"
+ },
+ {
+  "id": "it-math-089",
+  "type": "math",
+  "q": "Qual è la metà di 32?",
+  "big": "32 ÷ 2",
+  "answer": "16",
+  "wrong": [
+   "15",
+   "26",
+   "21"
+  ],
+  "why": "16 + 16 = 32"
+ },
+ {
+  "id": "it-math-090",
+  "type": "math",
+  "q": "Qual è la metà di 62?",
+  "big": "62 ÷ 2",
+  "answer": "31",
+  "wrong": [
+   "41",
+   "36",
+   "13"
+  ],
+  "why": "31 + 31 = 62"
+ }
+]

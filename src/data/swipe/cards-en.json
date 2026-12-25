@@ -1,0 +1,7268 @@
+[
+ {
+  "id": "en-emoji-001",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🌧️🌈",
+  "answer": "Rainbow",
+  "wrong": [
+   "Thunder",
+   "Cloudy day",
+   "Sunset"
+  ],
+  "why": "Rain plus colours in the sky makes a rainbow.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-002",
+  "type": "emoji",
+  "q": "Which flower?",
+  "big": "☀️🌼",
+  "answer": "Sunflower",
+  "wrong": [
+   "Snowdrop",
+   "Bluebell",
+   "Tulip"
+  ],
+  "why": "Sun plus flower makes sunflower.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-003",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🏔️🔥",
+  "answer": "Volcano",
+  "wrong": [
+   "Glacier",
+   "Waterfall",
+   "Canyon"
+  ],
+  "why": "A mountain with fire inside is a volcano.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-004",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "💧🍂",
+  "answer": "Waterfall",
+  "wrong": [
+   "Sandstorm",
+   "Snowflake",
+   "Heatwave"
+  ],
+  "why": "Water plus fall (autumn leaves) makes waterfall.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-005",
+  "type": "emoji",
+  "q": "What's the weather?",
+  "big": "⚡🌧️",
+  "answer": "Thunderstorm",
+  "wrong": [
+   "Heatwave",
+   "Snowfall",
+   "Fog"
+  ],
+  "why": "Lightning with heavy rain means a thunderstorm.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-006",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "☀️⬆️",
+  "answer": "Sunrise",
+  "wrong": [
+   "Sunset",
+   "Midnight",
+   "Snowfall"
+  ],
+  "why": "The sun going up is a sunrise.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-007",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🌍🌡️⬆️",
+  "answer": "Global warming",
+  "wrong": [
+   "Earthquake",
+   "Ice age",
+   "Meteor shower"
+  ],
+  "why": "The Earth's temperature going up is global warming.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-008",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "☀️🌑",
+  "answer": "Eclipse",
+  "wrong": [
+   "Full moon",
+   "Sunburn",
+   "Shooting star"
+  ],
+  "why": "The dark moon passes in front of the sun: an eclipse.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-009",
+  "type": "emoji",
+  "q": "What's the weather?",
+  "big": "🍃💨",
+  "answer": "Windy day",
+  "wrong": [
+   "Rainy day",
+   "Snowy day",
+   "Foggy day"
+  ],
+  "why": "Leaves blowing in the wind mean a windy day.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-010",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🌀🌊💨",
+  "answer": "Hurricane",
+  "wrong": [
+   "Drought",
+   "Earthquake",
+   "Rainbow"
+  ],
+  "why": "A spinning storm with wind and waves is a hurricane.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-011",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🌙💡",
+  "answer": "Moonlight",
+  "wrong": [
+   "Sunshine",
+   "Daylight",
+   "Sunflower"
+  ],
+  "why": "Moon plus light makes moonlight.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-012",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🌊🐚",
+  "answer": "Seashell",
+  "wrong": [
+   "Pearl",
+   "Starfish",
+   "Sandcastle"
+  ],
+  "why": "Sea plus shell makes seashell.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-013",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🌳🍎",
+  "answer": "Apple tree",
+  "wrong": [
+   "Pine tree",
+   "Rose bush",
+   "Orange grove"
+  ],
+  "why": "A tree growing apples is an apple tree.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-014",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🌧️🌲🌲",
+  "answer": "Rainforest",
+  "wrong": [
+   "Desert",
+   "Glacier",
+   "Sand dune"
+  ],
+  "why": "Rain plus forest makes rainforest.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-015",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "❄️👨",
+  "answer": "Snowman",
+  "wrong": [
+   "Snowball",
+   "Ice skater",
+   "Polar bear"
+  ],
+  "why": "Snow plus man makes snowman.",
+  "cat": "nature"
+ },
+ {
+  "id": "en-emoji-016",
+  "type": "emoji",
+  "q": "Which snack?",
+  "big": "🌽💥",
+  "answer": "Popcorn",
+  "wrong": [
+   "Pancake",
+   "French fries",
+   "Cupcake"
+  ],
+  "why": "Corn that goes pop makes popcorn.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-017",
+  "type": "emoji",
+  "q": "Which food?",
+  "big": "🍳🎂",
+  "answer": "Pancake",
+  "wrong": [
+   "Waffle",
+   "Cookie",
+   "Muffin"
+  ],
+  "why": "A cake cooked in a pan is a pancake.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-018",
+  "type": "emoji",
+  "q": "Which vegetable?",
+  "big": "🥚🌱",
+  "answer": "Eggplant",
+  "wrong": [
+   "Potato",
+   "Cucumber",
+   "Pumpkin"
+  ],
+  "why": "Egg plus plant makes eggplant.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-019",
+  "type": "emoji",
+  "q": "Which food?",
+  "big": "🍌🍞",
+  "answer": "Banana bread",
+  "wrong": [
+   "French toast",
+   "Apple pie",
+   "Lemon cake"
+  ],
+  "why": "Banana plus bread makes banana bread.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-020",
+  "type": "emoji",
+  "q": "Which dessert?",
+  "big": "🍎🥧",
+  "answer": "Apple pie",
+  "wrong": [
+   "Lemon cake",
+   "Carrot cake",
+   "Rice pudding"
+  ],
+  "why": "Apple plus pie makes apple pie.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-021",
+  "type": "emoji",
+  "q": "Which dessert?",
+  "big": "🧀🎂",
+  "answer": "Cheesecake",
+  "wrong": [
+   "Ice cream",
+   "Fruit tart",
+   "Doughnut"
+  ],
+  "why": "Cheese plus cake makes cheesecake.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-022",
+  "type": "emoji",
+  "q": "Which drink?",
+  "big": "🥛🤝",
+  "answer": "Milkshake",
+  "wrong": [
+   "Iced tea",
+   "Orange juice",
+   "Lemonade"
+  ],
+  "why": "Milk plus a (hand)shake makes milkshake.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-023",
+  "type": "emoji",
+  "q": "Which drink?",
+  "big": "🍋🥤",
+  "answer": "Lemonade",
+  "wrong": [
+   "Apple juice",
+   "Hot cocoa",
+   "Coconut water"
+  ],
+  "why": "Lemons in a cup make lemonade.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-024",
+  "type": "emoji",
+  "q": "Which food?",
+  "big": "🍔🍟🥤",
+  "answer": "Fast food",
+  "wrong": [
+   "Soup",
+   "Sushi",
+   "Porridge"
+  ],
+  "why": "Burger, fries and a fizzy drink are fast food.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-025",
+  "type": "emoji",
+  "q": "Which food?",
+  "big": "🍓🍌🥝🥣",
+  "answer": "Fruit salad",
+  "wrong": [
+   "Vegetable soup",
+   "Pizza",
+   "Popcorn"
+  ],
+  "why": "A bowl of mixed fruit is a fruit salad.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-026",
+  "type": "emoji",
+  "q": "Which snack?",
+  "big": "🍫🍪",
+  "answer": "Chocolate chip cookie",
+  "wrong": [
+   "Apple pie",
+   "Waffle",
+   "Doughnut"
+  ],
+  "why": "Chocolate bits in a cookie: a chocolate chip cookie.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-027",
+  "type": "emoji",
+  "q": "Which dessert?",
+  "big": "🥕🎂",
+  "answer": "Carrot cake",
+  "wrong": [
+   "Pumpkin soup",
+   "Lemon tart",
+   "Rice pudding"
+  ],
+  "why": "Carrot plus cake makes carrot cake.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-028",
+  "type": "emoji",
+  "q": "Which food?",
+  "big": "🥜🧈",
+  "answer": "Peanut butter",
+  "wrong": [
+   "Olive oil",
+   "Cream cheese",
+   "Strawberry jam"
+  ],
+  "why": "Peanut plus butter makes peanut butter.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-029",
+  "type": "emoji",
+  "q": "Which food?",
+  "big": "🐟🍟",
+  "answer": "Fish and chips",
+  "wrong": [
+   "Chicken nuggets",
+   "Pasta",
+   "Omelette"
+  ],
+  "why": "Fish served with chips (fries).",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-030",
+  "type": "emoji",
+  "q": "Which drink?",
+  "big": "🍊🧃",
+  "answer": "Orange juice",
+  "wrong": [
+   "Lemonade",
+   "Apple juice",
+   "Milkshake"
+  ],
+  "why": "Oranges in a juice box make orange juice.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-031",
+  "type": "emoji",
+  "q": "Which food?",
+  "big": "🐔🍜",
+  "answer": "Chicken noodle soup",
+  "wrong": [
+   "Fried rice",
+   "Egg salad",
+   "Beef burger"
+  ],
+  "why": "Chicken plus a bowl of noodles: chicken noodle soup.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-032",
+  "type": "emoji",
+  "q": "Which drink?",
+  "big": "🍫🥛",
+  "answer": "Chocolate milk",
+  "wrong": [
+   "Green tea",
+   "Lemonade",
+   "Orange juice"
+  ],
+  "why": "Chocolate plus milk makes chocolate milk.",
+  "cat": "food"
+ },
+ {
+  "id": "en-emoji-033",
+  "type": "emoji",
+  "q": "Which animal?",
+  "big": "⭐🐟",
+  "answer": "Starfish",
+  "wrong": [
+   "Jellyfish",
+   "Seahorse",
+   "Octopus"
+  ],
+  "why": "Star plus fish makes starfish.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-034",
+  "type": "emoji",
+  "q": "Which animal?",
+  "big": "🍯🐝",
+  "answer": "Honeybee",
+  "wrong": [
+   "Butterfly",
+   "Ladybird",
+   "Mosquito"
+  ],
+  "why": "A bee that makes honey is a honeybee.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-035",
+  "type": "emoji",
+  "q": "Which animal?",
+  "big": "🧈✈️",
+  "answer": "Butterfly",
+  "wrong": [
+   "Dragonfly",
+   "Ladybird",
+   "Caterpillar"
+  ],
+  "why": "Butter plus fly (planes fly) makes butterfly.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-036",
+  "type": "emoji",
+  "q": "Which animal?",
+  "big": "🌊🐴",
+  "answer": "Seahorse",
+  "wrong": [
+   "Zebra",
+   "Camel",
+   "Octopus"
+  ],
+  "why": "Sea plus horse makes seahorse.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-037",
+  "type": "emoji",
+  "q": "Which animal?",
+  "big": "🐱🐟",
+  "answer": "Catfish",
+  "wrong": [
+   "Goldfish",
+   "Jellyfish",
+   "Shark"
+  ],
+  "why": "Cat plus fish makes catfish.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-038",
+  "type": "emoji",
+  "q": "Which animal?",
+  "big": "🐻❄️",
+  "answer": "Polar bear",
+  "wrong": [
+   "Panda",
+   "Koala",
+   "Penguin"
+  ],
+  "why": "A bear that lives in the snow is a polar bear.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-039",
+  "type": "emoji",
+  "q": "What is the baby called?",
+  "big": "🦘👶",
+  "answer": "Joey",
+  "wrong": [
+   "Cub",
+   "Calf",
+   "Foal"
+  ],
+  "why": "A baby kangaroo is called a joey.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-040",
+  "type": "emoji",
+  "q": "What is the baby called?",
+  "big": "🐑👶",
+  "answer": "Lamb",
+  "wrong": [
+   "Calf",
+   "Kitten",
+   "Chick"
+  ],
+  "why": "A baby sheep is called a lamb.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-041",
+  "type": "emoji",
+  "q": "Which animal?",
+  "big": "🐕🦯",
+  "answer": "Guide dog",
+  "wrong": [
+   "Sheepdog",
+   "Sled dog",
+   "Police dog"
+  ],
+  "why": "A dog with a white cane helps people who cannot see.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-042",
+  "type": "emoji",
+  "q": "Which animal?",
+  "big": "🥇🐟",
+  "answer": "Goldfish",
+  "wrong": [
+   "Clownfish",
+   "Pufferfish",
+   "Shark"
+  ],
+  "why": "Gold (medal) plus fish makes goldfish.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-043",
+  "type": "emoji",
+  "q": "Which animal?",
+  "big": "🐂🐕",
+  "answer": "Bulldog",
+  "wrong": [
+   "Poodle",
+   "Wolf",
+   "Fox"
+  ],
+  "why": "Bull plus dog makes bulldog.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-044",
+  "type": "emoji",
+  "q": "Which animal?",
+  "big": "🐆💨",
+  "answer": "Cheetah",
+  "wrong": [
+   "Turtle",
+   "Sloth",
+   "Snail"
+  ],
+  "why": "A spotted big cat at top speed: the cheetah.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-045",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🐟🐟🐟🏫",
+  "answer": "School of fish",
+  "wrong": [
+   "Flock of sheep",
+   "Pack of wolves",
+   "Herd of cows"
+  ],
+  "why": "Many fish plus a school: a school of fish.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-046",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🐝🏠",
+  "answer": "Beehive",
+  "wrong": [
+   "Anthill",
+   "Bird nest",
+   "Spider web"
+  ],
+  "why": "A home for bees is a beehive.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-047",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🐶🐱🐹",
+  "answer": "Pets",
+  "wrong": [
+   "Wild animals",
+   "Farm animals",
+   "Sea creatures"
+  ],
+  "why": "Dogs, cats and hamsters are pets.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-048",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🐪🏜️⛵",
+  "answer": "Ship of the desert",
+  "wrong": [
+   "Queen bee",
+   "Desert rose",
+   "Snow leopard"
+  ],
+  "why": "The camel crosses the desert like a ship crosses the sea.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-049",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🦅👁️",
+  "answer": "Eagle eye",
+  "wrong": [
+   "Night owl",
+   "Busy bee",
+   "Cold feet"
+  ],
+  "why": "An eagle plus an eye: someone who spots every detail.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-emoji-050",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🩺🏥",
+  "answer": "Doctor",
+  "wrong": [
+   "Teacher",
+   "Pilot",
+   "Chef"
+  ],
+  "why": "A stethoscope at a hospital means a doctor.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-051",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🍳🍝🍽️",
+  "answer": "Chef",
+  "wrong": [
+   "Dentist",
+   "Pilot",
+   "Plumber"
+  ],
+  "why": "Someone who cooks and serves meals is a chef.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-052",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🧑🕹️✈️",
+  "answer": "Pilot",
+  "wrong": [
+   "Sailor",
+   "Farmer",
+   "Baker"
+  ],
+  "why": "The person at a plane's controls is the pilot.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-053",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🔥🚒",
+  "answer": "Firefighter",
+  "wrong": [
+   "Plumber",
+   "Chef",
+   "Lifeguard"
+  ],
+  "why": "A fire engine racing to a fire: a firefighter.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-054",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "👮🚓",
+  "answer": "Police officer",
+  "wrong": [
+   "Mail carrier",
+   "Firefighter",
+   "Doctor"
+  ],
+  "why": "An officer with a patrol car is the police.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-055",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🦷🩺",
+  "answer": "Dentist",
+  "wrong": [
+   "Barber",
+   "Baker",
+   "Optician"
+  ],
+  "why": "A doctor for teeth is a dentist.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-056",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🍞🥐",
+  "answer": "Baker",
+  "wrong": [
+   "Tailor",
+   "Plumber",
+   "Pilot"
+  ],
+  "why": "Someone who makes bread and pastries is a baker.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-057",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🧵✂️👔",
+  "answer": "Tailor",
+  "wrong": [
+   "Painter",
+   "Baker",
+   "Electrician"
+  ],
+  "why": "Thread, scissors and a shirt: a tailor.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-058",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "✂️💈",
+  "answer": "Barber",
+  "wrong": [
+   "Chef",
+   "Pilot",
+   "Mechanic"
+  ],
+  "why": "Scissors and a striped barber's pole: a barber.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-059",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🚜🌾",
+  "answer": "Farmer",
+  "wrong": [
+   "Builder",
+   "Sailor",
+   "Dentist"
+  ],
+  "why": "A tractor in a wheat field: a farmer.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-060",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🔧🚿",
+  "answer": "Plumber",
+  "wrong": [
+   "Electrician",
+   "Painter",
+   "Florist"
+  ],
+  "why": "Fixing a shower with a wrench: a plumber.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-061",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🔌💡",
+  "answer": "Electrician",
+  "wrong": [
+   "Plumber",
+   "Carpenter",
+   "Gardener"
+  ],
+  "why": "Plugs and light bulbs: an electrician.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-062",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🧑🚀🌕",
+  "answer": "Astronaut",
+  "wrong": [
+   "Sailor",
+   "Builder",
+   "Chef"
+  ],
+  "why": "A person flying a rocket to the moon: an astronaut.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-063",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🚗🔧",
+  "answer": "Mechanic",
+  "wrong": [
+   "Florist",
+   "Baker",
+   "Pilot"
+  ],
+  "why": "Fixing cars with a wrench: a mechanic.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-064",
+  "type": "emoji",
+  "q": "Which job?",
+  "big": "🧪🥼",
+  "answer": "Scientist",
+  "wrong": [
+   "Pilot",
+   "Farmer",
+   "Chef"
+  ],
+  "why": "A lab coat and a test tube: a scientist.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-emoji-065",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "✈️🛫🧳",
+  "answer": "Airport",
+  "wrong": [
+   "Harbour",
+   "Library",
+   "Stadium"
+  ],
+  "why": "Planes taking off and suitcases: an airport.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-066",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🌊⛱️🐚",
+  "answer": "Beach",
+  "wrong": [
+   "Desert",
+   "Forest",
+   "Mountain"
+  ],
+  "why": "Waves, a sun umbrella and shells: the beach.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-067",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🌵☀️🐪",
+  "answer": "Desert",
+  "wrong": [
+   "Jungle",
+   "Swamp",
+   "Arctic"
+  ],
+  "why": "Cactus, hot sun and a camel: the desert.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-068",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "📚🏛️🤫",
+  "answer": "Library",
+  "wrong": [
+   "Bakery",
+   "Airport",
+   "Zoo"
+  ],
+  "why": "Books in a quiet building: a library.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-069",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🦁🐘🦒",
+  "answer": "Zoo",
+  "wrong": [
+   "Farm",
+   "Aquarium",
+   "Bakery"
+  ],
+  "why": "Lions, elephants and giraffes together: the zoo.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-070",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🐠🐙🏢",
+  "answer": "Aquarium",
+  "wrong": [
+   "Library",
+   "Airport",
+   "Farm"
+  ],
+  "why": "A building full of sea creatures: an aquarium.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-071",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🐄🐓🚜",
+  "answer": "Farm",
+  "wrong": [
+   "Harbour",
+   "Library",
+   "Hospital"
+  ],
+  "why": "Cows, hens and a tractor: a farm.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-072",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🛒🍎🥖",
+  "answer": "Supermarket",
+  "wrong": [
+   "Library",
+   "Gym",
+   "Airport"
+  ],
+  "why": "A shopping trolley and food: the supermarket.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-073",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🏋️💪",
+  "answer": "Gym",
+  "wrong": [
+   "Hospital",
+   "Library",
+   "Cinema"
+  ],
+  "why": "Lifting weights for big muscles: the gym.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-074",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🎬🍿🎟️",
+  "answer": "Cinema",
+  "wrong": [
+   "Stadium",
+   "Pharmacy",
+   "Bakery"
+  ],
+  "why": "A film, popcorn and tickets: the cinema.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-075",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "⚽🏟️",
+  "answer": "Stadium",
+  "wrong": [
+   "Cinema",
+   "Library",
+   "Hospital"
+  ],
+  "why": "Football in a huge arena: a stadium.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-076",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🏥🚑",
+  "answer": "Hospital",
+  "wrong": [
+   "Fire station",
+   "Police station",
+   "School"
+  ],
+  "why": "An ambulance arriving at the hospital.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-077",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🏫🎒✏️",
+  "answer": "School",
+  "wrong": [
+   "Hospital",
+   "Bank",
+   "Gym"
+  ],
+  "why": "A school building, a school bag and a pencil.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-078",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🏔️⛷️",
+  "answer": "Ski resort",
+  "wrong": [
+   "Beach",
+   "Desert",
+   "Farm"
+  ],
+  "why": "Snowy mountains and skiing: a ski resort.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-079",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "⛺🔥🌲",
+  "answer": "Campsite",
+  "wrong": [
+   "Hotel",
+   "Airport",
+   "Stadium"
+  ],
+  "why": "A tent and a campfire in the woods: a campsite.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-080",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "🚂🎫🕒",
+  "answer": "Train station",
+  "wrong": [
+   "Harbour",
+   "Library",
+   "Gym"
+  ],
+  "why": "Trains, tickets and timetables: a train station.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-081",
+  "type": "emoji",
+  "q": "Where is this?",
+  "big": "⚓🚢",
+  "answer": "Harbour",
+  "wrong": [
+   "Airport",
+   "Desert",
+   "Library"
+  ],
+  "why": "Ships and anchors: a harbour.",
+  "cat": "places"
+ },
+ {
+  "id": "en-emoji-082",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🔑🛹",
+  "answer": "Keyboard",
+  "wrong": [
+   "Keychain",
+   "Mousepad",
+   "Headphones"
+  ],
+  "why": "Key plus board (skateboard) makes keyboard.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-083",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🚪🔔",
+  "answer": "Doorbell",
+  "wrong": [
+   "Doormat",
+   "Keyhole",
+   "Window"
+  ],
+  "why": "Door plus bell makes doorbell.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-084",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🔥📍",
+  "answer": "Fireplace",
+  "wrong": [
+   "Fireworks",
+   "Fire truck",
+   "Candle"
+  ],
+  "why": "Fire plus place (map pin) makes fireplace.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-085",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🚨🕐",
+  "answer": "Alarm clock",
+  "wrong": [
+   "Calendar",
+   "Doorbell",
+   "Sundial"
+  ],
+  "why": "Alarm plus clock makes alarm clock.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-086",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "☀️🕶️",
+  "answer": "Sunglasses",
+  "wrong": [
+   "Telescope",
+   "Wristwatch",
+   "Earmuffs"
+  ],
+  "why": "Sun plus glasses makes sunglasses.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-087",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🔙📦",
+  "answer": "Backpack",
+  "wrong": [
+   "Suitcase",
+   "Handbag",
+   "Wallet"
+  ],
+  "why": "Back plus pack (a parcel) makes backpack.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-088",
+  "type": "emoji",
+  "q": "Which sport?",
+  "big": "🦶⚽",
+  "answer": "Football",
+  "wrong": [
+   "Tennis",
+   "Basketball",
+   "Golf"
+  ],
+  "why": "Foot plus ball makes football.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-089",
+  "type": "emoji",
+  "q": "Which sport?",
+  "big": "🧺⚽",
+  "answer": "Basketball",
+  "wrong": [
+   "Tennis",
+   "Golf",
+   "Baseball"
+  ],
+  "why": "Basket plus ball makes basketball.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-090",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "💡🏠",
+  "answer": "Lighthouse",
+  "wrong": [
+   "Greenhouse",
+   "Windmill",
+   "Castle"
+  ],
+  "why": "Light plus house makes lighthouse.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-091",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🟢🏠",
+  "answer": "Greenhouse",
+  "wrong": [
+   "Lighthouse",
+   "Garage",
+   "Igloo"
+  ],
+  "why": "Green plus house makes greenhouse.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-092",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🌳🏠",
+  "answer": "Treehouse",
+  "wrong": [
+   "Igloo",
+   "Tent",
+   "Windmill"
+  ],
+  "why": "Tree plus house makes treehouse.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-093",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🐶🏠",
+  "answer": "Doghouse",
+  "wrong": [
+   "Birdcage",
+   "Fish tank",
+   "Barn"
+  ],
+  "why": "Dog plus house makes doghouse.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-094",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🦷🖌️",
+  "answer": "Toothbrush",
+  "wrong": [
+   "Hairbrush",
+   "Comb",
+   "Soap bar"
+  ],
+  "why": "Tooth plus brush makes toothbrush.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-095",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🌧️🧥",
+  "answer": "Raincoat",
+  "wrong": [
+   "Snow boots",
+   "Sun hat",
+   "Swimsuit"
+  ],
+  "why": "Rain plus coat makes raincoat.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-096",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🏖️🏰",
+  "answer": "Sandcastle",
+  "wrong": [
+   "Lighthouse",
+   "Palace",
+   "Sunbathing"
+  ],
+  "why": "Sand (beach) plus castle makes sandcastle.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-097",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🦓🚶",
+  "answer": "Zebra crossing",
+  "wrong": [
+   "Traffic light",
+   "Speed bump",
+   "Bus stop"
+  ],
+  "why": "Zebra stripes where people walk across the road.",
+  "cat": "objects"
+ },
+ {
+  "id": "en-emoji-098",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🎂🎉",
+  "answer": "Happy birthday",
+  "wrong": [
+   "Good night",
+   "Get well soon",
+   "Welcome home"
+  ],
+  "why": "A cake and a party: happy birthday!",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-099",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🌅☕",
+  "answer": "Good morning",
+  "wrong": [
+   "Good night",
+   "Happy birthday",
+   "See you soon"
+  ],
+  "why": "Sunrise and a morning cup: good morning!",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-100",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🌙😴",
+  "answer": "Good night",
+  "wrong": [
+   "Good morning",
+   "Well done",
+   "Welcome back"
+  ],
+  "why": "The moon is up and it's time to sleep: good night.",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-101",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🎓🎉",
+  "answer": "Congratulations",
+  "wrong": [
+   "Get well soon",
+   "Good night",
+   "See you soon"
+  ],
+  "why": "A graduation cap and a party: congratulations!",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-102",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🤒💐",
+  "answer": "Get well soon",
+  "wrong": [
+   "Good morning",
+   "Well done",
+   "Welcome home"
+  ],
+  "why": "Flowers for someone who is sick: get well soon.",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-103",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🍽️😋",
+  "answer": "Enjoy your meal",
+  "wrong": [
+   "Good night",
+   "Welcome home",
+   "See you soon"
+  ],
+  "why": "A plate and a yummy face: enjoy your meal!",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-104",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "👋🔜",
+  "answer": "See you soon",
+  "wrong": [
+   "Good morning",
+   "Thank you",
+   "Well done"
+  ],
+  "why": "A wave plus the word soon: see you soon.",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-105",
+  "type": "emoji",
+  "q": "Guess the phrase",
+  "big": "🏠👋😊",
+  "answer": "Welcome home",
+  "wrong": [
+   "Good night",
+   "Get well soon",
+   "Enjoy your meal"
+  ],
+  "why": "A happy wave at the house: welcome home!",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-106",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "📅🔚",
+  "answer": "Weekend",
+  "wrong": [
+   "Lunchtime",
+   "Sunrise",
+   "Bedtime"
+  ],
+  "why": "Week (calendar) plus end makes weekend.",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-107",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🧠⛈️",
+  "answer": "Brainstorm",
+  "wrong": [
+   "Sunshine",
+   "Bookworm",
+   "Homework"
+  ],
+  "why": "Brain plus storm makes brainstorm.",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-108",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "📚🐛",
+  "answer": "Bookworm",
+  "wrong": [
+   "Homework",
+   "Night owl",
+   "Library card"
+  ],
+  "why": "Book plus worm makes bookworm: someone who loves reading.",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-109",
+  "type": "emoji",
+  "q": "What's the word?",
+  "big": "🏠📝",
+  "answer": "Homework",
+  "wrong": [
+   "Bookworm",
+   "Weekend",
+   "Handwriting"
+  ],
+  "why": "Home plus work makes homework.",
+  "cat": "phrases"
+ },
+ {
+  "id": "en-emoji-110",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🌧️🐱🐶",
+  "answer": "Raining cats and dogs",
+  "wrong": [
+   "Every dog has its day",
+   "Cat got your tongue",
+   "Fish out of water"
+  ],
+  "why": "Rain with cats and dogs means it's pouring heavily.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-111",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "⏰✈️",
+  "answer": "Time flies",
+  "wrong": [
+   "Piece of cake",
+   "Spill the beans",
+   "Hit the road"
+  ],
+  "why": "A clock plus flying: time flies.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-112",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🧩🍰",
+  "answer": "Piece of cake",
+  "wrong": [
+   "Spill the beans",
+   "Couch potato",
+   "Cold feet"
+  ],
+  "why": "A piece plus cake: something very easy.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-113",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🔨🧊",
+  "answer": "Break the ice",
+  "wrong": [
+   "Spill the beans",
+   "Hit the road",
+   "Time flies"
+  ],
+  "why": "A hammer breaking ice: making people feel at ease.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-114",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🌅🐦🐛",
+  "answer": "Early bird",
+  "wrong": [
+   "Night owl",
+   "Busy bee",
+   "Couch potato"
+  ],
+  "why": "A bird at sunrise gets the worm: the early bird.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-115",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🛋️🥔",
+  "answer": "Couch potato",
+  "wrong": [
+   "Hot potato",
+   "Night owl",
+   "Big cheese"
+  ],
+  "why": "A potato on a sofa: someone who sits around all day.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-116",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🥶🦶",
+  "answer": "Cold feet",
+  "wrong": [
+   "Cold shoulder",
+   "Hot potato",
+   "Head in the clouds"
+  ],
+  "why": "Freezing feet: feeling nervous before something big.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-117",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "⬇️⛅🤒",
+  "answer": "Under the weather",
+  "wrong": [
+   "Cold feet",
+   "Piece of cake",
+   "Over the moon"
+  ],
+  "why": "Under plus weather plus a sick face: feeling unwell.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-118",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🦉🌙",
+  "answer": "Night owl",
+  "wrong": [
+   "Early bird",
+   "Busy bee",
+   "Bookworm"
+  ],
+  "why": "An owl under the moon: someone who stays up late.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-119",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🐝💼⏰",
+  "answer": "Busy bee",
+  "wrong": [
+   "Early bird",
+   "Night owl",
+   "Couch potato"
+  ],
+  "why": "A bee with work and a clock: someone always busy.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-120",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "👁️🍎",
+  "answer": "Apple of my eye",
+  "wrong": [
+   "Piece of cake",
+   "Big cheese",
+   "Cool as a cucumber"
+  ],
+  "why": "An eye plus an apple: someone you treasure most.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-121",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🥒😎",
+  "answer": "Cool as a cucumber",
+  "wrong": [
+   "Hot potato",
+   "Couch potato",
+   "Big cheese"
+  ],
+  "why": "A cucumber plus a cool face: calm and relaxed.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-122",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🐟🚫💧",
+  "answer": "Fish out of water",
+  "wrong": [
+   "Like a duck to water",
+   "Cold feet",
+   "Busy bee"
+  ],
+  "why": "A fish with no water: someone out of place.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-123",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🔝🌍",
+  "answer": "On top of the world",
+  "wrong": [
+   "Down to earth",
+   "Under the weather",
+   "Cold feet"
+  ],
+  "why": "Top plus the world: feeling very happy.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-124",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🔵🌕",
+  "answer": "Once in a blue moon",
+  "wrong": [
+   "Night owl",
+   "Time flies",
+   "Piece of cake"
+  ],
+  "why": "A blue moon is rare: something that hardly happens.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-125",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "☁️9️⃣",
+  "answer": "On cloud nine",
+  "wrong": [
+   "Cold feet",
+   "Time flies",
+   "Break the ice"
+  ],
+  "why": "Cloud plus nine: feeling extremely happy.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-126",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🐘🛋️📺",
+  "answer": "Elephant in the room",
+  "wrong": [
+   "Night owl",
+   "Busy bee",
+   "Hot potato"
+  ],
+  "why": "An elephant in the living room: a big issue no one mentions.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-127",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🥚🥚🥚🧺",
+  "answer": "Eggs in one basket",
+  "wrong": [
+   "Piece of cake",
+   "Cold feet",
+   "Bread and butter"
+  ],
+  "why": "Every egg in a single basket: risking it all on one thing.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-128",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "⏰💰",
+  "answer": "Time is money",
+  "wrong": [
+   "Piece of cake",
+   "Cold feet",
+   "Break the ice"
+  ],
+  "why": "A clock plus money: time is money.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-emoji-129",
+  "type": "emoji",
+  "q": "Guess the saying",
+  "big": "🏠🍭🏠",
+  "answer": "Home sweet home",
+  "wrong": [
+   "Open house",
+   "Safe and sound",
+   "Early bird"
+  ],
+  "why": "Home, sweet, home: there's no place like home.",
+  "cat": "sayings"
+ },
+ {
+  "id": "en-quiz-001",
+  "type": "quiz",
+  "q": "What is the capital of France?",
+  "answer": "Paris",
+  "wrong": [
+   "Lyon",
+   "Marseille",
+   "Nice"
+  ],
+  "why": "Paris is the capital and largest city of France.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-002",
+  "type": "quiz",
+  "q": "What is the capital of Japan?",
+  "answer": "Tokyo",
+  "wrong": [
+   "Osaka",
+   "Kyoto",
+   "Nagoya"
+  ],
+  "why": "Tokyo is the capital of Japan.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-003",
+  "type": "quiz",
+  "q": "What is the capital of Canada?",
+  "answer": "Ottawa",
+  "wrong": [
+   "Toronto",
+   "Vancouver",
+   "Montreal"
+  ],
+  "why": "Ottawa is Canada's capital, even though Toronto is bigger.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-004",
+  "type": "quiz",
+  "q": "What is the capital of Australia?",
+  "answer": "Canberra",
+  "wrong": [
+   "Sydney",
+   "Melbourne",
+   "Perth"
+  ],
+  "why": "Canberra was built to be Australia's capital city.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-005",
+  "type": "quiz",
+  "q": "What is the capital of Spain?",
+  "answer": "Madrid",
+  "wrong": [
+   "Barcelona",
+   "Seville",
+   "Valencia"
+  ],
+  "why": "Madrid sits near the centre of Spain and is its capital.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-006",
+  "type": "quiz",
+  "q": "What is the capital of Germany?",
+  "answer": "Berlin",
+  "wrong": [
+   "Munich",
+   "Hamburg",
+   "Frankfurt"
+  ],
+  "why": "Berlin is the capital of Germany.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-007",
+  "type": "quiz",
+  "q": "What is the capital of Brazil?",
+  "answer": "Brasília",
+  "wrong": [
+   "Rio de Janeiro",
+   "São Paulo",
+   "Salvador"
+  ],
+  "why": "Brasília was purpose-built as Brazil's capital.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-008",
+  "type": "quiz",
+  "q": "What is the capital of Turkey?",
+  "answer": "Ankara",
+  "wrong": [
+   "Istanbul",
+   "Izmir",
+   "Antalya"
+  ],
+  "why": "Ankara is Turkey's capital; Istanbul is its biggest city.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-009",
+  "type": "quiz",
+  "q": "What is the capital of Saudi Arabia?",
+  "answer": "Riyadh",
+  "wrong": [
+   "Jeddah",
+   "Dammam",
+   "Abha"
+  ],
+  "why": "Riyadh is the capital of Saudi Arabia.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-010",
+  "type": "quiz",
+  "q": "What is the capital of Kenya?",
+  "answer": "Nairobi",
+  "wrong": [
+   "Mombasa",
+   "Kisumu",
+   "Nakuru"
+  ],
+  "why": "Nairobi is the capital of Kenya.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-011",
+  "type": "quiz",
+  "q": "What is the capital of Greece?",
+  "answer": "Athens",
+  "wrong": [
+   "Thessaloniki",
+   "Patras",
+   "Heraklion"
+  ],
+  "why": "Athens is the capital of Greece.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-012",
+  "type": "quiz",
+  "q": "What is the capital of Morocco?",
+  "answer": "Rabat",
+  "wrong": [
+   "Casablanca",
+   "Marrakesh",
+   "Fez"
+  ],
+  "why": "Rabat is Morocco's capital; Casablanca is its largest city.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-013",
+  "type": "quiz",
+  "q": "What is the capital of India?",
+  "answer": "New Delhi",
+  "wrong": [
+   "Mumbai",
+   "Kolkata",
+   "Chennai"
+  ],
+  "why": "New Delhi is the capital of India.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-014",
+  "type": "quiz",
+  "q": "What is the capital of South Korea?",
+  "answer": "Seoul",
+  "wrong": [
+   "Busan",
+   "Incheon",
+   "Daegu"
+  ],
+  "why": "Seoul is the capital of South Korea.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-015",
+  "type": "quiz",
+  "q": "Which ocean lies between Africa and Australia?",
+  "answer": "Indian Ocean",
+  "wrong": [
+   "Atlantic Ocean",
+   "Pacific Ocean",
+   "Arctic Ocean"
+  ],
+  "why": "The Indian Ocean stretches from East Africa to Australia.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-016",
+  "type": "quiz",
+  "q": "Which ocean do you fly over going from London to New York?",
+  "answer": "Atlantic Ocean",
+  "wrong": [
+   "Pacific Ocean",
+   "Indian Ocean",
+   "Arctic Ocean"
+  ],
+  "why": "The Atlantic Ocean separates Europe from North America.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-017",
+  "type": "quiz",
+  "q": "Mount Everest is part of which mountain range?",
+  "answer": "Himalayas",
+  "wrong": [
+   "Andes",
+   "Alps",
+   "Rockies"
+  ],
+  "why": "Everest, the highest mountain above sea level, is in the Himalayas.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-018",
+  "type": "quiz",
+  "q": "In which country are the ruins of Machu Picchu?",
+  "answer": "Peru",
+  "wrong": [
+   "Chile",
+   "Mexico",
+   "Colombia"
+  ],
+  "why": "Machu Picchu sits high in the Andes mountains of Peru.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-019",
+  "type": "quiz",
+  "q": "The Amazon River flows into which ocean?",
+  "answer": "Atlantic Ocean",
+  "wrong": [
+   "Pacific Ocean",
+   "Indian Ocean",
+   "Arctic Ocean"
+  ],
+  "why": "The Amazon empties into the Atlantic Ocean on Brazil's north coast.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-020",
+  "type": "quiz",
+  "q": "Which Italian city is famous for its canals and gondolas?",
+  "answer": "Venice",
+  "wrong": [
+   "Florence",
+   "Rome",
+   "Naples"
+  ],
+  "why": "Venice is built on water, with canals instead of many roads.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-021",
+  "type": "quiz",
+  "q": "Which country is shaped like a boot on the map?",
+  "answer": "Italy",
+  "wrong": [
+   "Greece",
+   "Spain",
+   "Portugal"
+  ],
+  "why": "Italy's long peninsula looks like a boot kicking a ball.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-022",
+  "type": "quiz",
+  "q": "The Great Barrier Reef lies off the coast of which country?",
+  "answer": "Australia",
+  "wrong": [
+   "New Zealand",
+   "Indonesia",
+   "Fiji"
+  ],
+  "why": "The Great Barrier Reef runs along Australia's north-east coast.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-023",
+  "type": "quiz",
+  "q": "Which is the largest ocean on Earth?",
+  "answer": "Pacific Ocean",
+  "wrong": [
+   "Atlantic Ocean",
+   "Indian Ocean",
+   "Arctic Ocean"
+  ],
+  "why": "The Pacific is the biggest and deepest ocean on Earth.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-024",
+  "type": "quiz",
+  "q": "Mount Kilimanjaro is in which country?",
+  "answer": "Tanzania",
+  "wrong": [
+   "Kenya",
+   "Uganda",
+   "Ethiopia"
+  ],
+  "why": "Kilimanjaro is in northern Tanzania, near the Kenyan border.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-025",
+  "type": "quiz",
+  "q": "The ancient rock-carved city of Petra is in which country?",
+  "answer": "Jordan",
+  "wrong": [
+   "Egypt",
+   "Lebanon",
+   "Oman"
+  ],
+  "why": "Petra was carved into pink sandstone cliffs in southern Jordan.",
+  "cat": "geography"
+ },
+ {
+  "id": "en-quiz-026",
+  "type": "quiz",
+  "q": "Which is the largest planet in our solar system?",
+  "answer": "Jupiter",
+  "wrong": [
+   "Saturn",
+   "Neptune",
+   "Uranus"
+  ],
+  "why": "Jupiter is the biggest planet; over 1,000 Earths could fit inside.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-027",
+  "type": "quiz",
+  "q": "Which planet is closest to the Sun?",
+  "answer": "Mercury",
+  "wrong": [
+   "Venus",
+   "Mars",
+   "Earth"
+  ],
+  "why": "Mercury is the innermost planet of our solar system.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-028",
+  "type": "quiz",
+  "q": "Which planet is known as the Red Planet?",
+  "answer": "Mars",
+  "wrong": [
+   "Venus",
+   "Jupiter",
+   "Mercury"
+  ],
+  "why": "Iron oxide (rust) in its soil makes Mars look red.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-029",
+  "type": "quiz",
+  "q": "What is the chemical formula for water?",
+  "answer": "H₂O",
+  "wrong": [
+   "CO₂",
+   "O₂",
+   "NaCl"
+  ],
+  "why": "Each water molecule has two hydrogen atoms and one oxygen atom.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-030",
+  "type": "quiz",
+  "q": "Which gas do plants take in to make their food?",
+  "answer": "Carbon dioxide",
+  "wrong": [
+   "Oxygen",
+   "Nitrogen",
+   "Helium"
+  ],
+  "why": "In photosynthesis, plants use carbon dioxide, water and light.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-031",
+  "type": "quiz",
+  "q": "At sea level, pure water boils at what temperature?",
+  "answer": "100 °C",
+  "wrong": [
+   "50 °C",
+   "80 °C",
+   "120 °C"
+  ],
+  "why": "At normal sea-level pressure, pure water boils at 100 °C.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-032",
+  "type": "quiz",
+  "q": "Which organ pumps blood around the body?",
+  "answer": "Heart",
+  "wrong": [
+   "Lungs",
+   "Liver",
+   "Kidneys"
+  ],
+  "why": "The heart is a muscle that pumps blood through the body.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-033",
+  "type": "quiz",
+  "q": "How many bones does an adult human body usually have?",
+  "answer": "206",
+  "wrong": [
+   "186",
+   "226",
+   "306"
+  ],
+  "why": "A typical adult skeleton has 206 bones.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-034",
+  "type": "quiz",
+  "q": "Which is the largest organ of the human body?",
+  "answer": "Skin",
+  "wrong": [
+   "Heart",
+   "Brain",
+   "Stomach"
+  ],
+  "why": "Skin covers the whole body, making it the largest organ.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-035",
+  "type": "quiz",
+  "q": "Which force pulls objects down towards the Earth?",
+  "answer": "Gravity",
+  "wrong": [
+   "Magnetism",
+   "Friction",
+   "Static"
+  ],
+  "why": "Gravity is the pull that makes things fall to the ground.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-036",
+  "type": "quiz",
+  "q": "What is the centre of an atom called?",
+  "answer": "Nucleus",
+  "wrong": [
+   "Electron",
+   "Orbit",
+   "Shell"
+  ],
+  "why": "The nucleus is the tiny, heavy core at the middle of an atom.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-037",
+  "type": "quiz",
+  "q": "Which planet is best known for its bright, wide rings?",
+  "answer": "Saturn",
+  "wrong": [
+   "Mars",
+   "Mercury",
+   "Venus"
+  ],
+  "why": "Saturn's rings are made of ice and rock and are easy to see.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-038",
+  "type": "quiz",
+  "q": "What is the chemical symbol for gold?",
+  "answer": "Au",
+  "wrong": [
+   "Ag",
+   "Go",
+   "Gd"
+  ],
+  "why": "Au comes from aurum, the Latin word for gold.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-039",
+  "type": "quiz",
+  "q": "What is the chemical symbol for sodium?",
+  "answer": "Na",
+  "wrong": [
+   "So",
+   "Sn",
+   "Sd"
+  ],
+  "why": "Na comes from natrium, the Latin name for sodium.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-040",
+  "type": "quiz",
+  "q": "How long does Earth take to travel once around the Sun?",
+  "answer": "About one year",
+  "wrong": [
+   "About one day",
+   "About one month",
+   "About one week"
+  ],
+  "why": "One trip around the Sun takes about 365 days: one year.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-041",
+  "type": "quiz",
+  "q": "About how long does Earth take to spin once on its axis?",
+  "answer": "About 24 hours",
+  "wrong": [
+   "About 12 hours",
+   "About 7 days",
+   "About 30 days"
+  ],
+  "why": "One full spin of the Earth gives us one day and night.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-042",
+  "type": "quiz",
+  "q": "What is it called when water vapour turns into liquid water?",
+  "answer": "Condensation",
+  "wrong": [
+   "Evaporation",
+   "Melting",
+   "Freezing"
+  ],
+  "why": "Condensation is gas cooling into liquid, like drops on a cold glass.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-043",
+  "type": "quiz",
+  "q": "Which blood cells carry oxygen around the body?",
+  "answer": "Red blood cells",
+  "wrong": [
+   "White blood cells",
+   "Platelets",
+   "Nerve cells"
+  ],
+  "why": "Red blood cells carry oxygen from the lungs to the body.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-044",
+  "type": "quiz",
+  "q": "What does a thermometer measure?",
+  "answer": "Temperature",
+  "wrong": [
+   "Pressure",
+   "Weight",
+   "Speed"
+  ],
+  "why": "A thermometer tells you how hot or cold something is.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-045",
+  "type": "quiz",
+  "q": "Which planet is closest in size to Earth?",
+  "answer": "Venus",
+  "wrong": [
+   "Mars",
+   "Mercury",
+   "Jupiter"
+  ],
+  "why": "Venus is only slightly smaller than Earth.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-046",
+  "type": "quiz",
+  "q": "Which gas makes up most of the air we breathe?",
+  "answer": "Nitrogen",
+  "wrong": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Argon"
+  ],
+  "why": "About 78% of air is nitrogen; oxygen is about 21%.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-047",
+  "type": "quiz",
+  "q": "Which vitamin does your skin make in sunlight?",
+  "answer": "Vitamin D",
+  "wrong": [
+   "Vitamin C",
+   "Vitamin A",
+   "Vitamin K"
+  ],
+  "why": "Sunlight on the skin helps the body make vitamin D.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-048",
+  "type": "quiz",
+  "q": "The retina is part of which organ?",
+  "answer": "Eye",
+  "wrong": [
+   "Ear",
+   "Heart",
+   "Skin"
+  ],
+  "why": "The retina is the light-sensing layer at the back of the eye.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-049",
+  "type": "quiz",
+  "q": "How many chambers does the human heart have?",
+  "answer": "4",
+  "wrong": [
+   "2",
+   "3",
+   "6"
+  ],
+  "why": "The heart has two atria and two ventricles.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-050",
+  "type": "quiz",
+  "q": "Which metal is a liquid at room temperature?",
+  "answer": "Mercury",
+  "wrong": [
+   "Iron",
+   "Copper",
+   "Silver"
+  ],
+  "why": "Mercury is a metal that stays liquid at room temperature.",
+  "cat": "science"
+ },
+ {
+  "id": "en-quiz-051",
+  "type": "quiz",
+  "q": "Which is the fastest land animal?",
+  "answer": "Cheetah",
+  "wrong": [
+   "Lion",
+   "Horse",
+   "Gazelle"
+  ],
+  "why": "A cheetah can sprint faster than any other land animal.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-052",
+  "type": "quiz",
+  "q": "Which is the largest animal living today?",
+  "answer": "Blue whale",
+  "wrong": [
+   "African elephant",
+   "Whale shark",
+   "Giraffe"
+  ],
+  "why": "The blue whale is the biggest animal alive on Earth.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-053",
+  "type": "quiz",
+  "q": "Which is the tallest animal in the world?",
+  "answer": "Giraffe",
+  "wrong": [
+   "Elephant",
+   "Camel",
+   "Ostrich"
+  ],
+  "why": "Giraffes' long legs and necks make them the tallest animals.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-054",
+  "type": "quiz",
+  "q": "How many legs does a spider have?",
+  "answer": "8",
+  "wrong": [
+   "6",
+   "10",
+   "12"
+  ],
+  "why": "Spiders are arachnids, which have eight legs.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-055",
+  "type": "quiz",
+  "q": "How many legs does an adult insect have?",
+  "answer": "6",
+  "wrong": [
+   "4",
+   "8",
+   "10"
+  ],
+  "why": "Insects have six legs: three pairs attached to the middle part of the body.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-056",
+  "type": "quiz",
+  "q": "What is a baby kangaroo called?",
+  "answer": "Joey",
+  "wrong": [
+   "Cub",
+   "Kid",
+   "Calf"
+  ],
+  "why": "A joey grows inside its mother's pouch.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-057",
+  "type": "quiz",
+  "q": "What is a baby horse called?",
+  "answer": "Foal",
+  "wrong": [
+   "Calf",
+   "Lamb",
+   "Kid"
+  ],
+  "why": "A young horse is called a foal.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-058",
+  "type": "quiz",
+  "q": "What does a caterpillar grow up to become?",
+  "answer": "Butterfly or moth",
+  "wrong": [
+   "Bee",
+   "Beetle",
+   "Dragonfly"
+  ],
+  "why": "A caterpillar is the larva of a butterfly or moth.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-059",
+  "type": "quiz",
+  "q": "Which of these birds cannot fly?",
+  "answer": "Penguin",
+  "wrong": [
+   "Eagle",
+   "Owl",
+   "Sparrow"
+  ],
+  "why": "Penguins use their wings as flippers to swim, not to fly.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-060",
+  "type": "quiz",
+  "q": "Which is the only mammal capable of true flight?",
+  "answer": "Bat",
+  "wrong": [
+   "Flying squirrel",
+   "Sugar glider",
+   "Flying lemur"
+  ],
+  "why": "Bats truly fly; the others can only glide.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-061",
+  "type": "quiz",
+  "q": "What is a group of lions called?",
+  "answer": "Pride",
+  "wrong": [
+   "Pack",
+   "Herd",
+   "Flock"
+  ],
+  "why": "Lions live together in groups called prides.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-062",
+  "type": "quiz",
+  "q": "What do giant pandas mainly eat?",
+  "answer": "Bamboo",
+  "wrong": [
+   "Fish",
+   "Insects",
+   "Fruit"
+  ],
+  "why": "Bamboo makes up almost all of a giant panda's diet.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-063",
+  "type": "quiz",
+  "q": "What are animals that eat only plants called?",
+  "answer": "Herbivores",
+  "wrong": [
+   "Carnivores",
+   "Omnivores",
+   "Predators"
+  ],
+  "why": "Herbivores, like cows and rabbits, eat only plants.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-064",
+  "type": "quiz",
+  "q": "Frogs belong to which group of animals?",
+  "answer": "Amphibians",
+  "wrong": [
+   "Reptiles",
+   "Mammals",
+   "Fish"
+  ],
+  "why": "Frogs are amphibians, like salamanders and newts.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-065",
+  "type": "quiz",
+  "q": "Whales belong to which group of animals?",
+  "answer": "Mammals",
+  "wrong": [
+   "Fish",
+   "Reptiles",
+   "Amphibians"
+  ],
+  "why": "Whales breathe air and feed their babies milk, like all mammals.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-066",
+  "type": "quiz",
+  "q": "How many hearts does an octopus have?",
+  "answer": "3",
+  "wrong": [
+   "1",
+   "2",
+   "8"
+  ],
+  "why": "An octopus has three hearts.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-067",
+  "type": "quiz",
+  "q": "What is a baby frog called?",
+  "answer": "Tadpole",
+  "wrong": [
+   "Duckling",
+   "Cub",
+   "Calf"
+  ],
+  "why": "A young frog that lives in water is called a tadpole.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-068",
+  "type": "quiz",
+  "q": "Which insect makes honey?",
+  "answer": "Bee",
+  "wrong": [
+   "Butterfly",
+   "Beetle",
+   "Grasshopper"
+  ],
+  "why": "Honeybees turn flower nectar into honey.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-069",
+  "type": "quiz",
+  "q": "Which animal is called the ship of the desert?",
+  "answer": "Camel",
+  "wrong": [
+   "Horse",
+   "Donkey",
+   "Goat"
+  ],
+  "why": "Camels can cross deserts carrying heavy loads.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-070",
+  "type": "quiz",
+  "q": "Which is the largest living bird?",
+  "answer": "Ostrich",
+  "wrong": [
+   "Emu",
+   "Eagle",
+   "Penguin"
+  ],
+  "why": "The ostrich is the biggest and heaviest bird alive.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-071",
+  "type": "quiz",
+  "q": "Which is the largest species of wild cat?",
+  "answer": "Tiger",
+  "wrong": [
+   "Lion",
+   "Leopard",
+   "Jaguar"
+  ],
+  "why": "The tiger is the largest of all wild cat species.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-072",
+  "type": "quiz",
+  "q": "In which region do polar bears live in the wild?",
+  "answer": "Arctic",
+  "wrong": [
+   "Antarctic",
+   "Sahara",
+   "Amazon"
+  ],
+  "why": "Polar bears live around the North Pole, not the South Pole.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-073",
+  "type": "quiz",
+  "q": "What word describes animals that are active at night?",
+  "answer": "Nocturnal",
+  "wrong": [
+   "Diurnal",
+   "Dormant",
+   "Migratory"
+  ],
+  "why": "Nocturnal animals, like most owls, sleep by day and wake at night.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-074",
+  "type": "quiz",
+  "q": "Which of these animals is a marsupial?",
+  "answer": "Koala",
+  "wrong": [
+   "Giant panda",
+   "Gorilla",
+   "Zebra"
+  ],
+  "why": "Koalas are marsupials: mothers carry their young in a pouch.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-075",
+  "type": "quiz",
+  "q": "What do dolphins use to breathe?",
+  "answer": "Lungs",
+  "wrong": [
+   "Gills",
+   "Skin",
+   "Fins"
+  ],
+  "why": "Dolphins are mammals and come up to breathe air.",
+  "cat": "animals"
+ },
+ {
+  "id": "en-quiz-076",
+  "type": "quiz",
+  "q": "Sushi is usually made with which grain?",
+  "answer": "Rice",
+  "wrong": [
+   "Wheat",
+   "Oats",
+   "Barley"
+  ],
+  "why": "Sushi is made with rice seasoned with vinegar.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-077",
+  "type": "quiz",
+  "q": "Guacamole is made mainly from which fruit?",
+  "answer": "Avocado",
+  "wrong": [
+   "Mango",
+   "Banana",
+   "Papaya"
+  ],
+  "why": "Guacamole is a dip of mashed avocado.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-078",
+  "type": "quiz",
+  "q": "Hummus is made mainly from which ingredient?",
+  "answer": "Chickpeas",
+  "wrong": [
+   "Lentils",
+   "Peanuts",
+   "Corn"
+  ],
+  "why": "Hummus is mashed chickpeas mixed with tahini and lemon.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-079",
+  "type": "quiz",
+  "q": "Paella is a famous rice dish from which country?",
+  "answer": "Spain",
+  "wrong": [
+   "Italy",
+   "Mexico",
+   "Greece"
+  ],
+  "why": "Paella comes from the Valencia region of Spain.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-080",
+  "type": "quiz",
+  "q": "Neapolitan pizza comes from which country?",
+  "answer": "Italy",
+  "wrong": [
+   "France",
+   "Greece",
+   "Spain"
+  ],
+  "why": "Neapolitan pizza is named after Naples, a city in Italy.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-081",
+  "type": "quiz",
+  "q": "Bread is made mainly from what?",
+  "answer": "Flour",
+  "wrong": [
+   "Sugar",
+   "Butter",
+   "Milk"
+  ],
+  "why": "Bread dough is mostly flour mixed with water.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-082",
+  "type": "quiz",
+  "q": "Butter is made by churning what?",
+  "answer": "Cream",
+  "wrong": [
+   "Water",
+   "Oil",
+   "Juice"
+  ],
+  "why": "Shaking or churning cream turns it into butter.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-083",
+  "type": "quiz",
+  "q": "Raisins are dried versions of which fruit?",
+  "answer": "Grapes",
+  "wrong": [
+   "Plums",
+   "Figs",
+   "Cherries"
+  ],
+  "why": "Raisins are grapes that have been dried.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-084",
+  "type": "quiz",
+  "q": "Chocolate is made from the beans of which plant?",
+  "answer": "Cacao",
+  "wrong": [
+   "Coffee",
+   "Vanilla",
+   "Coconut"
+  ],
+  "why": "Chocolate is made from roasted cacao beans.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-085",
+  "type": "quiz",
+  "q": "Which spice gives many curries a bright yellow look?",
+  "answer": "Turmeric",
+  "wrong": [
+   "Cinnamon",
+   "Black pepper",
+   "Nutmeg"
+  ],
+  "why": "Turmeric is a bright yellow spice used in curry powder.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-086",
+  "type": "quiz",
+  "q": "Saffron comes from which part of the crocus flower?",
+  "answer": "Stigma",
+  "wrong": [
+   "Petals",
+   "Roots",
+   "Leaves"
+  ],
+  "why": "Saffron threads are the dried stigmas of the crocus flower.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-087",
+  "type": "quiz",
+  "q": "Marzipan is made mainly from which nut?",
+  "answer": "Almond",
+  "wrong": [
+   "Walnut",
+   "Cashew",
+   "Pistachio"
+  ],
+  "why": "Marzipan is a sweet paste of ground almonds and sugar.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-088",
+  "type": "quiz",
+  "q": "Tofu is made from which bean?",
+  "answer": "Soybean",
+  "wrong": [
+   "Kidney bean",
+   "Green bean",
+   "Broad bean"
+  ],
+  "why": "Tofu is made by pressing curds of soy milk.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-089",
+  "type": "quiz",
+  "q": "Dates grow on which kind of tree?",
+  "answer": "Palm tree",
+  "wrong": [
+   "Oak tree",
+   "Pine tree",
+   "Apple tree"
+  ],
+  "why": "Dates grow in big bunches on date palm trees.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-090",
+  "type": "quiz",
+  "q": "French fries are made from which vegetable?",
+  "answer": "Potato",
+  "wrong": [
+   "Carrot",
+   "Onion",
+   "Turnip"
+  ],
+  "why": "Fries are strips of potato cooked in hot oil.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-091",
+  "type": "quiz",
+  "q": "Kimchi is a traditional dish of which cuisine?",
+  "answer": "Korean",
+  "wrong": [
+   "Japanese",
+   "Thai",
+   "Indian"
+  ],
+  "why": "Kimchi, made of fermented vegetables, is a staple of Korean food.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-092",
+  "type": "quiz",
+  "q": "Which of these is a citrus fruit?",
+  "answer": "Lime",
+  "wrong": [
+   "Apple",
+   "Pear",
+   "Mango"
+  ],
+  "why": "Limes belong to the citrus family, with lemons and oranges.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-093",
+  "type": "quiz",
+  "q": "Rice is often grown in flooded fields called what?",
+  "answer": "Paddies",
+  "wrong": [
+   "Orchards",
+   "Groves",
+   "Meadows"
+  ],
+  "why": "Rice paddies are flooded fields where rice plants grow.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-094",
+  "type": "quiz",
+  "q": "Tahini is a paste made from which seeds?",
+  "answer": "Sesame",
+  "wrong": [
+   "Sunflower",
+   "Pumpkin",
+   "Flax"
+  ],
+  "why": "Tahini is made by grinding sesame seeds into a smooth paste.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-095",
+  "type": "quiz",
+  "q": "Which vegetable often makes people cry when they cut it?",
+  "answer": "Onion",
+  "wrong": [
+   "Carrot",
+   "Potato",
+   "Cucumber"
+  ],
+  "why": "Cutting an onion releases a gas that stings the eyes.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-096",
+  "type": "quiz",
+  "q": "Coffee is made from which roasted part of the plant?",
+  "answer": "Seeds",
+  "wrong": [
+   "Leaves",
+   "Roots",
+   "Flowers"
+  ],
+  "why": "Coffee \"beans\" are really the seeds of the coffee plant, roasted.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-097",
+  "type": "quiz",
+  "q": "Which of these is a root vegetable?",
+  "answer": "Carrot",
+  "wrong": [
+   "Lettuce",
+   "Broccoli",
+   "Cabbage"
+  ],
+  "why": "The part of the carrot we eat is its root.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-098",
+  "type": "quiz",
+  "q": "Classic green pesto is made mainly from which herb?",
+  "answer": "Basil",
+  "wrong": [
+   "Mint",
+   "Parsley",
+   "Rosemary"
+  ],
+  "why": "Green pesto is basil crushed with pine nuts, cheese and oil.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-099",
+  "type": "quiz",
+  "q": "Oranges are famous for being rich in which vitamin?",
+  "answer": "Vitamin C",
+  "wrong": [
+   "Vitamin D",
+   "Vitamin B12",
+   "Vitamin K"
+  ],
+  "why": "Oranges and other citrus fruits are packed with vitamin C.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-100",
+  "type": "quiz",
+  "q": "Tacos are a traditional food from which country?",
+  "answer": "Mexico",
+  "wrong": [
+   "Spain",
+   "Peru",
+   "Brazil"
+  ],
+  "why": "Tacos are a classic Mexican dish served in tortillas.",
+  "cat": "food"
+ },
+ {
+  "id": "en-quiz-101",
+  "type": "quiz",
+  "q": "How many players does a soccer team have on the field?",
+  "answer": "11",
+  "wrong": [
+   "9",
+   "10",
+   "12"
+  ],
+  "why": "Each soccer team plays with 11, including the goalkeeper.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-102",
+  "type": "quiz",
+  "q": "How many players per team are on a basketball court?",
+  "answer": "5",
+  "wrong": [
+   "4",
+   "6",
+   "7"
+  ],
+  "why": "Basketball is played five against five.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-103",
+  "type": "quiz",
+  "q": "How many players per team are on court in indoor volleyball?",
+  "answer": "6",
+  "wrong": [
+   "4",
+   "5",
+   "7"
+  ],
+  "why": "Indoor volleyball teams have six players on court.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-104",
+  "type": "quiz",
+  "q": "How many players does a rugby union team have on the field?",
+  "answer": "15",
+  "wrong": [
+   "11",
+   "12",
+   "13"
+  ],
+  "why": "Rugby union teams have 15 players on the field.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-105",
+  "type": "quiz",
+  "q": "How many holes are in a standard round of golf?",
+  "answer": "18",
+  "wrong": [
+   "9",
+   "12",
+   "24"
+  ],
+  "why": "A full round of golf has 18 holes.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-106",
+  "type": "quiz",
+  "q": "In American football, how many points is a touchdown?",
+  "answer": "6",
+  "wrong": [
+   "3",
+   "4",
+   "10"
+  ],
+  "why": "A touchdown scores six points.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-107",
+  "type": "quiz",
+  "q": "In tennis, what is a score of zero called?",
+  "answer": "Love",
+  "wrong": [
+   "Nil",
+   "Duck",
+   "Blank"
+  ],
+  "why": "In tennis, zero points is called love.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-108",
+  "type": "quiz",
+  "q": "Which chess piece moves in an L shape?",
+  "answer": "Knight",
+  "wrong": [
+   "Rook",
+   "Queen",
+   "Pawn"
+  ],
+  "why": "The knight moves two squares one way, then one to the side.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-109",
+  "type": "quiz",
+  "q": "In basketball, a basket from beyond the arc scores how many?",
+  "answer": "3",
+  "wrong": [
+   "2",
+   "4",
+   "5"
+  ],
+  "why": "Shots from behind the three-point line score three points.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-110",
+  "type": "quiz",
+  "q": "In which sport do players hit a shuttlecock?",
+  "answer": "Badminton",
+  "wrong": [
+   "Tennis",
+   "Squash",
+   "Table tennis"
+  ],
+  "why": "Badminton players hit a feathered shuttlecock over a net.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-111",
+  "type": "quiz",
+  "q": "In which sport do players hit a puck?",
+  "answer": "Ice hockey",
+  "wrong": [
+   "Lacrosse",
+   "Curling",
+   "Polo"
+  ],
+  "why": "Ice hockey uses a flat rubber disc called a puck.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-112",
+  "type": "quiz",
+  "q": "About how long is a marathon race?",
+  "answer": "About 42 km",
+  "wrong": [
+   "About 10 km",
+   "About 21 km",
+   "About 100 km"
+  ],
+  "why": "A marathon is 42.195 km long.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-113",
+  "type": "quiz",
+  "q": "In soccer, who may handle the ball inside their penalty area?",
+  "answer": "Goalkeeper",
+  "wrong": [
+   "Defender",
+   "Striker",
+   "Midfielder"
+  ],
+  "why": "The goalkeeper is the only player allowed to handle the ball in their own penalty area.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-114",
+  "type": "quiz",
+  "q": "In bowling, what is it called when your first ball knocks all pins down?",
+  "answer": "Strike",
+  "wrong": [
+   "Spare",
+   "Split",
+   "Gutter"
+  ],
+  "why": "Knocking down every pin with your first ball is a strike.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-115",
+  "type": "quiz",
+  "q": "How many players are on court in a tennis doubles match?",
+  "answer": "4",
+  "wrong": [
+   "2",
+   "6",
+   "8"
+  ],
+  "why": "Doubles is two players against two players.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-116",
+  "type": "quiz",
+  "q": "Which swimming stroke is swum lying on your back?",
+  "answer": "Backstroke",
+  "wrong": [
+   "Butterfly",
+   "Breaststroke",
+   "Sidestroke"
+  ],
+  "why": "In backstroke, swimmers lie face up on their backs.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-117",
+  "type": "quiz",
+  "q": "In cricket, how many legal balls make up an over?",
+  "answer": "6",
+  "wrong": [
+   "4",
+   "5",
+   "10"
+  ],
+  "why": "An over is six legal balls bowled by one bowler.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-118",
+  "type": "quiz",
+  "q": "How many players does a baseball team have on the field?",
+  "answer": "9",
+  "wrong": [
+   "7",
+   "10",
+   "11"
+  ],
+  "why": "The fielding team in baseball has nine players.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-119",
+  "type": "quiz",
+  "q": "In which sport do bowlers aim at wooden stumps?",
+  "answer": "Cricket",
+  "wrong": [
+   "Baseball",
+   "Golf",
+   "Hockey"
+  ],
+  "why": "Cricket bowlers try to hit the stumps behind the batter.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-120",
+  "type": "quiz",
+  "q": "In basketball, how many points is a free throw worth?",
+  "answer": "1",
+  "wrong": [
+   "2",
+   "3",
+   "4"
+  ],
+  "why": "Each successful free throw scores one point.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-121",
+  "type": "quiz",
+  "q": "How many minutes is a soccer match, not counting added time?",
+  "answer": "90",
+  "wrong": [
+   "60",
+   "80",
+   "100"
+  ],
+  "why": "A soccer match has two halves of 45 minutes.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-122",
+  "type": "quiz",
+  "q": "In which sport is the score counted 15, 30, 40?",
+  "answer": "Tennis",
+  "wrong": [
+   "Badminton",
+   "Squash",
+   "Volleyball"
+  ],
+  "why": "Tennis points go love, 15, 30, 40, then game.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-123",
+  "type": "quiz",
+  "q": "How long is one lap of a standard outdoor running track?",
+  "answer": "400 m",
+  "wrong": [
+   "200 m",
+   "800 m",
+   "1,000 m"
+  ],
+  "why": "A standard outdoor track is 400 metres in the inside lane.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-124",
+  "type": "quiz",
+  "q": "In soccer, which card means a player is sent off?",
+  "answer": "Red card",
+  "wrong": [
+   "Yellow card",
+   "Orange card",
+   "Purple card"
+  ],
+  "why": "A red card means the player must leave the game.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-125",
+  "type": "quiz",
+  "q": "How many players per team are usually on the ice in ice hockey?",
+  "answer": "6",
+  "wrong": [
+   "5",
+   "7",
+   "11"
+  ],
+  "why": "Five skaters and one goalie make six players per side.",
+  "cat": "sport"
+ },
+ {
+  "id": "en-quiz-126",
+  "type": "quiz",
+  "q": "What is the opposite of \"ancient\"?",
+  "answer": "Modern",
+  "wrong": [
+   "Old",
+   "Antique",
+   "Elderly"
+  ],
+  "why": "Ancient means very old; modern means new or recent.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-127",
+  "type": "quiz",
+  "q": "What is the opposite of \"generous\"?",
+  "answer": "Stingy",
+  "wrong": [
+   "Kind",
+   "Giving",
+   "Friendly"
+  ],
+  "why": "A generous person shares freely; a stingy one does not.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-128",
+  "type": "quiz",
+  "q": "Which word means the same as \"happy\"?",
+  "answer": "Joyful",
+  "wrong": [
+   "Gloomy",
+   "Angry",
+   "Tired"
+  ],
+  "why": "Joyful and happy both mean feeling glad.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-129",
+  "type": "quiz",
+  "q": "Which word means the same as \"enormous\"?",
+  "answer": "Huge",
+  "wrong": [
+   "Tiny",
+   "Narrow",
+   "Quiet"
+  ],
+  "why": "Enormous and huge both mean very big.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-130",
+  "type": "quiz",
+  "q": "What is the plural of \"child\"?",
+  "answer": "Children",
+  "wrong": [
+   "Childs",
+   "Childes",
+   "Childrens"
+  ],
+  "why": "Child has an irregular plural: children.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-131",
+  "type": "quiz",
+  "q": "What is the plural of \"mouse\" (the animal)?",
+  "answer": "Mice",
+  "wrong": [
+   "Mouses",
+   "Meese",
+   "Mices"
+  ],
+  "why": "One mouse, two mice.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-132",
+  "type": "quiz",
+  "q": "What is the plural of \"tooth\"?",
+  "answer": "Teeth",
+  "wrong": [
+   "Tooths",
+   "Teeths",
+   "Toothes"
+  ],
+  "why": "One tooth, many teeth.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-133",
+  "type": "quiz",
+  "q": "Which word is spelled correctly?",
+  "answer": "Necessary",
+  "wrong": [
+   "Neccessary",
+   "Necesary",
+   "Neccesary"
+  ],
+  "why": "Necessary has one C and a double S.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-134",
+  "type": "quiz",
+  "q": "Which spelling is correct?",
+  "answer": "Separate",
+  "wrong": [
+   "Seperate",
+   "Separete",
+   "Seperete"
+  ],
+  "why": "Remember: there is \"a rat\" in sep-a-rate.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-135",
+  "type": "quiz",
+  "q": "Which of these words is a noun?",
+  "answer": "Table",
+  "wrong": [
+   "Quickly",
+   "Happy",
+   "Beneath"
+  ],
+  "why": "A noun names a person, place or thing, like a table.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-136",
+  "type": "quiz",
+  "q": "In \"The tall boy runs fast\", which word is the verb?",
+  "answer": "Runs",
+  "wrong": [
+   "Tall",
+   "Boy",
+   "Fast"
+  ],
+  "why": "A verb is an action word; here the action is runs.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-137",
+  "type": "quiz",
+  "q": "In \"She has a red bag\", which word is the adjective?",
+  "answer": "Red",
+  "wrong": [
+   "She",
+   "Has",
+   "Bag"
+  ],
+  "why": "An adjective describes a noun; red describes the bag.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-138",
+  "type": "quiz",
+  "q": "Which of these words is an adverb?",
+  "answer": "Slowly",
+  "wrong": [
+   "Chair",
+   "Green",
+   "Sing"
+  ],
+  "why": "Adverbs describe how something is done, like slowly.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-139",
+  "type": "quiz",
+  "q": "What is the past tense of \"go\"?",
+  "answer": "Went",
+  "wrong": [
+   "Goed",
+   "Wented",
+   "Goes"
+  ],
+  "why": "Go is irregular: today I go, yesterday I went.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-140",
+  "type": "quiz",
+  "q": "A word with the same meaning as another word is a what?",
+  "answer": "Synonym",
+  "wrong": [
+   "Antonym",
+   "Homophone",
+   "Acronym"
+  ],
+  "why": "Synonyms share a meaning, like big and large.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-141",
+  "type": "quiz",
+  "q": "What are words that sound the same but are spelled differently called?",
+  "answer": "Homophones",
+  "wrong": [
+   "Synonyms",
+   "Antonyms",
+   "Acronyms"
+  ],
+  "why": "Homophones sound the same, like \"sea\" and \"see\".",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-142",
+  "type": "quiz",
+  "q": "Words like \"he\", \"she\" and \"they\" are called what?",
+  "answer": "Pronouns",
+  "wrong": [
+   "Verbs",
+   "Adverbs",
+   "Prepositions"
+  ],
+  "why": "Pronouns stand in for nouns so we don't repeat them.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-143",
+  "type": "quiz",
+  "q": "What is the opposite of \"arrive\"?",
+  "answer": "Depart",
+  "wrong": [
+   "Enter",
+   "Reach",
+   "Come"
+  ],
+  "why": "To arrive is to get somewhere; to depart is to leave.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-144",
+  "type": "quiz",
+  "q": "What is the opposite of \"brave\"?",
+  "answer": "Cowardly",
+  "wrong": [
+   "Bold",
+   "Strong",
+   "Heroic"
+  ],
+  "why": "Brave means facing fear; cowardly means running from it.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-145",
+  "type": "quiz",
+  "q": "How many letters are in the English alphabet?",
+  "answer": "26",
+  "wrong": [
+   "24",
+   "25",
+   "28"
+  ],
+  "why": "The English alphabet runs A to Z: 26 letters.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-146",
+  "type": "quiz",
+  "q": "What does \"fragile\" mean?",
+  "answer": "Easily broken",
+  "wrong": [
+   "Very heavy",
+   "Very loud",
+   "Very old"
+  ],
+  "why": "Fragile things, like glass, break easily.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-147",
+  "type": "quiz",
+  "q": "What is the plural of \"sheep\"?",
+  "answer": "Sheep",
+  "wrong": [
+   "Sheeps",
+   "Sheepes",
+   "Shoop"
+  ],
+  "why": "Sheep stays the same: one sheep, many sheep.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-148",
+  "type": "quiz",
+  "q": "Which of these is a compound word?",
+  "answer": "Sunflower",
+  "wrong": [
+   "Garden",
+   "Pencil",
+   "Purple"
+  ],
+  "why": "Sunflower joins two words: sun and flower.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-149",
+  "type": "quiz",
+  "q": "What is the opposite of \"include\"?",
+  "answer": "Exclude",
+  "wrong": [
+   "Contain",
+   "Involve",
+   "Insert"
+  ],
+  "why": "To include is to let in; to exclude is to leave out.",
+  "cat": "language"
+ },
+ {
+  "id": "en-quiz-150",
+  "type": "quiz",
+  "q": "What is the plural of \"leaf\" on a tree?",
+  "answer": "Leaves",
+  "wrong": [
+   "Leafs",
+   "Leafes",
+   "Leavs"
+  ],
+  "why": "Leaf changes f to v: one leaf, many leaves.",
+  "cat": "language"
+ },
+ {
+  "id": "en-odd-001",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "71",
+  "wrong": [
+   "86",
+   "72",
+   "84"
+  ],
+  "why": "71 is an odd number. The other three are even.",
+  "cat": "numbers"
+ },
+ {
+  "id": "en-odd-002",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "97",
+  "wrong": [
+   "30",
+   "90",
+   "35"
+  ],
+  "why": "97 is not a multiple of 5. The other three are.",
+  "cat": "numbers"
+ },
+ {
+  "id": "en-odd-003",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "19",
+  "wrong": [
+   "12",
+   "72",
+   "74"
+  ],
+  "why": "19 is an odd number. The other three are even.",
+  "cat": "numbers"
+ },
+ {
+  "id": "en-odd-004",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "37",
+  "wrong": [
+   "95",
+   "30",
+   "90"
+  ],
+  "why": "37 is not a multiple of 5. The other three are.",
+  "cat": "numbers"
+ },
+ {
+  "id": "en-odd-005",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "21",
+  "wrong": [
+   "46",
+   "48",
+   "28"
+  ],
+  "why": "21 is an odd number. The other three are even.",
+  "cat": "numbers"
+ },
+ {
+  "id": "en-odd-006",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Wind",
+  "wrong": [
+   "Thursday",
+   "Wednesday",
+   "Friday"
+  ],
+  "why": "Wind: not a day of the week. The other three are days of the week.",
+  "cat": "days"
+ },
+ {
+  "id": "en-odd-007",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Radish",
+  "wrong": [
+   "Water",
+   "Juice",
+   "Coffee"
+  ],
+  "why": "Radish: not a drink. The other three are drinks.",
+  "cat": "drinks"
+ },
+ {
+  "id": "en-odd-008",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Cup",
+  "wrong": [
+   "Sharpener",
+   "School bag",
+   "Pencil"
+  ],
+  "why": "Cup: not school stationery. The other three are school stationery.",
+  "cat": "stationery"
+ },
+ {
+  "id": "en-odd-009",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Fork",
+  "wrong": [
+   "Shelf",
+   "Chair",
+   "Desk"
+  ],
+  "why": "Fork: not furniture. The other three are furniture.",
+  "cat": "furniture"
+ },
+ {
+  "id": "en-odd-010",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Bed",
+  "wrong": [
+   "April",
+   "June",
+   "January"
+  ],
+  "why": "Bed: not a month. The other three are months.",
+  "cat": "months"
+ },
+ {
+  "id": "en-odd-011",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Mackerel",
+  "wrong": [
+   "Jacket",
+   "Coat",
+   "Socks"
+  ],
+  "why": "Mackerel: not clothing. The other three are clothes.",
+  "cat": "clothes"
+ },
+ {
+  "id": "en-odd-012",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Parrot",
+  "wrong": [
+   "Sardine",
+   "Goldfish",
+   "Salmon"
+  ],
+  "why": "Parrot: not a fish. The other three are fish.",
+  "cat": "fish"
+ },
+ {
+  "id": "en-odd-013",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Red",
+  "wrong": [
+   "November",
+   "July",
+   "June"
+  ],
+  "why": "Red: not a month. The other three are months.",
+  "cat": "months"
+ },
+ {
+  "id": "en-odd-014",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Train",
+  "wrong": [
+   "Washing machine",
+   "Fan",
+   "Air conditioner"
+  ],
+  "why": "Train: not a home appliance. The other three are home appliances.",
+  "cat": "appliances"
+ },
+ {
+  "id": "en-odd-015",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Butterfly",
+  "wrong": [
+   "Sardine",
+   "Goldfish",
+   "Salmon"
+  ],
+  "why": "Butterfly: not a fish. The other three are fish.",
+  "cat": "fish"
+ },
+ {
+  "id": "en-odd-016",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Crow",
+  "wrong": [
+   "Beetle",
+   "Fly",
+   "Bee"
+  ],
+  "why": "Crow: not an insect. The other three are insects.",
+  "cat": "insects"
+ },
+ {
+  "id": "en-odd-017",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Peach",
+  "wrong": [
+   "Butterfly",
+   "Bee",
+   "Mosquito"
+  ],
+  "why": "Peach: not an insect. The other three are insects.",
+  "cat": "insects"
+ },
+ {
+  "id": "en-odd-018",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Lemonade",
+  "wrong": [
+   "Cabbage",
+   "Lettuce",
+   "Spinach"
+  ],
+  "why": "Lemonade: not a vegetable. The other three are vegetables.",
+  "cat": "vegetables"
+ },
+ {
+  "id": "en-odd-019",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Helicopter",
+  "wrong": [
+   "Sardine",
+   "Salmon",
+   "Goldfish"
+  ],
+  "why": "Helicopter: not a fish. The other three are fish.",
+  "cat": "fish"
+ },
+ {
+  "id": "en-odd-020",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Wrench",
+  "wrong": [
+   "Circle",
+   "Oval",
+   "Pentagon"
+  ],
+  "why": "Wrench: not a shape. The other three are shapes.",
+  "cat": "shapes"
+ },
+ {
+  "id": "en-odd-021",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Golf",
+  "wrong": [
+   "Dentist",
+   "Carpenter",
+   "Teacher"
+  ],
+  "why": "Golf: not a job. The other three are jobs.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-odd-022",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Glue stick",
+  "wrong": [
+   "Coat",
+   "Socks",
+   "Scarf"
+  ],
+  "why": "Glue stick: not clothing. The other three are clothes.",
+  "cat": "clothes"
+ },
+ {
+  "id": "en-odd-023",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Venus",
+  "wrong": [
+   "Train",
+   "Ship",
+   "Car"
+  ],
+  "why": "Venus: not a vehicle. The other three are vehicles.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "en-odd-024",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Wardrobe",
+  "wrong": [
+   "White",
+   "Green",
+   "Red"
+  ],
+  "why": "Wardrobe: not a colour. The other three are colours.",
+  "cat": "colors"
+ },
+ {
+  "id": "en-odd-025",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Wardrobe",
+  "wrong": [
+   "Frying pan",
+   "Plate",
+   "Fork"
+  ],
+  "why": "Wardrobe: not a kitchen tool. The other three are kitchen tools.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "en-odd-026",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Microwave",
+  "wrong": [
+   "Train",
+   "Bicycle",
+   "Bus"
+  ],
+  "why": "Microwave: not a vehicle. The other three are vehicles.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "en-odd-027",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Farmer",
+  "wrong": [
+   "Pear",
+   "Cherry",
+   "Fig"
+  ],
+  "why": "Farmer: not a fruit. The other three are fruits.",
+  "cat": "fruits"
+ },
+ {
+  "id": "en-odd-028",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Broccoli",
+  "wrong": [
+   "Hammer",
+   "Saw",
+   "Wrench"
+  ],
+  "why": "Broccoli: not a workshop tool. The other three are workshop tools.",
+  "cat": "tools"
+ },
+ {
+  "id": "en-odd-029",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Motorbike",
+  "wrong": [
+   "Saturday",
+   "Wednesday",
+   "Thursday"
+  ],
+  "why": "Motorbike: not a day of the week. The other three are days of the week.",
+  "cat": "days"
+ },
+ {
+  "id": "en-odd-030",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Basketball",
+  "wrong": [
+   "Wrench",
+   "Saw",
+   "Tape measure"
+  ],
+  "why": "Basketball: not a workshop tool. The other three are workshop tools.",
+  "cat": "tools"
+ },
+ {
+  "id": "en-odd-031",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Sardine",
+  "wrong": [
+   "Water",
+   "Cocoa",
+   "Juice"
+  ],
+  "why": "Sardine: not a drink. The other three are drinks.",
+  "cat": "drinks"
+ },
+ {
+  "id": "en-odd-032",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Mackerel",
+  "wrong": [
+   "Mosquito",
+   "Beetle",
+   "Grasshopper"
+  ],
+  "why": "Mackerel: not an insect. The other three are insects.",
+  "cat": "insects"
+ },
+ {
+  "id": "en-odd-033",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Cabbage",
+  "wrong": [
+   "Sweater",
+   "Coat",
+   "Socks"
+  ],
+  "why": "Cabbage: not clothing. The other three are clothes.",
+  "cat": "clothes"
+ },
+ {
+  "id": "en-odd-034",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Storm",
+  "wrong": [
+   "Saturn",
+   "Neptune",
+   "Mercury"
+  ],
+  "why": "Storm: not a planet. The other three are planets.",
+  "cat": "planets"
+ },
+ {
+  "id": "en-odd-035",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Saturn",
+  "wrong": [
+   "Pentagon",
+   "Rectangle",
+   "Oval"
+  ],
+  "why": "Saturn: not a shape. The other three are shapes.",
+  "cat": "shapes"
+ },
+ {
+  "id": "en-odd-036",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Ladle",
+  "wrong": [
+   "Bicycle",
+   "Bus",
+   "Helicopter"
+  ],
+  "why": "Ladle: not a vehicle. The other three are vehicles.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "en-odd-037",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Football",
+  "wrong": [
+   "Oven",
+   "Air conditioner",
+   "Microwave"
+  ],
+  "why": "Football: not a home appliance. The other three are home appliances.",
+  "cat": "appliances"
+ },
+ {
+  "id": "en-odd-038",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Pigeon",
+  "wrong": [
+   "White",
+   "Black",
+   "Yellow"
+  ],
+  "why": "Pigeon: not a colour. The other three are colours.",
+  "cat": "colors"
+ },
+ {
+  "id": "en-odd-039",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Tea",
+  "wrong": [
+   "Ladle",
+   "Fork",
+   "Plate"
+  ],
+  "why": "Tea: not a kitchen tool. The other three are kitchen tools.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "en-odd-040",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Ear",
+  "wrong": [
+   "Jacket",
+   "Scarf",
+   "Socks"
+  ],
+  "why": "Ear: not clothing. The other three are clothes.",
+  "cat": "clothes"
+ },
+ {
+  "id": "en-odd-041",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Pencil",
+  "wrong": [
+   "Fridge",
+   "Fan",
+   "Air conditioner"
+  ],
+  "why": "Pencil: not a home appliance. The other three are home appliances.",
+  "cat": "appliances"
+ },
+ {
+  "id": "en-odd-042",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Spoon",
+  "wrong": [
+   "Coffee",
+   "Milk",
+   "Lemonade"
+  ],
+  "why": "Spoon: not a drink. The other three are drinks.",
+  "cat": "drinks"
+ },
+ {
+  "id": "en-odd-043",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Elbow",
+  "wrong": [
+   "Shark",
+   "Mackerel",
+   "Cod"
+  ],
+  "why": "Elbow: not a fish. The other three are fish.",
+  "cat": "fish"
+ },
+ {
+  "id": "en-odd-044",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Socks",
+  "wrong": [
+   "Elbow",
+   "Eye",
+   "Finger"
+  ],
+  "why": "Socks: not a body part. The other three are body parts.",
+  "cat": "body"
+ },
+ {
+  "id": "en-odd-045",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Black",
+  "wrong": [
+   "Engineer",
+   "Nurse",
+   "Dentist"
+  ],
+  "why": "Black: not a job. The other three are jobs.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-odd-046",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Carrot",
+  "wrong": [
+   "Uranus",
+   "Mercury",
+   "Mars"
+  ],
+  "why": "Carrot: not a planet. The other three are planets.",
+  "cat": "planets"
+ },
+ {
+  "id": "en-odd-047",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Nurse",
+  "wrong": [
+   "Saw",
+   "Hammer",
+   "Pliers"
+  ],
+  "why": "Nurse: not a workshop tool. The other three are workshop tools.",
+  "cat": "tools"
+ },
+ {
+  "id": "en-odd-048",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Saturn",
+  "wrong": [
+   "Storm",
+   "Rain",
+   "Snow"
+  ],
+  "why": "Saturn: not weather. The other three are kinds of weather.",
+  "cat": "weather"
+ },
+ {
+  "id": "en-odd-049",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Shirt",
+  "wrong": [
+   "Basketball",
+   "Handball",
+   "Swimming"
+  ],
+  "why": "Shirt: not a sport. The other three are sports.",
+  "cat": "sports"
+ },
+ {
+  "id": "en-odd-050",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Pilot",
+  "wrong": [
+   "Handball",
+   "Running",
+   "Swimming"
+  ],
+  "why": "Pilot: not a sport. The other three are sports.",
+  "cat": "sports"
+ },
+ {
+  "id": "en-odd-051",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Juice",
+  "wrong": [
+   "Grasshopper",
+   "Fly",
+   "Beetle"
+  ],
+  "why": "Juice: not an insect. The other three are insects.",
+  "cat": "insects"
+ },
+ {
+  "id": "en-odd-052",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Oval",
+  "wrong": [
+   "White",
+   "Purple",
+   "Blue"
+  ],
+  "why": "Oval: not a colour. The other three are colours.",
+  "cat": "colors"
+ },
+ {
+  "id": "en-odd-053",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Lemonade",
+  "wrong": [
+   "Drill",
+   "Wrench",
+   "Screwdriver"
+  ],
+  "why": "Lemonade: not a workshop tool. The other three are workshop tools.",
+  "cat": "tools"
+ },
+ {
+  "id": "en-odd-054",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Truck",
+  "wrong": [
+   "Fog",
+   "Snow",
+   "Storm"
+  ],
+  "why": "Truck: not weather. The other three are kinds of weather.",
+  "cat": "weather"
+ },
+ {
+  "id": "en-odd-055",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Glue stick",
+  "wrong": [
+   "November",
+   "October",
+   "December"
+  ],
+  "why": "Glue stick: not a month. The other three are months.",
+  "cat": "months"
+ },
+ {
+  "id": "en-odd-056",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Fridge",
+  "wrong": [
+   "Football",
+   "Volleyball",
+   "Golf"
+  ],
+  "why": "Fridge: not a sport. The other three are sports.",
+  "cat": "sports"
+ },
+ {
+  "id": "en-odd-057",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Jupiter",
+  "wrong": [
+   "Hammer",
+   "Pliers",
+   "Tape measure"
+  ],
+  "why": "Jupiter: not a workshop tool. The other three are workshop tools.",
+  "cat": "tools"
+ },
+ {
+  "id": "en-odd-058",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Microwave",
+  "wrong": [
+   "Falcon",
+   "Eagle",
+   "Duck"
+  ],
+  "why": "Microwave: not a bird. The other three are birds.",
+  "cat": "birds"
+ },
+ {
+  "id": "en-odd-059",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Onion",
+  "wrong": [
+   "Boat",
+   "Train",
+   "Motorbike"
+  ],
+  "why": "Onion: not a vehicle. The other three are vehicles.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "en-odd-060",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Fly",
+  "wrong": [
+   "Triangle",
+   "Rectangle",
+   "Oval"
+  ],
+  "why": "Fly: not a shape. The other three are shapes.",
+  "cat": "shapes"
+ },
+ {
+  "id": "en-odd-061",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Car",
+  "wrong": [
+   "Tape measure",
+   "Pliers",
+   "Hammer"
+  ],
+  "why": "Car: not a workshop tool. The other three are workshop tools.",
+  "cat": "tools"
+ },
+ {
+  "id": "en-odd-062",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Mars",
+  "wrong": [
+   "August",
+   "March",
+   "November"
+  ],
+  "why": "Mars: not a month. The other three are months.",
+  "cat": "months"
+ },
+ {
+  "id": "en-odd-063",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Juice",
+  "wrong": [
+   "Pilot",
+   "Baker",
+   "Farmer"
+  ],
+  "why": "Juice: not a job. The other three are jobs.",
+  "cat": "jobs"
+ },
+ {
+  "id": "en-odd-064",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "School bag",
+  "wrong": [
+   "Cherry",
+   "Pomegranate",
+   "Guava"
+  ],
+  "why": "School bag: not a fruit. The other three are fruits.",
+  "cat": "fruits"
+ },
+ {
+  "id": "en-odd-065",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "November",
+  "wrong": [
+   "Screwdriver",
+   "Wrench",
+   "Pliers"
+  ],
+  "why": "November: not a workshop tool. The other three are workshop tools.",
+  "cat": "tools"
+ },
+ {
+  "id": "en-odd-066",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Mars",
+  "wrong": [
+   "Fly",
+   "Ladybird",
+   "Grasshopper"
+  ],
+  "why": "Mars: not an insect. The other three are insects.",
+  "cat": "insects"
+ },
+ {
+  "id": "en-odd-067",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Green",
+  "wrong": [
+   "Coat",
+   "Sweater",
+   "Socks"
+  ],
+  "why": "Green: not clothing. The other three are clothes.",
+  "cat": "clothes"
+ },
+ {
+  "id": "en-odd-068",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Ladybird",
+  "wrong": [
+   "School bag",
+   "Sharpener",
+   "Eraser"
+  ],
+  "why": "Ladybird: not school stationery. The other three are school stationery.",
+  "cat": "stationery"
+ },
+ {
+  "id": "en-odd-069",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Desk",
+  "wrong": [
+   "Dress",
+   "Shirt",
+   "Scarf"
+  ],
+  "why": "Desk: not clothing. The other three are clothes.",
+  "cat": "clothes"
+ },
+ {
+  "id": "en-odd-070",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Red",
+  "wrong": [
+   "Rectangle",
+   "Circle",
+   "Oval"
+  ],
+  "why": "Red: not a shape. The other three are shapes.",
+  "cat": "shapes"
+ },
+ {
+  "id": "en-odd-071",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Mackerel",
+  "wrong": [
+   "Snow",
+   "Drizzle",
+   "Hail"
+  ],
+  "why": "Mackerel: not weather. The other three are kinds of weather.",
+  "cat": "weather"
+ },
+ {
+  "id": "en-odd-072",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Trout",
+  "wrong": [
+   "Duck",
+   "Penguin",
+   "Pigeon"
+  ],
+  "why": "Trout: not a bird. The other three are birds.",
+  "cat": "birds"
+ },
+ {
+  "id": "en-odd-073",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Table",
+  "wrong": [
+   "Eye",
+   "Knee",
+   "Hand"
+  ],
+  "why": "Table: not a body part. The other three are body parts.",
+  "cat": "body"
+ },
+ {
+  "id": "en-odd-074",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Neptune",
+  "wrong": [
+   "Purple",
+   "Yellow",
+   "White"
+  ],
+  "why": "Neptune: not a colour. The other three are colours.",
+  "cat": "colors"
+ },
+ {
+  "id": "en-odd-075",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Mouth",
+  "wrong": [
+   "Tennis",
+   "Basketball",
+   "Swimming"
+  ],
+  "why": "Mouth: not a sport. The other three are sports.",
+  "cat": "sports"
+ },
+ {
+  "id": "en-odd-076",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Chef",
+  "wrong": [
+   "Bee",
+   "Butterfly",
+   "Ant"
+  ],
+  "why": "Chef: not an insect. The other three are insects.",
+  "cat": "insects"
+ },
+ {
+  "id": "en-odd-077",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Ear",
+  "wrong": [
+   "Plate",
+   "Fork",
+   "Cup"
+  ],
+  "why": "Ear: not a kitchen tool. The other three are kitchen tools.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "en-odd-078",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Oval",
+  "wrong": [
+   "Football",
+   "Golf",
+   "Swimming"
+  ],
+  "why": "Oval: not a sport. The other three are sports.",
+  "cat": "sports"
+ },
+ {
+  "id": "en-odd-079",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Spinach",
+  "wrong": [
+   "Sieve",
+   "Frying pan",
+   "Spoon"
+  ],
+  "why": "Spinach: not a kitchen tool. The other three are kitchen tools.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "en-odd-080",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Tea",
+  "wrong": [
+   "Truck",
+   "Boat",
+   "Ship"
+  ],
+  "why": "Tea: not a vehicle. The other three are vehicles.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "en-odd-081",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Thursday",
+  "wrong": [
+   "Hail",
+   "Fog",
+   "Snow"
+  ],
+  "why": "Thursday: not weather. The other three are kinds of weather.",
+  "cat": "weather"
+ },
+ {
+  "id": "en-odd-082",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Green",
+  "wrong": [
+   "Ear",
+   "Elbow",
+   "Hand"
+  ],
+  "why": "Green: not a body part. The other three are body parts.",
+  "cat": "body"
+ },
+ {
+  "id": "en-odd-083",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Hail",
+  "wrong": [
+   "Sharpener",
+   "Eraser",
+   "School bag"
+  ],
+  "why": "Hail: not school stationery. The other three are school stationery.",
+  "cat": "stationery"
+ },
+ {
+  "id": "en-odd-084",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Mosquito",
+  "wrong": [
+   "Ostrich",
+   "Parrot",
+   "Crow"
+  ],
+  "why": "Mosquito: not a bird. The other three are birds.",
+  "cat": "birds"
+ },
+ {
+  "id": "en-odd-085",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Wednesday",
+  "wrong": [
+   "Tea",
+   "Juice",
+   "Water"
+  ],
+  "why": "Wednesday: not a drink. The other three are drinks.",
+  "cat": "drinks"
+ },
+ {
+  "id": "en-odd-086",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Ant",
+  "wrong": [
+   "June",
+   "March",
+   "August"
+  ],
+  "why": "Ant: not a month. The other three are months.",
+  "cat": "months"
+ },
+ {
+  "id": "en-odd-087",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Goldfish",
+  "wrong": [
+   "Volleyball",
+   "Basketball",
+   "Football"
+  ],
+  "why": "Goldfish: not a sport. The other three are sports.",
+  "cat": "sports"
+ },
+ {
+  "id": "en-odd-088",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Oven",
+  "wrong": [
+   "Banana",
+   "Pear",
+   "Apricot"
+  ],
+  "why": "Oven: not a fruit. The other three are fruits.",
+  "cat": "fruits"
+ },
+ {
+  "id": "en-odd-089",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Parrot",
+  "wrong": [
+   "Finger",
+   "Nose",
+   "Eye"
+  ],
+  "why": "Parrot: not a body part. The other three are body parts.",
+  "cat": "body"
+ },
+ {
+  "id": "en-odd-090",
+  "type": "odd",
+  "q": "Which one doesn’t belong?",
+  "answer": "Pliers",
+  "wrong": [
+   "Cherry",
+   "Pomegranate",
+   "Apple"
+  ],
+  "why": "Pliers: not a fruit. The other three are fruits.",
+  "cat": "fruits"
+ },
+ {
+  "id": "en-scramble-001",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "O M N L E",
+  "answer": "Lemon",
+  "wrong": [
+   "Mango",
+   "Phone",
+   "Camel"
+  ],
+  "why": "The letters spell LEMON."
+ },
+ {
+  "id": "en-scramble-002",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E N H Y O",
+  "answer": "Honey",
+  "wrong": [
+   "Horse",
+   "Phone",
+   "House"
+  ],
+  "why": "The letters spell HONEY."
+ },
+ {
+  "id": "en-scramble-003",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "I N O O N",
+  "answer": "Onion",
+  "wrong": [
+   "Pilot",
+   "Spoon",
+   "Lemon"
+  ],
+  "why": "The letters spell ONION."
+ },
+ {
+  "id": "en-scramble-004",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E P A N L T",
+  "answer": "Planet",
+  "wrong": [
+   "Potato",
+   "Castle",
+   "Street"
+  ],
+  "why": "The letters spell PLANET."
+ },
+ {
+  "id": "en-scramble-005",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "O S O L C H",
+  "answer": "School",
+  "wrong": [
+   "Cookie",
+   "Cheese",
+   "Pillow"
+  ],
+  "why": "The letters spell SCHOOL."
+ },
+ {
+  "id": "en-scramble-006",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "H L C K A",
+  "answer": "Chalk",
+  "wrong": [
+   "Beach",
+   "Whale",
+   "Chair"
+  ],
+  "why": "The letters spell CHALK."
+ },
+ {
+  "id": "en-scramble-007",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "I P W L L O",
+  "answer": "Pillow",
+  "wrong": [
+   "School",
+   "Pencil",
+   "Cookie"
+  ],
+  "why": "The letters spell PILLOW."
+ },
+ {
+  "id": "en-scramble-008",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T R S M O",
+  "answer": "Storm",
+  "wrong": [
+   "Pasta",
+   "Train",
+   "Tiger"
+  ],
+  "why": "The letters spell STORM."
+ },
+ {
+  "id": "en-scramble-009",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "I F F A R E G",
+  "answer": "Giraffe",
+  "wrong": [
+   "Painter",
+   "Library",
+   "Teacher"
+  ],
+  "why": "The letters spell GIRAFFE."
+ },
+ {
+  "id": "en-scramble-010",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "N N S U Y",
+  "answer": "Sunny",
+  "wrong": [
+   "Onion",
+   "Brush",
+   "Mouse"
+  ],
+  "why": "The letters spell SUNNY."
+ },
+ {
+  "id": "en-scramble-011",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "M R R R O I",
+  "answer": "Mirror",
+  "wrong": [
+   "Summer",
+   "Cookie",
+   "Tomato"
+  ],
+  "why": "The letters spell MIRROR."
+ },
+ {
+  "id": "en-scramble-012",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "L S S A G",
+  "answer": "Glass",
+  "wrong": [
+   "Sugar",
+   "Whale",
+   "Grape"
+  ],
+  "why": "The letters spell GLASS."
+ },
+ {
+  "id": "en-scramble-013",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R I R A Y L B",
+  "answer": "Library",
+  "wrong": [
+   "Dolphin",
+   "Blanket",
+   "Airport"
+  ],
+  "why": "The letters spell LIBRARY."
+ },
+ {
+  "id": "en-scramble-014",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "I N T A P",
+  "answer": "Paint",
+  "wrong": [
+   "Plane",
+   "Plate",
+   "Onion"
+  ],
+  "why": "The letters spell PAINT."
+ },
+ {
+  "id": "en-scramble-015",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "U T R E B T",
+  "answer": "Butter",
+  "wrong": [
+   "Button",
+   "Bottle",
+   "Turtle"
+  ],
+  "why": "The letters spell BUTTER."
+ },
+ {
+  "id": "en-scramble-016",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "Z Z I A P",
+  "answer": "Pizza",
+  "wrong": [
+   "Peach",
+   "Pasta",
+   "Paint"
+  ],
+  "why": "The letters spell PIZZA."
+ },
+ {
+  "id": "en-scramble-017",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R E R D V I",
+  "answer": "Driver",
+  "wrong": [
+   "Bridge",
+   "Desert",
+   "Ladder"
+  ],
+  "why": "The letters spell DRIVER."
+ },
+ {
+  "id": "en-scramble-018",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E S O U M",
+  "answer": "Mouse",
+  "wrong": [
+   "Horse",
+   "Museum",
+   "Storm"
+  ],
+  "why": "The letters spell MOUSE."
+ },
+ {
+  "id": "en-scramble-019",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "P S H O I A L T",
+  "answer": "Hospital",
+  "wrong": [
+   "Library",
+   "Teacher",
+   "Airport"
+  ],
+  "why": "The letters spell HOSPITAL."
+ },
+ {
+  "id": "en-scramble-020",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "O T T O A M",
+  "answer": "Tomato",
+  "wrong": [
+   "Hammer",
+   "Button",
+   "Potato"
+  ],
+  "why": "The letters spell TOMATO."
+ },
+ {
+  "id": "en-scramble-021",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "Y O D N K E",
+  "answer": "Donkey",
+  "wrong": [
+   "Doctor",
+   "Cookie",
+   "Ladder"
+  ],
+  "why": "The letters spell DONKEY."
+ },
+ {
+  "id": "en-scramble-022",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T I A N R",
+  "answer": "Train",
+  "wrong": [
+   "Water",
+   "River",
+   "Plant"
+  ],
+  "why": "The letters spell TRAIN."
+ },
+ {
+  "id": "en-scramble-023",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E O N K M Y",
+  "answer": "Monkey",
+  "wrong": [
+   "Hammer",
+   "Market",
+   "Cheese"
+  ],
+  "why": "The letters spell MONKEY."
+ },
+ {
+  "id": "en-scramble-024",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T P A S A",
+  "answer": "Pasta",
+  "wrong": [
+   "Plant",
+   "Plate",
+   "Paint"
+  ],
+  "why": "The letters spell PASTA."
+ },
+ {
+  "id": "en-scramble-025",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "G B E R I D",
+  "answer": "Bridge",
+  "wrong": [
+   "Rabbit",
+   "Driver",
+   "Singer"
+  ],
+  "why": "The letters spell BRIDGE."
+ },
+ {
+  "id": "en-scramble-026",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E J I C U",
+  "answer": "Juice",
+  "wrong": [
+   "House",
+   "Truck",
+   "Chair"
+  ],
+  "why": "The letters spell JUICE."
+ },
+ {
+  "id": "en-scramble-027",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "P A E R G",
+  "answer": "Grape",
+  "wrong": [
+   "Eagle",
+   "Sugar",
+   "Plate"
+  ],
+  "why": "The letters spell GRAPE."
+ },
+ {
+  "id": "en-scramble-028",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E H B C A",
+  "answer": "Beach",
+  "wrong": [
+   "Baker",
+   "Peach",
+   "Bread"
+  ],
+  "why": "The letters spell BEACH."
+ },
+ {
+  "id": "en-scramble-029",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R S T F E O",
+  "answer": "Forest",
+  "wrong": [
+   "Parrot",
+   "Desert",
+   "Farmer"
+  ],
+  "why": "The letters spell FOREST."
+ },
+ {
+  "id": "en-scramble-030",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "L L E V Y A",
+  "answer": "Valley",
+  "wrong": [
+   "Banana",
+   "Cheese",
+   "Planet"
+  ],
+  "why": "The letters spell VALLEY."
+ },
+ {
+  "id": "en-scramble-031",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "L P E N A",
+  "answer": "Plane",
+  "wrong": [
+   "Plant",
+   "Peach",
+   "Apple"
+  ],
+  "why": "The letters spell PLANE."
+ },
+ {
+  "id": "en-scramble-032",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "L P I O T",
+  "answer": "Pilot",
+  "wrong": [
+   "Apple",
+   "Spoon",
+   "Plate"
+  ],
+  "why": "The letters spell PILOT."
+ },
+ {
+  "id": "en-scramble-033",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T P A L N",
+  "answer": "Plant",
+  "wrong": [
+   "Table",
+   "Pasta",
+   "Paint"
+  ],
+  "why": "The letters spell PLANT."
+ },
+ {
+  "id": "en-scramble-034",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "A L P P E",
+  "answer": "Apple",
+  "wrong": [
+   "Plane",
+   "Paper",
+   "Plate"
+  ],
+  "why": "The letters spell APPLE."
+ },
+ {
+  "id": "en-scramble-035",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R E F A M R",
+  "answer": "Farmer",
+  "wrong": [
+   "Orange",
+   "Market",
+   "Hammer"
+  ],
+  "why": "The letters spell FARMER."
+ },
+ {
+  "id": "en-scramble-036",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "O T A T O P",
+  "answer": "Potato",
+  "wrong": [
+   "Tomato",
+   "Bottle",
+   "Parrot"
+  ],
+  "why": "The letters spell POTATO."
+ },
+ {
+  "id": "en-scramble-037",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "K R S H A",
+  "answer": "Shark",
+  "wrong": [
+   "Baker",
+   "Pasta",
+   "Horse"
+  ],
+  "why": "The letters spell SHARK."
+ },
+ {
+  "id": "en-scramble-038",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R T I B B A",
+  "answer": "Rabbit",
+  "wrong": [
+   "Butter",
+   "Parrot",
+   "Carrot"
+  ],
+  "why": "The letters spell RABBIT."
+ },
+ {
+  "id": "en-scramble-039",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "S H E C E E",
+  "answer": "Cheese",
+  "wrong": [
+   "Desert",
+   "Castle",
+   "Cookie"
+  ],
+  "why": "The letters spell CHEESE."
+ },
+ {
+  "id": "en-scramble-040",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "S L E A T C",
+  "answer": "Castle",
+  "wrong": [
+   "Turtle",
+   "Cheese",
+   "Street"
+  ],
+  "why": "The letters spell CASTLE."
+ },
+ {
+  "id": "en-scramble-041",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T E U T R L",
+  "answer": "Turtle",
+  "wrong": [
+   "Mirror",
+   "Desert",
+   "Butter"
+  ],
+  "why": "The letters spell TURTLE."
+ },
+ {
+  "id": "en-scramble-042",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "I R C A H",
+  "answer": "Chair",
+  "wrong": [
+   "Beach",
+   "Chalk",
+   "River"
+  ],
+  "why": "The letters spell CHAIR."
+ },
+ {
+  "id": "en-scramble-043",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "C N L O F A",
+  "answer": "Falcon",
+  "wrong": [
+   "Banana",
+   "Dancer",
+   "Candle"
+  ],
+  "why": "The letters spell FALCON."
+ },
+ {
+  "id": "en-scramble-044",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T E O T B L",
+  "answer": "Bottle",
+  "wrong": [
+   "Potato",
+   "Button",
+   "Street"
+  ],
+  "why": "The letters spell BOTTLE."
+ },
+ {
+  "id": "en-scramble-045",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "I R E D P S",
+  "answer": "Spider",
+  "wrong": [
+   "Ladder",
+   "Mirror",
+   "Street"
+  ],
+  "why": "The letters spell SPIDER."
+ },
+ {
+  "id": "en-scramble-046",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R M H M A E",
+  "answer": "Hammer",
+  "wrong": [
+   "Summer",
+   "Farmer",
+   "Mirror"
+  ],
+  "why": "The letters spell HAMMER."
+ },
+ {
+  "id": "en-scramble-047",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "L T E B A",
+  "answer": "Table",
+  "wrong": [
+   "Apple",
+   "Beach",
+   "Wheel"
+  ],
+  "why": "The letters spell TABLE."
+ },
+ {
+  "id": "en-scramble-048",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T E M A R K",
+  "answer": "Market",
+  "wrong": [
+   "Hammer",
+   "Carrot",
+   "Street"
+  ],
+  "why": "The letters spell MARKET."
+ },
+ {
+  "id": "en-scramble-049",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E T E R S T",
+  "answer": "Street",
+  "wrong": [
+   "Singer",
+   "Desert",
+   "Forest"
+  ],
+  "why": "The letters spell STREET."
+ },
+ {
+  "id": "en-scramble-050",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "O R S H E",
+  "answer": "Horse",
+  "wrong": [
+   "River",
+   "Nurse",
+   "Phone"
+  ],
+  "why": "The letters spell HORSE."
+ },
+ {
+  "id": "en-scramble-051",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E T R D S E",
+  "answer": "Desert",
+  "wrong": [
+   "Street",
+   "Ladder",
+   "Spider"
+  ],
+  "why": "The letters spell DESERT."
+ },
+ {
+  "id": "en-scramble-052",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "N O P E H",
+  "answer": "Phone",
+  "wrong": [
+   "Lemon",
+   "Honey",
+   "Horse"
+  ],
+  "why": "The letters spell PHONE."
+ },
+ {
+  "id": "en-scramble-053",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "A R O C R T",
+  "answer": "Carrot",
+  "wrong": [
+   "Potato",
+   "Tomato",
+   "Parrot"
+  ],
+  "why": "The letters spell CARROT."
+ },
+ {
+  "id": "en-scramble-054",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E B T L A N K",
+  "answer": "Blanket",
+  "wrong": [
+   "Teacher",
+   "Kitchen",
+   "Banana"
+  ],
+  "why": "The letters spell BLANKET."
+ },
+ {
+  "id": "en-scramble-055",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E M S U U M",
+  "answer": "Museum",
+  "wrong": [
+   "Desert",
+   "Cheese",
+   "Summer"
+  ],
+  "why": "The letters spell MUSEUM."
+ },
+ {
+  "id": "en-scramble-056",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E P P R A",
+  "answer": "Paper",
+  "wrong": [
+   "Grape",
+   "Eagle",
+   "Zebra"
+  ],
+  "why": "The letters spell PAPER."
+ },
+ {
+  "id": "en-scramble-057",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "A R T R P O",
+  "answer": "Parrot",
+  "wrong": [
+   "Carrot",
+   "Tomato",
+   "Potato"
+  ],
+  "why": "The letters spell PARROT."
+ },
+ {
+  "id": "en-scramble-058",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "D N W O I W",
+  "answer": "Window",
+  "wrong": [
+   "Doctor",
+   "Winter",
+   "Island"
+  ],
+  "why": "The letters spell WINDOW."
+ },
+ {
+  "id": "en-scramble-059",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T G E I R",
+  "answer": "Tiger",
+  "wrong": [
+   "River",
+   "Eagle",
+   "Water"
+  ],
+  "why": "The letters spell TIGER."
+ },
+ {
+  "id": "en-scramble-060",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E A R B K",
+  "answer": "Baker",
+  "wrong": [
+   "Paper",
+   "Zebra",
+   "Water"
+  ],
+  "why": "The letters spell BAKER."
+ },
+ {
+  "id": "en-scramble-061",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "L D C N E A",
+  "answer": "Candle",
+  "wrong": [
+   "Ladder",
+   "Planet",
+   "Banana"
+  ],
+  "why": "The letters spell CANDLE."
+ },
+ {
+  "id": "en-scramble-062",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T K R U C",
+  "answer": "Truck",
+  "wrong": [
+   "Clock",
+   "Train",
+   "Storm"
+  ],
+  "why": "The letters spell TRUCK."
+ },
+ {
+  "id": "en-scramble-063",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T S K E B A",
+  "answer": "Basket",
+  "wrong": [
+   "Street",
+   "Butter",
+   "Desert"
+  ],
+  "why": "The letters spell BASKET."
+ },
+ {
+  "id": "en-scramble-064",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "O T N B U T",
+  "answer": "Button",
+  "wrong": [
+   "Bottle",
+   "Autumn",
+   "Tomato"
+  ],
+  "why": "The letters spell BUTTON."
+ },
+ {
+  "id": "en-scramble-065",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "L E I N P C",
+  "answer": "Pencil",
+  "wrong": [
+   "Candle",
+   "Cheese",
+   "Pocket"
+  ],
+  "why": "The letters spell PENCIL."
+ },
+ {
+  "id": "en-scramble-066",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R A L D E D",
+  "answer": "Ladder",
+  "wrong": [
+   "Farmer",
+   "Valley",
+   "Driver"
+  ],
+  "why": "The letters spell LADDER."
+ },
+ {
+  "id": "en-scramble-067",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "N U S E R",
+  "answer": "Nurse",
+  "wrong": [
+   "Sunny",
+   "Sugar",
+   "River"
+  ],
+  "why": "The letters spell NURSE."
+ },
+ {
+  "id": "en-scramble-068",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "C K P E T O",
+  "answer": "Pocket",
+  "wrong": [
+   "Rocket",
+   "Cheese",
+   "Bottle"
+  ],
+  "why": "The letters spell POCKET."
+ },
+ {
+  "id": "en-scramble-069",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E L Z Z P U",
+  "answer": "Puzzle",
+  "wrong": [
+   "Turtle",
+   "Valley",
+   "Pillow"
+  ],
+  "why": "The letters spell PUZZLE."
+ },
+ {
+  "id": "en-scramble-070",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "G A R S U",
+  "answer": "Sugar",
+  "wrong": [
+   "Shark",
+   "Grape",
+   "Pasta"
+  ],
+  "why": "The letters spell SUGAR."
+ },
+ {
+  "id": "en-scramble-071",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "H S E U O",
+  "answer": "House",
+  "wrong": [
+   "Phone",
+   "Wheel",
+   "Nurse"
+  ],
+  "why": "The letters spell HOUSE."
+ },
+ {
+  "id": "en-scramble-072",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "I N P R G S",
+  "answer": "Spring",
+  "wrong": [
+   "Island",
+   "Bridge",
+   "Mirror"
+  ],
+  "why": "The letters spell SPRING."
+ },
+ {
+  "id": "en-scramble-073",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "O K L C C",
+  "answer": "Clock",
+  "wrong": [
+   "Camel",
+   "Pilot",
+   "Spoon"
+  ],
+  "why": "The letters spell CLOCK."
+ },
+ {
+  "id": "en-scramble-074",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "B Z A E R",
+  "answer": "Zebra",
+  "wrong": [
+   "Pizza",
+   "Grape",
+   "Beach"
+  ],
+  "why": "The letters spell ZEBRA."
+ },
+ {
+  "id": "en-scramble-075",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "N E P T R A I",
+  "answer": "Painter",
+  "wrong": [
+   "Teacher",
+   "Blanket",
+   "Giraffe"
+  ],
+  "why": "The letters spell PAINTER."
+ },
+ {
+  "id": "en-scramble-076",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "A Z L D I R",
+  "answer": "Lizard",
+  "wrong": [
+   "Dancer",
+   "Driver",
+   "Mirror"
+  ],
+  "why": "The letters spell LIZARD."
+ },
+ {
+  "id": "en-scramble-077",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T C N H K E I",
+  "answer": "Kitchen",
+  "wrong": [
+   "Giraffe",
+   "Teacher",
+   "Blanket"
+  ],
+  "why": "The letters spell KITCHEN."
+ },
+ {
+  "id": "en-scramble-078",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "T H E E A R C",
+  "answer": "Teacher",
+  "wrong": [
+   "Kitchen",
+   "Blanket",
+   "Giraffe"
+  ],
+  "why": "The letters spell TEACHER."
+ },
+ {
+  "id": "en-scramble-079",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "D E R B A",
+  "answer": "Bread",
+  "wrong": [
+   "Eagle",
+   "Zebra",
+   "Table"
+  ],
+  "why": "The letters spell BREAD."
+ },
+ {
+  "id": "en-scramble-080",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "N R A D E C",
+  "answer": "Dancer",
+  "wrong": [
+   "Candle",
+   "Farmer",
+   "Desert"
+  ],
+  "why": "The letters spell DANCER."
+ },
+ {
+  "id": "en-scramble-081",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "G O T U Y R",
+  "answer": "Yogurt",
+  "wrong": [
+   "Potato",
+   "Turtle",
+   "Butter"
+  ],
+  "why": "The letters spell YOGURT."
+ },
+ {
+  "id": "en-scramble-082",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "N O G M A",
+  "answer": "Mango",
+  "wrong": [
+   "Spoon",
+   "Onion",
+   "Mouse"
+  ],
+  "why": "The letters spell MANGO."
+ },
+ {
+  "id": "en-scramble-083",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "P T E A L",
+  "answer": "Plate",
+  "wrong": [
+   "Pasta",
+   "Paper",
+   "Plane"
+  ],
+  "why": "The letters spell PLATE."
+ },
+ {
+  "id": "en-scramble-084",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "N E G D A R",
+  "answer": "Garden",
+  "wrong": [
+   "Banana",
+   "Desert",
+   "Dancer"
+  ],
+  "why": "The letters spell GARDEN."
+ },
+ {
+  "id": "en-scramble-085",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R W E T A",
+  "answer": "Water",
+  "wrong": [
+   "River",
+   "Baker",
+   "Whale"
+  ],
+  "why": "The letters spell WATER."
+ },
+ {
+  "id": "en-scramble-086",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "E W E H L",
+  "answer": "Wheel",
+  "wrong": [
+   "Apple",
+   "Plate",
+   "Plane"
+  ],
+  "why": "The letters spell WHEEL."
+ },
+ {
+  "id": "en-scramble-087",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R H B S U",
+  "answer": "Brush",
+  "wrong": [
+   "Nurse",
+   "Glass",
+   "House"
+  ],
+  "why": "The letters spell BRUSH."
+ },
+ {
+  "id": "en-scramble-088",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R Y C R E H",
+  "answer": "Cherry",
+  "wrong": [
+   "Cheese",
+   "Street",
+   "Desert"
+  ],
+  "why": "The letters spell CHERRY."
+ },
+ {
+  "id": "en-scramble-089",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "O K E I O C",
+  "answer": "Cookie",
+  "wrong": [
+   "Monkey",
+   "Rocket",
+   "Donkey"
+  ],
+  "why": "The letters spell COOKIE."
+ },
+ {
+  "id": "en-scramble-090",
+  "type": "scramble",
+  "q": "Unscramble the letters",
+  "big": "R I P A T O R",
+  "answer": "Airport",
+  "wrong": [
+   "Painter",
+   "Dolphin",
+   "Parrot"
+  ],
+  "why": "The letters spell AIRPORT."
+ },
+ {
+  "id": "en-math-001",
+  "type": "math",
+  "q": "Quick math",
+  "big": "71 + 26 = ?",
+  "answer": "97",
+  "wrong": [
+   "79",
+   "102",
+   "96"
+  ],
+  "why": "71 + 26 = 97"
+ },
+ {
+  "id": "en-math-002",
+  "type": "math",
+  "q": "Quick math",
+  "big": "51 + 43 = ?",
+  "answer": "94",
+  "wrong": [
+   "99",
+   "95",
+   "84"
+  ],
+  "why": "51 + 43 = 94"
+ },
+ {
+  "id": "en-math-003",
+  "type": "math",
+  "q": "Quick math",
+  "big": "34 + 24 = ?",
+  "answer": "58",
+  "wrong": [
+   "57",
+   "68",
+   "63"
+  ],
+  "why": "34 + 24 = 58"
+ },
+ {
+  "id": "en-math-004",
+  "type": "math",
+  "q": "Quick math",
+  "big": "12 + 77 = ?",
+  "answer": "89",
+  "wrong": [
+   "79",
+   "87",
+   "94"
+  ],
+  "why": "12 + 77 = 89"
+ },
+ {
+  "id": "en-math-005",
+  "type": "math",
+  "q": "Quick math",
+  "big": "64 + 68 = ?",
+  "answer": "132",
+  "wrong": [
+   "130",
+   "122",
+   "131"
+  ],
+  "why": "64 + 68 = 132"
+ },
+ {
+  "id": "en-math-006",
+  "type": "math",
+  "q": "Quick math",
+  "big": "41 + 75 = ?",
+  "answer": "116",
+  "wrong": [
+   "106",
+   "117",
+   "114"
+  ],
+  "why": "41 + 75 = 116"
+ },
+ {
+  "id": "en-math-007",
+  "type": "math",
+  "q": "Quick math",
+  "big": "18 + 25 = ?",
+  "answer": "43",
+  "wrong": [
+   "38",
+   "34",
+   "48"
+  ],
+  "why": "18 + 25 = 43"
+ },
+ {
+  "id": "en-math-008",
+  "type": "math",
+  "q": "Quick math",
+  "big": "46 + 59 = ?",
+  "answer": "105",
+  "wrong": [
+   "110",
+   "103",
+   "100"
+  ],
+  "why": "46 + 59 = 105"
+ },
+ {
+  "id": "en-math-009",
+  "type": "math",
+  "q": "Quick math",
+  "big": "82 + 18 = ?",
+  "answer": "100",
+  "wrong": [
+   "98",
+   "95",
+   "105"
+  ],
+  "why": "82 + 18 = 100"
+ },
+ {
+  "id": "en-math-010",
+  "type": "math",
+  "q": "Quick math",
+  "big": "66 + 88 = ?",
+  "answer": "154",
+  "wrong": [
+   "164",
+   "144",
+   "152"
+  ],
+  "why": "66 + 88 = 154"
+ },
+ {
+  "id": "en-math-011",
+  "type": "math",
+  "q": "Quick math",
+  "big": "57 + 55 = ?",
+  "answer": "112",
+  "wrong": [
+   "117",
+   "110",
+   "122"
+  ],
+  "why": "57 + 55 = 112"
+ },
+ {
+  "id": "en-math-012",
+  "type": "math",
+  "q": "Quick math",
+  "big": "85 + 31 = ?",
+  "answer": "116",
+  "wrong": [
+   "111",
+   "121",
+   "117"
+  ],
+  "why": "85 + 31 = 116"
+ },
+ {
+  "id": "en-math-013",
+  "type": "math",
+  "q": "Quick math",
+  "big": "32 + 17 = ?",
+  "answer": "49",
+  "wrong": [
+   "47",
+   "48",
+   "44"
+  ],
+  "why": "32 + 17 = 49"
+ },
+ {
+  "id": "en-math-014",
+  "type": "math",
+  "q": "Quick math",
+  "big": "55 + 22 = ?",
+  "answer": "77",
+  "wrong": [
+   "76",
+   "87",
+   "75"
+  ],
+  "why": "55 + 22 = 77"
+ },
+ {
+  "id": "en-math-015",
+  "type": "math",
+  "q": "Quick math",
+  "big": "21 + 80 = ?",
+  "answer": "101",
+  "wrong": [
+   "102",
+   "111",
+   "100"
+  ],
+  "why": "21 + 80 = 101"
+ },
+ {
+  "id": "en-math-016",
+  "type": "math",
+  "q": "Quick math",
+  "big": "62 + 70 = ?",
+  "answer": "132",
+  "wrong": [
+   "130",
+   "127",
+   "122"
+  ],
+  "why": "62 + 70 = 132"
+ },
+ {
+  "id": "en-math-017",
+  "type": "math",
+  "q": "Quick math",
+  "big": "72 + 84 = ?",
+  "answer": "156",
+  "wrong": [
+   "158",
+   "157",
+   "151"
+  ],
+  "why": "72 + 84 = 156"
+ },
+ {
+  "id": "en-math-018",
+  "type": "math",
+  "q": "Quick math",
+  "big": "73 + 76 = ?",
+  "answer": "149",
+  "wrong": [
+   "154",
+   "139",
+   "151"
+  ],
+  "why": "73 + 76 = 149"
+ },
+ {
+  "id": "en-math-019",
+  "type": "math",
+  "q": "Quick math",
+  "big": "21 + 33 = ?",
+  "answer": "54",
+  "wrong": [
+   "64",
+   "53",
+   "45"
+  ],
+  "why": "21 + 33 = 54"
+ },
+ {
+  "id": "en-math-020",
+  "type": "math",
+  "q": "Quick math",
+  "big": "74 + 56 = ?",
+  "answer": "130",
+  "wrong": [
+   "135",
+   "140",
+   "125"
+  ],
+  "why": "74 + 56 = 130"
+ },
+ {
+  "id": "en-math-021",
+  "type": "math",
+  "q": "Quick math",
+  "big": "72 − 37 = ?",
+  "answer": "35",
+  "wrong": [
+   "45",
+   "36",
+   "33"
+  ],
+  "why": "72 − 37 = 35"
+ },
+ {
+  "id": "en-math-022",
+  "type": "math",
+  "q": "Quick math",
+  "big": "45 − 27 = ?",
+  "answer": "18",
+  "wrong": [
+   "8",
+   "23",
+   "17"
+  ],
+  "why": "45 − 27 = 18"
+ },
+ {
+  "id": "en-math-023",
+  "type": "math",
+  "q": "Quick math",
+  "big": "67 − 60 = ?",
+  "answer": "7",
+  "wrong": [
+   "8",
+   "12",
+   "6"
+  ],
+  "why": "67 − 60 = 7"
+ },
+ {
+  "id": "en-math-024",
+  "type": "math",
+  "q": "Quick math",
+  "big": "48 − 16 = ?",
+  "answer": "32",
+  "wrong": [
+   "31",
+   "34",
+   "30"
+  ],
+  "why": "48 − 16 = 32"
+ },
+ {
+  "id": "en-math-025",
+  "type": "math",
+  "q": "Quick math",
+  "big": "83 − 32 = ?",
+  "answer": "51",
+  "wrong": [
+   "15",
+   "52",
+   "46"
+  ],
+  "why": "83 − 32 = 51"
+ },
+ {
+  "id": "en-math-026",
+  "type": "math",
+  "q": "Quick math",
+  "big": "88 − 71 = ?",
+  "answer": "17",
+  "wrong": [
+   "16",
+   "27",
+   "15"
+  ],
+  "why": "88 − 71 = 17"
+ },
+ {
+  "id": "en-math-027",
+  "type": "math",
+  "q": "Quick math",
+  "big": "77 − 24 = ?",
+  "answer": "53",
+  "wrong": [
+   "51",
+   "48",
+   "54"
+  ],
+  "why": "77 − 24 = 53"
+ },
+ {
+  "id": "en-math-028",
+  "type": "math",
+  "q": "Quick math",
+  "big": "54 − 28 = ?",
+  "answer": "26",
+  "wrong": [
+   "16",
+   "36",
+   "24"
+  ],
+  "why": "54 − 28 = 26"
+ },
+ {
+  "id": "en-math-029",
+  "type": "math",
+  "q": "Quick math",
+  "big": "65 − 19 = ?",
+  "answer": "46",
+  "wrong": [
+   "56",
+   "41",
+   "48"
+  ],
+  "why": "65 − 19 = 46"
+ },
+ {
+  "id": "en-math-030",
+  "type": "math",
+  "q": "Quick math",
+  "big": "38 − 28 = ?",
+  "answer": "10",
+  "wrong": [
+   "12",
+   "11",
+   "5"
+  ],
+  "why": "38 − 28 = 10"
+ },
+ {
+  "id": "en-math-031",
+  "type": "math",
+  "q": "Quick math",
+  "big": "31 − 17 = ?",
+  "answer": "14",
+  "wrong": [
+   "19",
+   "13",
+   "4"
+  ],
+  "why": "31 − 17 = 14"
+ },
+ {
+  "id": "en-math-032",
+  "type": "math",
+  "q": "Quick math",
+  "big": "35 − 23 = ?",
+  "answer": "12",
+  "wrong": [
+   "22",
+   "10",
+   "2"
+  ],
+  "why": "35 − 23 = 12"
+ },
+ {
+  "id": "en-math-033",
+  "type": "math",
+  "q": "Quick math",
+  "big": "36 − 13 = ?",
+  "answer": "23",
+  "wrong": [
+   "24",
+   "21",
+   "18"
+  ],
+  "why": "36 − 13 = 23"
+ },
+ {
+  "id": "en-math-034",
+  "type": "math",
+  "q": "Quick math",
+  "big": "77 − 44 = ?",
+  "answer": "33",
+  "wrong": [
+   "23",
+   "28",
+   "34"
+  ],
+  "why": "77 − 44 = 33"
+ },
+ {
+  "id": "en-math-035",
+  "type": "math",
+  "q": "Quick math",
+  "big": "74 − 28 = ?",
+  "answer": "46",
+  "wrong": [
+   "64",
+   "56",
+   "41"
+  ],
+  "why": "74 − 28 = 46"
+ },
+ {
+  "id": "en-math-036",
+  "type": "math",
+  "q": "Quick math",
+  "big": "7 × 4 = ?",
+  "answer": "28",
+  "wrong": [
+   "18",
+   "27",
+   "82"
+  ],
+  "why": "7 × 4 = 28"
+ },
+ {
+  "id": "en-math-037",
+  "type": "math",
+  "q": "Quick math",
+  "big": "5 × 5 = ?",
+  "answer": "25",
+  "wrong": [
+   "35",
+   "27",
+   "20"
+  ],
+  "why": "5 × 5 = 25"
+ },
+ {
+  "id": "en-math-038",
+  "type": "math",
+  "q": "Quick math",
+  "big": "12 × 5 = ?",
+  "answer": "60",
+  "wrong": [
+   "65",
+   "58",
+   "70"
+  ],
+  "why": "12 × 5 = 60"
+ },
+ {
+  "id": "en-math-039",
+  "type": "math",
+  "q": "Quick math",
+  "big": "3 × 12 = ?",
+  "answer": "36",
+  "wrong": [
+   "34",
+   "31",
+   "46"
+  ],
+  "why": "3 × 12 = 36"
+ },
+ {
+  "id": "en-math-040",
+  "type": "math",
+  "q": "Quick math",
+  "big": "3 × 4 = ?",
+  "answer": "12",
+  "wrong": [
+   "7",
+   "14",
+   "13"
+  ],
+  "why": "3 × 4 = 12"
+ },
+ {
+  "id": "en-math-041",
+  "type": "math",
+  "q": "Quick math",
+  "big": "9 × 11 = ?",
+  "answer": "99",
+  "wrong": [
+   "94",
+   "98",
+   "97"
+  ],
+  "why": "9 × 11 = 99"
+ },
+ {
+  "id": "en-math-042",
+  "type": "math",
+  "q": "Quick math",
+  "big": "8 × 9 = ?",
+  "answer": "72",
+  "wrong": [
+   "71",
+   "73",
+   "70"
+  ],
+  "why": "8 × 9 = 72"
+ },
+ {
+  "id": "en-math-043",
+  "type": "math",
+  "q": "Quick math",
+  "big": "11 × 5 = ?",
+  "answer": "55",
+  "wrong": [
+   "50",
+   "54",
+   "57"
+  ],
+  "why": "11 × 5 = 55"
+ },
+ {
+  "id": "en-math-044",
+  "type": "math",
+  "q": "Quick math",
+  "big": "8 × 7 = ?",
+  "answer": "56",
+  "wrong": [
+   "51",
+   "66",
+   "46"
+  ],
+  "why": "8 × 7 = 56"
+ },
+ {
+  "id": "en-math-045",
+  "type": "math",
+  "q": "Quick math",
+  "big": "11 × 8 = ?",
+  "answer": "88",
+  "wrong": [
+   "98",
+   "93",
+   "89"
+  ],
+  "why": "11 × 8 = 88"
+ },
+ {
+  "id": "en-math-046",
+  "type": "math",
+  "q": "Quick math",
+  "big": "11 × 10 = ?",
+  "answer": "110",
+  "wrong": [
+   "112",
+   "100",
+   "109"
+  ],
+  "why": "11 × 10 = 110"
+ },
+ {
+  "id": "en-math-047",
+  "type": "math",
+  "q": "Quick math",
+  "big": "3 × 3 = ?",
+  "answer": "9",
+  "wrong": [
+   "7",
+   "8",
+   "14"
+  ],
+  "why": "3 × 3 = 9"
+ },
+ {
+  "id": "en-math-048",
+  "type": "math",
+  "q": "Quick math",
+  "big": "4 × 12 = ?",
+  "answer": "48",
+  "wrong": [
+   "38",
+   "84",
+   "47"
+  ],
+  "why": "4 × 12 = 48"
+ },
+ {
+  "id": "en-math-049",
+  "type": "math",
+  "q": "Quick math",
+  "big": "5 × 9 = ?",
+  "answer": "45",
+  "wrong": [
+   "47",
+   "40",
+   "35"
+  ],
+  "why": "5 × 9 = 45"
+ },
+ {
+  "id": "en-math-050",
+  "type": "math",
+  "q": "Quick math",
+  "big": "12 × 10 = ?",
+  "answer": "120",
+  "wrong": [
+   "130",
+   "122",
+   "125"
+  ],
+  "why": "12 × 10 = 120"
+ },
+ {
+  "id": "en-math-051",
+  "type": "math",
+  "q": "Quick math",
+  "big": "10 × 4 = ?",
+  "answer": "40",
+  "wrong": [
+   "45",
+   "35",
+   "42"
+  ],
+  "why": "10 × 4 = 40"
+ },
+ {
+  "id": "en-math-052",
+  "type": "math",
+  "q": "Quick math",
+  "big": "90 ÷ 10 = ?",
+  "answer": "9",
+  "wrong": [
+   "11",
+   "10",
+   "7"
+  ],
+  "why": "Because 9 × 10 = 90"
+ },
+ {
+  "id": "en-math-053",
+  "type": "math",
+  "q": "Quick math",
+  "big": "80 ÷ 8 = ?",
+  "answer": "10",
+  "wrong": [
+   "9",
+   "8",
+   "20"
+  ],
+  "why": "Because 10 × 8 = 80"
+ },
+ {
+  "id": "en-math-054",
+  "type": "math",
+  "q": "Quick math",
+  "big": "6 ÷ 2 = ?",
+  "answer": "3",
+  "wrong": [
+   "8",
+   "4",
+   "5"
+  ],
+  "why": "Because 3 × 2 = 6"
+ },
+ {
+  "id": "en-math-055",
+  "type": "math",
+  "q": "Quick math",
+  "big": "40 ÷ 4 = ?",
+  "answer": "10",
+  "wrong": [
+   "5",
+   "8",
+   "9"
+  ],
+  "why": "Because 10 × 4 = 40"
+ },
+ {
+  "id": "en-math-056",
+  "type": "math",
+  "q": "Quick math",
+  "big": "30 ÷ 5 = ?",
+  "answer": "6",
+  "wrong": [
+   "11",
+   "8",
+   "4"
+  ],
+  "why": "Because 6 × 5 = 30"
+ },
+ {
+  "id": "en-math-057",
+  "type": "math",
+  "q": "Quick math",
+  "big": "12 ÷ 3 = ?",
+  "answer": "4",
+  "wrong": [
+   "2",
+   "14",
+   "9"
+  ],
+  "why": "Because 4 × 3 = 12"
+ },
+ {
+  "id": "en-math-058",
+  "type": "math",
+  "q": "Quick math",
+  "big": "44 ÷ 11 = ?",
+  "answer": "4",
+  "wrong": [
+   "3",
+   "9",
+   "5"
+  ],
+  "why": "Because 4 × 11 = 44"
+ },
+ {
+  "id": "en-math-059",
+  "type": "math",
+  "q": "Quick math",
+  "big": "64 ÷ 8 = ?",
+  "answer": "8",
+  "wrong": [
+   "18",
+   "13",
+   "3"
+  ],
+  "why": "Because 8 × 8 = 64"
+ },
+ {
+  "id": "en-math-060",
+  "type": "math",
+  "q": "Quick math",
+  "big": "6 ÷ 3 = ?",
+  "answer": "2",
+  "wrong": [
+   "7",
+   "3",
+   "4"
+  ],
+  "why": "Because 2 × 3 = 6"
+ },
+ {
+  "id": "en-math-061",
+  "type": "math",
+  "q": "Quick math",
+  "big": "21 ÷ 7 = ?",
+  "answer": "3",
+  "wrong": [
+   "4",
+   "2",
+   "5"
+  ],
+  "why": "Because 3 × 7 = 21"
+ },
+ {
+  "id": "en-math-062",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "14, 16, 18, 20, ?",
+  "answer": "22",
+  "wrong": [
+   "12",
+   "24",
+   "32"
+  ],
+  "why": "Add 2 each time."
+ },
+ {
+  "id": "en-math-063",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "62, 56, 50, 44, ?",
+  "answer": "38",
+  "wrong": [
+   "39",
+   "43",
+   "37"
+  ],
+  "why": "Subtract 6 each time."
+ },
+ {
+  "id": "en-math-064",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "3, 6, 12, 24, ?",
+  "answer": "48",
+  "wrong": [
+   "47",
+   "84",
+   "53"
+  ],
+  "why": "Each number doubles the one before."
+ },
+ {
+  "id": "en-math-065",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "15, 23, 31, 39, ?",
+  "answer": "47",
+  "wrong": [
+   "46",
+   "37",
+   "45"
+  ],
+  "why": "Add 8 each time."
+ },
+ {
+  "id": "en-math-066",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "12, 21, 30, 39, ?",
+  "answer": "48",
+  "wrong": [
+   "53",
+   "58",
+   "50"
+  ],
+  "why": "Add 9 each time."
+ },
+ {
+  "id": "en-math-067",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "60, 55, 50, 45, ?",
+  "answer": "40",
+  "wrong": [
+   "35",
+   "41",
+   "39"
+  ],
+  "why": "Subtract 5 each time."
+ },
+ {
+  "id": "en-math-068",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "1, 2, 4, 8, ?",
+  "answer": "16",
+  "wrong": [
+   "6",
+   "26",
+   "18"
+  ],
+  "why": "Each number doubles the one before."
+ },
+ {
+  "id": "en-math-069",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "1, 6, 11, 16, ?",
+  "answer": "21",
+  "wrong": [
+   "23",
+   "22",
+   "20"
+  ],
+  "why": "Add 5 each time."
+ },
+ {
+  "id": "en-math-070",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "17, 25, 33, 41, ?",
+  "answer": "49",
+  "wrong": [
+   "48",
+   "39",
+   "54"
+  ],
+  "why": "Add 8 each time."
+ },
+ {
+  "id": "en-math-071",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "86, 80, 74, 68, ?",
+  "answer": "62",
+  "wrong": [
+   "52",
+   "61",
+   "26"
+  ],
+  "why": "Subtract 6 each time."
+ },
+ {
+  "id": "en-math-072",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "4, 8, 16, 32, ?",
+  "answer": "64",
+  "wrong": [
+   "62",
+   "74",
+   "65"
+  ],
+  "why": "Each number doubles the one before."
+ },
+ {
+  "id": "en-math-073",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "18, 27, 36, 45, ?",
+  "answer": "54",
+  "wrong": [
+   "49",
+   "56",
+   "55"
+  ],
+  "why": "Add 9 each time."
+ },
+ {
+  "id": "en-math-074",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "1, 8, 15, 22, ?",
+  "answer": "29",
+  "wrong": [
+   "92",
+   "30",
+   "19"
+  ],
+  "why": "Add 7 each time."
+ },
+ {
+  "id": "en-math-075",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "95, 92, 89, 86, ?",
+  "answer": "83",
+  "wrong": [
+   "88",
+   "73",
+   "81"
+  ],
+  "why": "Subtract 3 each time."
+ },
+ {
+  "id": "en-math-076",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "5, 10, 20, 40, ?",
+  "answer": "80",
+  "wrong": [
+   "78",
+   "70",
+   "85"
+  ],
+  "why": "Each number doubles the one before."
+ },
+ {
+  "id": "en-math-077",
+  "type": "math",
+  "q": "What comes next?",
+  "big": "10, 12, 14, 16, ?",
+  "answer": "18",
+  "wrong": [
+   "81",
+   "13",
+   "28"
+  ],
+  "why": "Add 2 each time."
+ },
+ {
+  "id": "en-math-078",
+  "type": "math",
+  "q": "Quick math",
+  "big": "6 × 9 + 10 = ?",
+  "answer": "64",
+  "wrong": [
+   "65",
+   "46",
+   "74"
+  ],
+  "why": "Multiply first: 54 + 10 = 64"
+ },
+ {
+  "id": "en-math-079",
+  "type": "math",
+  "q": "Quick math",
+  "big": "2 × 5 + 2 = ?",
+  "answer": "12",
+  "wrong": [
+   "2",
+   "17",
+   "13"
+  ],
+  "why": "Multiply first: 10 + 2 = 12"
+ },
+ {
+  "id": "en-math-080",
+  "type": "math",
+  "q": "Quick math",
+  "big": "9 × 2 + 10 = ?",
+  "answer": "28",
+  "wrong": [
+   "18",
+   "23",
+   "82"
+  ],
+  "why": "Multiply first: 18 + 10 = 28"
+ },
+ {
+  "id": "en-math-081",
+  "type": "math",
+  "q": "Quick math",
+  "big": "9 × 7 + 16 = ?",
+  "answer": "79",
+  "wrong": [
+   "81",
+   "69",
+   "80"
+  ],
+  "why": "Multiply first: 63 + 16 = 79"
+ },
+ {
+  "id": "en-math-082",
+  "type": "math",
+  "q": "Quick math",
+  "big": "6 × 2 + 20 = ?",
+  "answer": "32",
+  "wrong": [
+   "34",
+   "42",
+   "37"
+  ],
+  "why": "Multiply first: 12 + 20 = 32"
+ },
+ {
+  "id": "en-math-083",
+  "type": "math",
+  "q": "Quick math",
+  "big": "4 × 5 + 20 = ?",
+  "answer": "40",
+  "wrong": [
+   "45",
+   "38",
+   "39"
+  ],
+  "why": "Multiply first: 20 + 20 = 40"
+ },
+ {
+  "id": "en-math-084",
+  "type": "math",
+  "q": "Quick math",
+  "big": "6 × 8 + 16 = ?",
+  "answer": "64",
+  "wrong": [
+   "59",
+   "65",
+   "54"
+  ],
+  "why": "Multiply first: 48 + 16 = 64"
+ },
+ {
+  "id": "en-math-085",
+  "type": "math",
+  "q": "What is half of 40?",
+  "big": "40 ÷ 2",
+  "answer": "20",
+  "wrong": [
+   "22",
+   "30",
+   "10"
+  ],
+  "why": "20 + 20 = 40"
+ },
+ {
+  "id": "en-math-086",
+  "type": "math",
+  "q": "What is half of 78?",
+  "big": "78 ÷ 2",
+  "answer": "39",
+  "wrong": [
+   "93",
+   "41",
+   "44"
+  ],
+  "why": "39 + 39 = 78"
+ },
+ {
+  "id": "en-math-087",
+  "type": "math",
+  "q": "What is half of 76?",
+  "big": "76 ÷ 2",
+  "answer": "38",
+  "wrong": [
+   "43",
+   "40",
+   "28"
+  ],
+  "why": "38 + 38 = 76"
+ },
+ {
+  "id": "en-math-088",
+  "type": "math",
+  "q": "What is half of 22?",
+  "big": "22 ÷ 2",
+  "answer": "11",
+  "wrong": [
+   "16",
+   "12",
+   "9"
+  ],
+  "why": "11 + 11 = 22"
+ },
+ {
+  "id": "en-math-089",
+  "type": "math",
+  "q": "What is half of 64?",
+  "big": "64 ÷ 2",
+  "answer": "32",
+  "wrong": [
+   "22",
+   "42",
+   "30"
+  ],
+  "why": "32 + 32 = 64"
+ },
+ {
+  "id": "en-math-090",
+  "type": "math",
+  "q": "What is half of 44?",
+  "big": "44 ÷ 2",
+  "answer": "22",
+  "wrong": [
+   "21",
+   "17",
+   "27"
+  ],
+  "why": "22 + 22 = 44"
+ }
+]
