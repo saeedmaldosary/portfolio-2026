@@ -22,7 +22,8 @@ npm run build      # static export in out/
   so a page only downloads the fonts it uses
 - Voice-note app pages in ten languages, `/nassuh/<lang>/`: texts in `src/lib/voice-app.ts`, page in
   `src/components/site/voice-app-page.tsx`, pictures in `public/nassuh/<lang>/`. The facts come from the app's store texts
-  (`store/listing.md` and `store/listing-languages.md` in the nassuh-app repo): change both together
+  (`store/listing.md` and `store/listing-languages.md` in the nassuh-app repo): change both together. Each page starts with every
+  way to read a voice message, also in other companies' apps: check those statements in the linked `sources` now and then
 - Quran revision app pages in eight languages, `/quran-revision/<lang>/`: texts in `src/lib/quran-app.ts`, page in
   `src/components/site/quran-app-page.tsx`, pictures in `public/quran-revision/<lang>/`. The facts come from the app itself
   (`src/lib/review.ts`, `src/lib/i18n*.ts` and `store/listing-languages.md` in the murajaah-app repo): change both together

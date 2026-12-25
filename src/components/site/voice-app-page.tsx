@@ -1,5 +1,6 @@
 import { Check, Play } from "lucide-react";
 import Image from "next/image";
+import { Fragment } from "react";
 import { cn } from "@/lib/utils";
 import { playUrl, voiceLangs, voicePages, type VoiceLang, type VoicePage } from "@/lib/voice-app";
 
@@ -107,47 +108,66 @@ export function VoiceAppPage({ lang }: { lang: VoiceLang }) {
           </div>
         </section>
 
-        <section className={cn(wrap, "grid items-center gap-12 py-16 md:py-20", p.stepsAlt && "md:grid-cols-[1fr_20rem]")}>
-          <div>
-            <h2 className={h2}>{p.stepsTitle}</h2>
-            <ol className={cn("mt-8 grid gap-6", !p.stepsAlt && "md:grid-cols-3")}>
-              {p.steps.map((step, i) => (
-                <li key={step} className="flex items-start gap-4 text-lg leading-relaxed">
-                  <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-full bg-[#FFEFB8] font-semibold">
-                    {(i + 1).toLocaleString(lang === "ar" ? "ar-SA" : "en")}
-                  </span>
-                  <span className="pt-1.5">{step}</span>
-                </li>
-              ))}
-            </ol>
-            <p className="mt-8 leading-relaxed">{p.stepsMore}</p>
-
-            <h2 className={cn(h2, "mt-14")}>{p.doesTitle}</h2>
-            <Checks items={p.does} />
+        <section className={cn(wrap, "py-16 md:py-20")}>
+          <h2 className={h2}>{p.waysTitle}</h2>
+          <p className="mt-4 max-w-prose text-lg leading-relaxed">{p.waysIntro}</p>
+          <div className="mt-10 grid gap-x-12 gap-y-9 md:grid-cols-2">
+            {p.ways.map(({ name, text }) => (
+              <div key={name} className="border-t-2 border-[#FFC633] pt-4">
+                <h3 className="text-lg leading-snug font-semibold text-balance">{name}</h3>
+                <p className="mt-2 leading-relaxed">{text}</p>
+              </div>
+            ))}
           </div>
-          {p.stepsAlt && (
-            <Image
-              src={`${pictures}/steps.webp`}
-              alt={p.stepsAlt}
-              width={640}
-              height={827}
-              className="mx-auto w-full max-w-xs rounded-3xl"
-            />
-          )}
+          <div className="mt-10 max-w-prose space-y-2 text-sm leading-relaxed">
+            <p>
+              {p.sourcesTitle}{" "}
+              {p.sources.map(({ name, url }, i) => (
+                <Fragment key={url}>
+                  {i > 0 && (lang === "ar" ? "، " : lang === "ja" ? "、" : ", ")}
+                  <a href={url} className="text-[#6A35C9] underline underline-offset-4 hover:text-[#2A1840]">
+                    {name}
+                  </a>
+                </Fragment>
+              ))}
+            </p>
+            <p>{p.independent}</p>
+          </div>
+        </section>
+
+        <section className="bg-[#FFF8E3]">
+          <div className={cn(wrap, "grid items-center gap-12 py-16 md:grid-cols-[1fr_20rem] md:py-20")}>
+            <div>
+              <h2 className={h2}>{p.stepsTitle}</h2>
+              <ol className="mt-8 grid gap-6">
+                {p.steps.map((step, i) => (
+                  <li key={step} className="flex items-start gap-4 text-lg leading-relaxed">
+                    <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-full bg-[#FFC633] font-semibold">
+                      {(i + 1).toLocaleString(lang === "ar" ? "ar-SA" : "en")}
+                    </span>
+                    <span className="pt-1.5">{step}</span>
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-8 leading-relaxed">{p.stepsMore}</p>
+
+              <h2 className={cn(h2, "mt-14")}>{p.doesTitle}</h2>
+              <Checks items={p.does} />
+            </div>
+            <Image src={`${pictures}/steps.webp`} alt={p.stepsAlt} width={640} height={827} className="mx-auto w-full max-w-xs rounded-3xl" />
+          </div>
         </section>
 
         <section className="bg-[#EEE6FF]">
-          <div className={cn(wrap, "grid items-center gap-12 py-16 md:py-20", p.plusAlt && "md:grid-cols-[20rem_1fr]")}>
-            {p.plusAlt && (
-              <Image
-                src={`${pictures}/plus.webp`}
-                alt={p.plusAlt}
-                width={640}
-                height={971}
-                className="mx-auto w-full max-w-xs rounded-3xl max-md:order-last"
-              />
-            )}
-            <div className={cn("grid gap-12", !p.plusAlt && "md:grid-cols-2")}>
+          <div className={cn(wrap, "grid items-center gap-12 py-16 md:grid-cols-[20rem_1fr] md:py-20")}>
+            <Image
+              src={`${pictures}/plus.webp`}
+              alt={p.plusAlt}
+              width={640}
+              height={971}
+              className="mx-auto w-full max-w-xs rounded-3xl max-md:order-last"
+            />
+            <div className="grid gap-12">
               <div>
                 <h2 className={h2}>{p.freeTitle}</h2>
                 <Checks items={p.free} />
@@ -161,16 +181,17 @@ export function VoiceAppPage({ lang }: { lang: VoiceLang }) {
           </div>
         </section>
 
-        <section className={cn(wrap, "grid items-center gap-12 py-16 md:py-20", p.privacyAlt && "md:grid-cols-[1fr_20rem]")}>
+        <section className={cn(wrap, "grid gap-12 py-16 md:grid-cols-2 md:py-20")}>
           <div>
             <h2 className={h2}>{p.privacyTitle}</h2>
             <Checks items={p.privacy} />
             <a href={`${base}/nassuh/privacy/`} className="mt-5 inline-block py-1 font-medium text-[#6A35C9] underline underline-offset-4">
               {p.privacyLink}
             </a>
-
-            <h2 className={cn(h2, "mt-14")}>{p.faqTitle}</h2>
-            <dl className="mt-6 max-w-2xl space-y-7">
+          </div>
+          <div>
+            <h2 className={h2}>{p.faqTitle}</h2>
+            <dl className="mt-6 space-y-7">
               {p.faq.map(({ q, a }) => (
                 <div key={q}>
                   <dt className="text-lg font-semibold">{q}</dt>
@@ -179,20 +200,11 @@ export function VoiceAppPage({ lang }: { lang: VoiceLang }) {
               ))}
             </dl>
           </div>
-          {p.privacyAlt && (
-            <Image
-              src={`${pictures}/privacy.webp`}
-              alt={p.privacyAlt}
-              width={640}
-              height={1149}
-              className="mx-auto w-full max-w-xs rounded-3xl"
-            />
-          )}
         </section>
 
         <section className="bg-[#FFC633]">
           <div className={cn(wrap, "py-14 text-center")}>
-            <p className={h2}>{p.h1}</p>
+            <p className={h2}>{p.closing}</p>
             <div className="mt-6">
               <InstallButton lang={lang} label={p.install} />
             </div>
