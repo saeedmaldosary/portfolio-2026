@@ -81,7 +81,7 @@ export const voicePages = {
         text: "Open the chat and tap View transcript at the top of the voice message. Not there? Look under Messages settings > Voice message transcription.",
       },
       {
-        name: "Live Caption: any app, while it plays",
+        name: "Live Caption: many apps, while it plays",
         text: "Press a volume button, tap the menu under the slider, then Live Caption, and play the message. The words appear on screen, even without internet once the language is downloaded. But you have to play the message to the end, and the captions are not saved. Pixel phones have it, and some other Android phones.",
       },
       {
@@ -132,6 +132,7 @@ export const voicePages = {
     privacyTitle: "Your privacy",
     privacy: [
       "Audio goes over an encrypted connection to our server, which passes it to our speech-to-text providers only to produce the text: ElevenLabs, with Cloudflare as a backup. We never store the audio, and our server doesn’t keep the text.",
+      "If you tap Summarize, our server passes the text to Anthropic, with Cloudflare as a backup, only to write the summary.",
       "Your transcripts are saved on your phone, and you can delete them any time.",
       "No account and no sign-up.",
     ],
@@ -194,7 +195,7 @@ export const voicePages = {
       },
       {
         name: "النسخ النصي التلقائي: للإنجليزي ولغات ثانية",
-        text: "ميزة من Google موجودة في جوالات Pixel وبعض جوالات الأندرويد. تكتب لك الكلام على الشاشة والصوت شغّال، في أي تطبيق وبدون إنترنت. بس العربي مو من لغاتها، والنص ما ينحفظ.",
+        text: "ميزة من Google موجودة في جوالات Pixel وبعض جوالات الأندرويد. تكتب لك الكلام على الشاشة والصوت شغّال، في تطبيقات كثيرة وبدون إنترنت. بس العربي مو من لغاتها، والنص ما ينحفظ.",
       },
       {
         name: "اطلب من المرسل يملي رسالته",
@@ -238,6 +239,7 @@ export const voicePages = {
     privacyTitle: "خصوصيتك",
     privacy: [
       "ينرسل الصوت عبر اتصال مشفّر إلى خادمنا، وخادمنا يرسله لمزوّدي تحويل الكلام إلى نص لغرض واحد هو استخراج النص: ElevenLabs، و Cloudflare كبديل احتياطي. ما نحفظ الصوت أبدًا، وخادمنا ما يحتفظ بالنص.",
+      "وإذا ضغطت «لخّص»، يرسل خادمنا النص إلى Anthropic، و Cloudflare كبديل احتياطي، لغرض واحد هو كتابة الملخص.",
       "النصوص محفوظة في جوالك، وتحذفها متى ما تبي.",
       "بدون حساب ولا تسجيل.",
     ],
@@ -297,7 +299,7 @@ export const voicePages = {
         text: "Öffne den Chat und tippe oben an der Sprachnachricht auf „Transkript anzeigen“. Fehlt das, sieh in den Einstellungen für Messages unter „Transkript von Sprachnachrichten“ nach.",
       },
       {
-        name: "Automatische Untertitel: in jeder App",
+        name: "Automatische Untertitel: in vielen Apps",
         text: "Lautstärketaste drücken, das Menü unter dem Regler öffnen, „Automatische Untertitel“ antippen und die Nachricht abspielen. Das geht auf Deutsch und, sobald das Sprachpaket geladen ist, ohne Internet. Du musst die Nachricht aber ganz abspielen, und der Text wird nicht gespeichert. Die Funktion gibt es auf Pixel-Handys ab Pixel 4 und auf einigen anderen Android-Handys.",
       },
       {
@@ -352,6 +354,7 @@ export const voicePages = {
     privacyTitle: "Deine Privatsphäre",
     privacy: [
       "Das Audio geht verschlüsselt an unseren Server. Er gibt es nur zum Umwandeln an unsere Dienstleister für Spracherkennung weiter: ElevenLabs, ersatzweise Cloudflare. Wir speichern das Audio nie, und unser Server behält auch den Text nicht.",
+      "Wenn du auf „Kurzfassung“ tippst, gibt unser Server den Text nur zum Zusammenfassen an Anthropic weiter, ersatzweise an Cloudflare.",
       "Deine Texte sind auf deinem Handy gespeichert, und du kannst sie jederzeit löschen.",
       "Kein Konto und keine Anmeldung.",
     ],
@@ -420,7 +423,7 @@ export const voicePages = {
         text: "Ouvrez la conversation et touchez « Afficher la transcription » en haut du message vocal. Rien ne s’affiche ? Vérifiez « Transcription des messages vocaux » dans les paramètres de Messages.",
       },
       {
-        name: "Sous-titres instantanés : dans toutes les applis",
+        name: "Sous-titres instantanés : dans de nombreuses applis",
         text: "Appuyez sur une touche de volume, ouvrez le menu sous le curseur, touchez « Sous-titres instantanés », puis lancez le vocal. Cela marche en français et, une fois la langue téléchargée, sans Internet. En revanche, il faut lire le vocal jusqu’au bout, et le texte n’est pas conservé. La fonction existe sur les Pixel à partir du Pixel 4 et sur certains autres téléphones Android.",
       },
       {
@@ -475,6 +478,7 @@ export const voicePages = {
     privacyTitle: "Votre vie privée",
     privacy: [
       "L’audio est envoyé par une connexion chiffrée à notre serveur, qui le transmet à nos prestataires de reconnaissance vocale dans le seul but d’obtenir le texte : ElevenLabs, et Cloudflare en secours. Nous ne stockons jamais l’audio, et notre serveur ne garde pas le texte.",
+      "Si vous touchez « Résumer », notre serveur transmet le texte à Anthropic, ou à Cloudflare en secours, dans le seul but d’écrire le résumé.",
       "Vos textes sont enregistrés sur votre téléphone, et vous pouvez les supprimer à tout moment.",
       "Sans compte ni inscription.",
     ],
@@ -543,7 +547,7 @@ export const voicePages = {
         text: "Abre el chat y toca “Ver transcripción” en el mensaje de voz. Si no aparece, búscala en la configuración de Mensajes, en “Transcripción de mensajes de voz”.",
       },
       {
-        name: "Subtitulado instantáneo: en cualquier app",
+        name: "Subtitulado instantáneo: en muchas apps",
         text: "Presiona un botón de volumen, abre el menú debajo del control, toca “Subtitulado instantáneo” y reproduce el audio. Funciona en español y, una vez descargado el idioma, sin internet. Eso sí, tienes que reproducirlo completo y el texto no se guarda. Está en los Pixel desde el Pixel 4 y en algunos otros teléfonos Android.",
       },
       {
@@ -598,6 +602,7 @@ export const voicePages = {
     privacyTitle: "Tu privacidad",
     privacy: [
       "El audio viaja por una conexión cifrada a nuestro servidor, que lo pasa a nuestros proveedores de voz a texto solo para obtener el texto: ElevenLabs y, como respaldo, Cloudflare. Nunca almacenamos el audio, y nuestro servidor no guarda el texto.",
+      "Si tocas “Resumir”, nuestro servidor pasa el texto a Anthropic o, como respaldo, a Cloudflare, solo para escribir el resumen.",
       "Tus textos se guardan en tu teléfono y puedes borrarlos cuando quieras.",
       "Sin cuenta ni registro.",
     ],
@@ -666,7 +671,7 @@ export const voicePages = {
         text: "Abra a conversa e toque em “Exibir transcrição” na mensagem de voz. Não apareceu? Veja nas configurações do Mensagens, em “Transcrição de mensagens de voz”.",
       },
       {
-        name: "Legenda instantânea: em qualquer app",
+        name: "Legenda instantânea: em muitos apps",
         text: "Aperte um botão de volume, abra o menu abaixo do controle, toque em “Legenda instantânea” e dê play no áudio. Depois de baixar o idioma, funciona sem internet. Mas é preciso tocar o áudio até o fim, e o texto não fica salvo. Em português, ela existe no Pixel 6 ou mais novo e em alguns celulares com Android 14 ou mais recente.",
       },
       {
@@ -721,6 +726,7 @@ export const voicePages = {
     privacyTitle: "Sua privacidade",
     privacy: [
       "O áudio vai por uma conexão criptografada até o nosso servidor, que o repassa aos nossos fornecedores de transcrição só para gerar o texto: ElevenLabs e, como reserva, Cloudflare. Nunca armazenamos o áudio, e nosso servidor não guarda o texto.",
+      "Se você tocar em “Resumir”, nosso servidor repassa o texto à Anthropic ou, como reserva, à Cloudflare, só para escrever o resumo.",
       "Seus textos ficam salvos no seu celular, e você pode apagar quando quiser.",
       "Sem conta e sem cadastro.",
     ],
@@ -789,7 +795,7 @@ export const voicePages = {
         text: "Apri la chat e tocca «Visualizza trascrizione» sul messaggio vocale. Se non c’è, controlla «Trascrizione di messaggi vocali» nelle impostazioni di Messaggi.",
       },
       {
-        name: "Sottotitoli in tempo reale: in ogni app",
+        name: "Sottotitoli in tempo reale: in molte app",
         text: "Premi un tasto del volume, apri il menu sotto il cursore, tocca «Sottotitoli in tempo reale» e fai partire il vocale. Funziona in italiano e, una volta scaricata la lingua, senza Internet. Devi però riprodurlo fino in fondo, e il testo non viene salvato. C’è sui Pixel dal Pixel 4 in poi e su alcuni altri telefoni Android.",
       },
       {
@@ -844,6 +850,7 @@ export const voicePages = {
     privacyTitle: "La tua privacy",
     privacy: [
       "L’audio arriva al nostro server con una connessione cifrata. Il server lo passa ai nostri fornitori di riconoscimento vocale solo per ottenere il testo: ElevenLabs e, come riserva, Cloudflare. Non archiviamo mai l’audio, e il nostro server non conserva il testo.",
+      "Se tocchi «Riassumi», il nostro server passa il testo ad Anthropic o, come riserva, a Cloudflare, solo per scrivere il riassunto.",
       "I tuoi testi sono salvati sul telefono e puoi eliminarli quando vuoi.",
       "Nessun account e nessuna registrazione.",
     ],
@@ -912,7 +919,7 @@ export const voicePages = {
         text: "Sohbeti açın ve sesli mesajdaki “Transkripti Göster” seçeneğine dokunun. Göremiyorsanız Mesajlar ayarlarında “Sesli mesajı metne dönüştürme” bölümüne bakın.",
       },
       {
-        name: "Canlı Altyazı: her uygulamada",
+        name: "Canlı Altyazı: birçok uygulamada",
         text: "Ses düğmesine basın, ses çubuğunun altındaki menüyü açın, “Canlı Altyazı”ya dokunun ve mesajı oynatın. Dil paketi indikten sonra internetsiz de çalışır. Ama mesajı sonuna kadar oynatmanız gerekir ve yazı kaydedilmez. Türkçe, Pixel 6 ve sonrası ile Android 14 veya üstü bazı telefonlarda var.",
       },
       {
@@ -967,6 +974,7 @@ export const voicePages = {
     privacyTitle: "Gizliliğiniz",
     privacy: [
       "Ses, şifreli bir bağlantıyla sunucumuza gider. Sunucumuz onu yalnızca metni çıkarmak için konuşma tanıma sağlayıcılarımıza iletir: ElevenLabs, yedek olarak da Cloudflare. Sesi asla depolamayız, sunucumuz metni de saklamaz.",
+      "“Özetle” düğmesine dokunursanız sunucumuz metni yalnızca özeti yazmak için Anthropic’e, ona ulaşılamazsa Cloudflare’e iletir.",
       "Metinleriniz telefonunuzda saklanır ve istediğiniz zaman silebilirsiniz.",
       "Hesap ve kayıt gerekmez.",
     ],
@@ -1027,7 +1035,7 @@ export const voicePages = {
         text: "LINEのヘルプに案内があるのは、1対1の通話の文字起こし（日本語のみ）です。ボイスメッセージは、長押しして「転送」から「他のアプリ」を選ぶと、文字起こしアプリなどに渡せます。表示はLINEのバージョンによって変わることがあります。",
       },
       {
-        name: "自動字幕起こし：どのアプリでも",
+        name: "自動字幕起こし：多くのアプリで",
         text: "音量ボタンを押し、音量バーの下のメニューから「自動字幕起こし」をオンにして、メッセージを再生します。日本語に対応し、言語データを一度ダウンロードすれば、ネット接続なしでも動きます。ただし最後まで再生する必要があり、字幕は保存されません。Pixel 4以降と、一部のAndroidスマホで使えます。",
       },
       {
@@ -1088,6 +1096,7 @@ export const voicePages = {
     privacyTitle: "プライバシー",
     privacy: [
       "音声は暗号化された接続でサーバーに送られ、テキストにする目的だけで音声認識の提供会社（ElevenLabs、予備としてCloudflare）に渡されます。音声を保存することはなく、サーバーはテキストも保管しません。",
+      "「要約」をタップすると、要約を作る目的だけで、サーバーからAnthropic（予備としてCloudflare）にテキストが渡されます。",
       "テキストはスマホに保存され、いつでも削除できます。",
       "アカウントも登録も不要です。",
     ],
@@ -1142,7 +1151,7 @@ export const voicePages = {
         text: "2023년 보도에 따르면 음성메시지 글자 변환은 아이폰용 카카오톡의 실험실 기능이고, 안드로이드에는 없었어요. 2026년 12월에 고객센터를 찾아봤을 때도 안드로이드용 안내는 보이지 않았어요. 음성메시지를 공유하거나 저장할 수 있다면 그 파일을 변환 앱에서 여세요.",
       },
       {
-        name: "실시간 자막: 어느 앱에서나",
+        name: "실시간 자막: 많은 앱에서",
         text: "볼륨 버튼을 누르고 볼륨 조절 아래 메뉴에서 ‘실시간 자막’을 켠 다음 메시지를 재생하세요. 언어 팩을 한 번 내려받으면 인터넷 없이도 돼요. 다만 끝까지 재생해야 하고 자막은 저장되지 않아요. 한국어는 Pixel 6 이상과 안드로이드 14 이상인 일부 휴대전화에서 지원해요.",
       },
       {
@@ -1202,6 +1211,7 @@ export const voicePages = {
     privacyTitle: "개인정보 보호",
     privacy: [
       "음성은 암호화된 연결로 서버에 전송되고, 서버는 텍스트로 바꾸는 용도로만 음성 인식 업체(ElevenLabs, 예비로 Cloudflare)에 전달해요. 음성은 절대 저장하지 않고, 서버는 텍스트도 보관하지 않아요.",
+      "‘요약’을 누르면 서버는 요약을 만드는 용도로만 텍스트를 Anthropic(예비로 Cloudflare)에 전달해요.",
       "텍스트는 휴대전화에 저장되고 언제든 삭제할 수 있어요.",
       "계정도 가입도 필요 없어요.",
     ],
