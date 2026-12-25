@@ -1253,7 +1253,7 @@ export const voicePages = {
     ways: [
       {
         name: "WhatsApp: op Android niet in het Nederlands",
-        text: "Bij Instellingen > Chats staat ‘Transcripten van spraakberichten’. Op Android noemt WhatsApp daarvoor alleen Engels, Portugees, Spaans en Russisch. Krijg je berichten in een van die talen? Zet de functie dan aan, houd het spraakbericht ingedrukt, tik op de drie puntjes en kies ‘Transcriberen’. De tekst wordt op je telefoon zelf gemaakt.",
+        text: "Bij Instellingen > Chats staat ‘Transcripten van spraakberichten’. Op Android noemt WhatsApp daarvoor alleen Engels, Portugees, Spaans en Russisch. Krijg je berichten in een van die talen? Zet de functie dan aan en kies de taal. Houd daarna het spraakbericht ingedrukt, tik op de drie puntjes en kies ‘Transcriberen’. De tekst wordt op je telefoon zelf gemaakt.",
       },
       {
         name: "Telegram: een paar per week gratis",
@@ -1265,7 +1265,7 @@ export const voicePages = {
       },
       {
         name: "Live ondertiteling: niet voor Nederlands",
-        text: "Pixel-telefoons en sommige andere Android-telefoons kunnen spraak op het scherm meeschrijven terwijl je het geluid afspeelt, in elke app. Nederlands zit er niet bij. Engels wel, en vanaf de Pixel 4 ook Duits, Frans en Spaans. Je moet het bericht wel helemaal afspelen, en de tekst wordt niet bewaard.",
+        text: "Pixel-telefoons en sommige andere Android-telefoons kunnen spraak op het scherm meeschrijven terwijl je het geluid afspeelt, in veel apps. Nederlands zit er niet bij. Engels wel, en vanaf de Pixel 4 ook Duits, Frans en Spaans. Je moet het bericht wel helemaal afspelen, en de tekst wordt niet bewaard.",
       },
       {
         name: "Vragen of de ander wil dicteren",
@@ -1314,7 +1314,7 @@ export const voicePages = {
       "Geen advertenties",
     ],
     plusPay:
-      "Kies een 30-dagenpas die je eenmalig betaalt, of een maand- of jaarabonnement. Je ziet de prijs in je eigen valuta voordat je koopt.",
+      "Kies een 30-dagenpas waarvoor je eenmalig betaalt, of een maand- of jaarabonnement. Je ziet de prijs in je eigen valuta voordat je koopt.",
     plusAlt: "Een spraakbericht als tekst, met daaronder het belangrijkste in een paar punten",
     privacyTitle: "Je privacy",
     privacy: [
@@ -1380,7 +1380,7 @@ export const voicePages = {
     ways: [
       {
         name: "WhatsApp: inte på svenska på Android",
-        text: "Funktionen slås på i WhatsApps inställningar, i delen om chattar. På Android anger WhatsApp bara engelska, portugisiska, spanska och ryska. Får du meddelanden på något av de språken är den värd att slå på: håll ned röstmeddelandet, tryck på de tre punkterna och välj att transkribera det. Texten skapas i din telefon.",
+        text: "Du slår på funktionen i WhatsApps inställningar, under chattar. På Android anger WhatsApp bara engelska, portugisiska, spanska och ryska. Får du meddelanden på något av de språken är den värd att slå på: välj språk, håll ned röstmeddelandet, tryck på de tre punkterna och välj att transkribera det. Texten skapas i din telefon.",
       },
       {
         name: "Telegram: ett par i veckan gratis",
@@ -1392,7 +1392,7 @@ export const voicePages = {
       },
       {
         name: "Live Caption: inte för svenska",
-        text: "Pixel-telefoner och vissa andra Android-telefoner kan visa det som sägs som text på skärmen medan ljudet spelas upp, i vilken app som helst. Svenska ingår inte. Engelska gör det, och från Pixel 4 även tyska, franska och spanska. Du måste dock spela upp hela meddelandet, och texten sparas inte.",
+        text: "Pixel-telefoner och vissa andra Android-telefoner kan visa det som sägs som text på skärmen medan ljudet spelas upp, i många appar. Svenska ingår inte. Engelska gör det, och från Pixel 4 även tyska, franska och spanska. Du måste dock spela upp hela meddelandet, och texten sparas inte.",
       },
       {
         name: "Be avsändaren att diktera",
@@ -1441,7 +1441,7 @@ export const voicePages = {
       "Inga annonser",
     ],
     plusPay:
-      "Välj ett 30-dagarspaket som du betalar en gång, eller prenumerera per månad eller år. Du ser priset i din egen valuta innan du köper.",
+      "Välj ett 30-dagarspaket med engångsbetalning, eller prenumerera per månad eller år. Du ser priset i din egen valuta innan du köper.",
     plusAlt: "Ett röstmeddelande som text, med det viktigaste i några punkter under",
     privacyTitle: "Din integritet",
     privacy: [
@@ -1466,7 +1466,7 @@ export const voicePages = {
       },
       {
         q: "Hur väl stämmer texten?",
-        a: "Det beror på hur tydligt ljudet är. Kontrollera texten innan du litar på den i något viktigt.",
+        a: "Det beror på hur tydligt ljudet är. Kontrollera texten innan du använder den till något viktigt.",
       },
       {
         q: "Fungerar appen utan internet?",
@@ -1507,7 +1507,7 @@ export const voicePages = {
     ways: [
       {
         name: "WhatsApp: ikke på dansk på Android",
-        text: "Funktionen slås til i WhatsApps indstillinger i afsnittet om chats. På Android nævner WhatsApp kun engelsk, portugisisk, spansk og russisk. Får du beskeder på et af de sprog, er den værd at slå til: Hold fingeren på talebeskeden, tryk på de tre prikker, og vælg at transskribere den. Teksten bliver lavet på din telefon.",
+        text: "Du slår funktionen til i WhatsApps indstillinger under chats. På Android nævner WhatsApp kun engelsk, portugisisk, spansk og russisk. Får du beskeder på et af de sprog, er den værd at slå til: Vælg sprog, hold fingeren på talebeskeden, tryk på de tre prikker, og vælg at transskribere den. Teksten bliver lavet på din telefon.",
       },
       {
         name: "Telegram: et par gratis om ugen",
@@ -1519,7 +1519,7 @@ export const voicePages = {
       },
       {
         name: "Livetekstning: ikke til dansk",
-        text: "Pixel-telefoner og nogle andre Android-telefoner kan vise det, der bliver sagt, som tekst på skærmen, mens lyden afspilles, i alle apps. Dansk er ikke blandt sprogene, men det er engelsk og fra Pixel 4 også tysk, fransk og spansk. Du skal dog afspille hele beskeden, og teksten bliver ikke gemt.",
+        text: "Pixel-telefoner og nogle andre Android-telefoner kan vise det, der bliver sagt, som tekst på skærmen, mens lyden afspilles, i mange apps. Dansk er ikke blandt sprogene, men det er engelsk og fra Pixel 4 også tysk, fransk og spansk. Du skal dog afspille hele beskeden, og teksten bliver ikke gemt.",
       },
       {
         name: "Bed afsenderen om at diktere",
@@ -1568,7 +1568,7 @@ export const voicePages = {
       "Ingen reklamer",
     ],
     plusPay:
-      "Vælg en 30-dages pakke, som du betaler én gang, eller tegn et måneds- eller årsabonnement. Du ser prisen i din egen valuta, før du køber.",
+      "Vælg en 30-dages pakke med engangsbetaling, eller tegn et måneds- eller årsabonnement. Du ser prisen i din egen valuta, før du køber.",
     plusAlt: "En talebesked som tekst med det vigtigste i få punkter nedenunder",
     privacyTitle: "Dit privatliv",
     privacy: [
@@ -1593,7 +1593,7 @@ export const voicePages = {
       },
       {
         q: "Hvor præcis er teksten?",
-        a: "Det afhænger af, hvor tydelig lyden er. Tjek teksten, før du stoler på den i noget vigtigt.",
+        a: "Det afhænger af, hvor tydelig lyden er. Tjek teksten, før du bruger den til noget vigtigt.",
       },
       {
         q: "Virker appen uden internet?",
@@ -1634,7 +1634,7 @@ export const voicePages = {
     ways: [
       {
         name: "WhatsApp: ikke på norsk på Android",
-        text: "Funksjonen slås på i innstillingene i WhatsApp, i delen om chatter. På Android oppgir WhatsApp bare engelsk, portugisisk, spansk og russisk. Får du meldinger på et av de språkene, er den verdt å slå på: Hold inne talemeldingen, trykk på de tre prikkene og velg å transkribere den. Teksten lages på telefonen din.",
+        text: "Du slår på funksjonen i innstillingene i WhatsApp, under chatter. På Android oppgir WhatsApp bare engelsk, portugisisk, spansk og russisk. Får du meldinger på et av de språkene, er den verdt å slå på: Velg språk, hold inne talemeldingen, trykk på de tre prikkene og velg å transkribere den. Teksten lages på telefonen din.",
       },
       {
         name: "Telegram: et par gratis i uken",
@@ -1642,15 +1642,15 @@ export const voicePages = {
       },
       {
         name: "Google Meldinger",
-        text: "Åpne chatten og trykk på «Se transkripsjonen» øverst i talemeldingen. Finner du ikke det, kan du se i innstillingene for Meldinger under «Transkripsjon av talemeldinger». Google skriver ikke på hjelpesiden hvilke språk det gjelder.",
+        text: "Åpne chatten og trykk på «Se transkripsjonen» øverst i talemeldingen. Finner du det ikke, kan du se i innstillingene for Meldinger under «Transkripsjon av talemeldinger». Google skriver ikke på hjelpesiden hvilke språk det gjelder.",
       },
       {
         name: "Direkteteksting: ikke for norsk",
-        text: "Pixel-telefoner og noen andre Android-telefoner kan vise det som blir sagt, som tekst på skjermen mens lyden spilles av, i alle apper. Norsk er ikke blant språkene, men det er engelsk og fra Pixel 4 også fransk og spansk. Du må likevel spille av hele meldingen, og teksten blir ikke lagret.",
+        text: "Pixel-telefoner og noen andre Android-telefoner kan vise det som blir sagt, som tekst på skjermen mens lyden spilles av, i mange apper. Norsk er ikke blant språkene, men det er engelsk og fra Pixel 4 også fransk og spansk. Du må riktignok spille av hele meldingen, og teksten blir ikke lagret.",
       },
       {
         name: "Be avsenderen om å diktere",
-        text: "De fleste mobiltastaturer har en mikrofonknapp som skriver det man sier. Den som heller vil snakke enn å skrive, kan diktere meldingen sin, og du får vanlig tekst.",
+        text: "De fleste mobiltastaturer har en mikrofonknapp som skriver det man sier. Den som heller vil snakke enn skrive, kan diktere meldingen sin, og du får vanlig tekst.",
       },
       {
         name: "En app for transkribering",
@@ -1695,11 +1695,11 @@ export const voicePages = {
       "Ingen annonser",
     ],
     plusPay:
-      "Velg en 30-dagerspakke som du betaler én gang, eller abonner per måned eller år. Du ser prisen i din egen valuta før du kjøper.",
+      "Velg en 30-dagerspakke med engangsbetaling, eller abonner per måned eller år. Du ser prisen i din egen valuta før du kjøper.",
     plusAlt: "En talemelding som tekst, med det viktigste i noen få punkter under",
     privacyTitle: "Personvernet ditt",
     privacy: [
-      "Lyden sendes over en kryptert forbindelse til serveren vår. Den sender bare lyden videre til leverandørene våre av talegjenkjenning for å få teksten: ElevenLabs, med Cloudflare som reserve. Vi lagrer aldri lyden, og serveren vår lagrer heller ikke teksten.",
+      "Lyden sendes over en kryptert forbindelse til serveren vår. Den sender bare lyden videre til våre leverandører av talegjenkjenning for å få teksten: ElevenLabs, med Cloudflare som reserve. Vi lagrer aldri lyden, og serveren vår lagrer heller ikke teksten.",
       "Tekstene ligger på telefonen din, og du kan slette dem når som helst.",
       "Ingen konto og ingen registrering.",
     ],
@@ -1715,12 +1715,12 @@ export const voicePages = {
         a: "Ja. Trykk på «Velg lyd» i appen og velg et opptak på telefonen, på opptil 25 MB. For lengden gjelder de samme grensene som for talemeldinger.",
       },
       {
-        q: "Går det med lange talemeldinger?",
+        q: "Fungerer det med lange talemeldinger?",
         a: "Gratis opptil 3 minutter per melding, og opptil 15 minutter med Plus.",
       },
       {
         q: "Hvor nøyaktig er teksten?",
-        a: "Det avhenger av hvor tydelig lyden er. Sjekk teksten før du stoler på den i noe viktig.",
+        a: "Det avhenger av hvor tydelig lyden er. Sjekk teksten før du bruker den til noe viktig.",
       },
       {
         q: "Fungerer appen uten internett?",
@@ -1731,7 +1731,7 @@ export const voicePages = {
         a: "Ikke 30-dagerspakken, den slutter av seg selv. Abonnementer fornyes automatisk til du sier dem opp i Google Play-kontoen din, og det kan du gjøre når som helst.",
       },
       {
-        q: "Går det på iPhone?",
+        q: "Kan jeg gjøre det på iPhone?",
         a: "Appen vår finnes bare for Android. På en iPhone med iOS 17 eller nyere kan WhatsApp selv gjøre om talemeldinger til tekst, også på norsk.",
       },
     ],
@@ -1748,7 +1748,7 @@ export const voicePages = {
     title: "Wiadomość głosowa na tekst: jak ją zamienić?",
     description: "WhatsApp na Androidzie nie zamienia polskich głosówek na tekst. Sprawdź, jakie są inne sposoby, co potrafią i gdzie mają ograniczenia.",
     h1: "Jak zamienić wiadomość głosową na tekst",
-    lead: "WhatsApp potrafi sam zamieniać wiadomości głosowe na tekst, ale na Androidzie nie po polsku. Możesz użyć napisów na żywo w telefonie, wypróbować przycisk w Telegramie albo udostępnić głosówkę takiej aplikacji jak ta i po prostu ją przeczytać.",
+    lead: "WhatsApp potrafi sam zamieniać wiadomości głosowe na tekst, ale na Androidzie nie po polsku. Możesz użyć napisów na żywo, jeśli Twój telefon ma je po polsku, wypróbować przycisk w Telegramie albo udostępnić głosówkę takiej aplikacji jak ta i po prostu ją przeczytać.",
     install: "Pobierz z Google Play",
     installNote: "Na Androida. Codziennie za darmo, z reklamami.",
     example: {
@@ -1761,19 +1761,19 @@ export const voicePages = {
     ways: [
       {
         name: "WhatsApp: na Androidzie bez polskiego",
-        text: "W sekcji Ustawienia > Czaty jest opcja „Transkrypcje wiadomości głosowych”. Na Androidzie WhatsApp podaje jednak tylko angielski, hiszpański, portugalski i rosyjski. Jeśli dostajesz wiadomości w jednym z tych języków, włącz ją, przytrzymaj wiadomość głosową, kliknij trzy kropki i wybierz „Transkrybuj”. Tekst powstaje na Twoim telefonie.",
+        text: "W sekcji Ustawienia > Czaty jest opcja „Transkrypcje wiadomości głosowych”. Na Androidzie WhatsApp podaje jednak tylko angielski, hiszpański, portugalski i rosyjski. Jeśli dostajesz wiadomości w jednym z tych języków, włącz tę opcję i wybierz język. Potem przytrzymaj wiadomość głosową, kliknij trzy kropki i wybierz „Transkrybuj”. Tekst powstaje na Twoim telefonie.",
       },
       {
         name: "Telegram: parę wiadomości tygodniowo za darmo",
-        text: "Kliknij →A przy wiadomości głosowej. Według Telegrama każdy może zamienić na tekst 2 wiadomości tygodniowo za darmo, a bez limitu działa to z Telegram Premium. Nie podano, jakie języki są obsługiwane, więc po prostu wypróbuj.",
+        text: "Kliknij →A przy wiadomości głosowej. Według Telegrama każdy może zamienić na tekst 2 wiadomości tygodniowo za darmo, a bez limitu działa to z Telegram Premium. Nie podano, jakie języki są obsługiwane, więc po prostu spróbuj.",
       },
       {
         name: "Wiadomości Google",
         text: "Otwórz czat i kliknij „Wyświetl transkrypcję” u góry wiadomości głosowej. Nie ma tej opcji? Zajrzyj w ustawieniach Wiadomości do sekcji „Transkrypcja wiadomości głosowych”. Na stronie pomocy Google nie podaje, jakich języków to dotyczy.",
       },
       {
-        name: "Napisy na żywo: po polsku, w każdej aplikacji",
-        text: "Naciśnij przycisk głośności, otwórz menu pod suwakiem, wybierz „Napisy na żywo” i odtwórz wiadomość. Działa to po polsku na Pixelu 6 i nowszych oraz na wybranych telefonach z Androidem 14 lub nowszym. Po pobraniu języka internet nie jest potrzebny. Wiadomość trzeba jednak odtworzyć do końca, a napisy nie są zapisywane.",
+        name: "Napisy na żywo: po polsku, w wielu aplikacjach",
+        text: "Naciśnij przycisk głośności, otwórz menu pod suwakiem, wybierz „Napisy na żywo” i odtwórz wiadomość. Działa to po polsku na Pixelach 6 i nowszych oraz na wybranych telefonach z Androidem 14 lub nowszym. Po pobraniu języka internet nie jest potrzebny. Wiadomość trzeba jednak odtworzyć do końca, a napisy nie są zapisywane.",
       },
       {
         name: "Prośba o podyktowanie",
@@ -1818,15 +1818,15 @@ export const voicePages = {
     plus: [
       "Wiadomości głosowe bez limitu (obowiązuje dzienny limit uczciwego korzystania)",
       "Wiadomości głosowe do 15 minut",
-      "Podsumuj: najważniejsze z wiadomości w kilku punktach",
+      "Podsumuj: to, co w wiadomości najważniejsze, w kilku punktach",
       "Bez reklam",
     ],
     plusPay:
-      "Wybierz pakiet 30 dni, za który płacisz raz, albo subskrypcję miesięczną lub roczną. Cenę w swojej walucie widzisz przed zakupem.",
-    plusAlt: "Wiadomość głosowa jako tekst, a pod nią najważniejsze w kilku punktach",
+      "Wybierz pakiet na 30 dni, za który płacisz raz, albo subskrypcję miesięczną lub roczną. Cenę w swojej walucie widzisz przed zakupem.",
+    plusAlt: "Wiadomość głosowa jako tekst, a pod nią to, co najważniejsze, w kilku punktach",
     privacyTitle: "Twoja prywatność",
     privacy: [
-      "Dźwięk trafia szyfrowanym połączeniem na nasz serwer. Serwer przekazuje go naszym dostawcom rozpoznawania mowy tylko po to, żeby powstał tekst: ElevenLabs, a w razie awarii Cloudflare. Nigdy nie zapisujemy dźwięku, a nasz serwer nie przechowuje też tekstu.",
+      "Dźwięk trafia szyfrowanym połączeniem na nasz serwer. Serwer przekazuje go naszym dostawcom rozpoznawania mowy tylko po to, żeby powstał tekst: ElevenLabs, a zapasowo Cloudflare. Nigdy nie zapisujemy dźwięku, a nasz serwer nie przechowuje też tekstu.",
       "Teksty są zapisane na Twoim telefonie i możesz je usunąć w każdej chwili.",
       "Bez konta i bez rejestracji.",
     ],
@@ -1855,7 +1855,7 @@ export const voicePages = {
       },
       {
         q: "Czy muszę coś anulować?",
-        a: "Pakietu 30 dni nie, kończy się sam. Subskrypcje odnawiają się automatycznie, dopóki nie anulujesz ich na swoim koncie Google Play. Możesz to zrobić w każdej chwili.",
+        a: "Pakietu na 30 dni nie, kończy się sam. Subskrypcje odnawiają się automatycznie, dopóki nie anulujesz ich na swoim koncie Google Play. Możesz to zrobić w każdej chwili.",
       },
       {
         q: "A na iPhonie?",
