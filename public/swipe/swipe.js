@@ -8,14 +8,16 @@ import { STRINGS } from "./strings.js";
 
 const PACKAGE = "com.saldosary.sahba";
 const STORE = `https://play.google.com/store/apps/details?id=${PACKAGE}`;
+const HOME = "sahba:///"; // the game's home screen, in every version
 const CARD_SECONDS = 20;
 const TYPES = { e: "emoji", q: "quiz", o: "odd", s: "scramble", m: "math" };
 const CODE = /^1(ar|de|en|es|fr|it|ja|ko|pt|tr)((?:[eqosm][0-9]{3}){5})([0-5])([0-9]{3})$/;
 
 /** The challenge in the page's address, or null when anything about it is wrong. */
 export function parseCode(search) {
-  const all = new URLSearchParams(search).getAll("c");
-  const m = all.length === 1 ? CODE.exec(all[0]) : null;
+  // Read as the game reads it (codeFromLink in src/game/challenge.ts): as written, without decoding %-signs.
+  const all = search.replace(/^\?/, "").split("&").filter((p) => p.startsWith("c="));
+  const m = all.length === 1 ? CODE.exec(all[0].slice(2)) : null;
   if (!m) return null;
   const cards = m[2].match(/.{4}/g).map((c) => ({ type: TYPES[c[0]], number: Number(c.slice(1)) }));
   const seconds = Number(m[4]);
@@ -95,11 +97,14 @@ function start() {
     b.addEventListener("click", onClick);
     return b;
   }
-  /** Opens the installed game, or its page in Google Play. `path` is what follows sahba:// */
-  function appButton(text, path, className = "sun") {
+  /** Opens the installed game, or its page in Google Play when nothing on the phone answers to `address`. */
+  function appButton(text, address, className = "sun") {
     const intent = android && !inApp;
+    const [scheme, rest] = address.split("://");
     const a = el("a", `tile ${className}`, intent ? text : t.store);
-    a.href = intent ? `intent://${path}#Intent;scheme=sahba;package=${PACKAGE};end` : STORE;
+    a.href = intent
+      ? `intent://${rest}#Intent;scheme=${scheme};package=${PACKAGE};S.browser_fallback_url=${encodeURIComponent(STORE)};end`
+      : STORE;
     return a;
   }
   function deck() {
@@ -122,18 +127,20 @@ function start() {
     show(
       "",
       el("div", "middle screen", deck(), el("p", "soft", t.appName), el("h1", "", t.today), el("p", "soft", t.tagline)),
-      el("div", "actions", appButton(t.play, "/"), el("p", "soft small", t.free)),
+      el("div", "actions", appButton(t.play, HOME), el("p", "soft small", t.free)),
     );
     return;
   }
 
-  const playPath = `swipe?c=${challenge.code}`;
+  // The web address, not sahba://swipe: only versions that know challenges (1.2.0 and later) answer to it. An older one
+  // would show an error screen for sahba://swipe; this way its player gets to Google Play and the update.
+  const link = `https://saeedmaldosary.com/swipe/?c=${challenge.code}`;
   const here = button(android ? "" : "sun", t.here, () => play(cards));
   let cards = null;
   here.classList.add("wait"); // keeps its place until the cards are here
   const intro = el("div", "actions");
-  if (android) intro.append(appButton(t.play, playPath), here, el("p", "soft small", t.again));
-  else intro.append(here, appButton(t.play, playPath, ""), el("p", "soft small", t.free));
+  if (android) intro.append(appButton(t.play, link), here, el("p", "soft small", t.again));
+  else intro.append(here, appButton(t.play, link, ""), el("p", "soft small", t.free));
   show("", el("div", "middle screen", deck(), el("p", "soft", t.appName), el("p", "", t.friend(num, challenge.score, challenge.seconds)), el("h1", "", t.beat)), intro);
 
   // Only these five cards are fetched. Without them the page is still a page with a button to the game.
@@ -219,7 +226,7 @@ function start() {
         el("h1", "", order > 0 ? t.win : order < 0 ? t.lose : t.draw),
         el("div", "scores", tile(t.you, { score, seconds }, order > 0), tile(t.them, challenge, order < 0)),
       ),
-      el("div", "actions", appButton(t.more, "/"), el("p", "soft small", t.free)),
+      el("div", "actions", appButton(t.more, HOME), el("p", "soft small", t.free)),
     );
   }
 }

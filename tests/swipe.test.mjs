@@ -38,6 +38,7 @@ test("refuses everything else", () => {
     "score 6": `?c=${GOOD.replace("4038", "6038")}`,
     "0 seconds": `?c=${GOOD.replace("4038", "4000")}`,
     "101 seconds": `?c=${GOOD.replace("4038", "4101")}`,
+    "not as the game writes it": `?c=%31${GOOD.slice(1)}`,
     capitals: `?c=${GOOD.toUpperCase()}`,
     "line break at the end": `?c=${GOOD}%0A`,
     longer: `?c=${GOOD}0`,
@@ -45,6 +46,20 @@ test("refuses everything else", () => {
     "other digits": `?c=${GOOD.replace("4038", "4٠٣٨")}`,
   };
   for (const [name, search] of Object.entries(bad)) assert.equal(parseCode(search), null, name);
+});
+
+test("a c without a value is not a second code", () => {
+  assert.equal(parseCode(`?c&c=${GOOD}`)?.code, GOOD);
+});
+
+test("assetlinks.json names the game and one SHA-256 fingerprint", () => {
+  const links = JSON.parse(readFileSync(new URL("../public/.well-known/assetlinks.json", import.meta.url), "utf8"));
+  assert.equal(links.length, 1);
+  assert.deepEqual(links[0].relation, ["delegate_permission/common.handle_all_urls"]);
+  assert.equal(links[0].target.namespace, "android_app");
+  assert.equal(links[0].target.package_name, "com.saldosary.sahba");
+  assert.equal(links[0].target.sha256_cert_fingerprints.length, 1);
+  assert.match(links[0].target.sha256_cert_fingerprints[0], /^[0-9A-F]{2}(:[0-9A-F]{2}){31}$/);
 });
 
 test("more right answers win, then fewer seconds", () => {

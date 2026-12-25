@@ -32,7 +32,7 @@ npm run build      # static export in out/
   link format is `docs/challenge-link.md` in the game's repo). `scripts/swipe-cards.mjs` runs after the build and writes one file
   per card from `src/data/swipe/`, copies of the game's decks: copy them again when the game's decks change. `npm test` checks the
   reading of links. Nothing else may live under `/swipe`: the app takes those addresses
-- `public/.well-known/assetlinks.json` lets Android open those links in the game: it needs the SHA-256 of the app signing key
+- `public/.well-known/assetlinks.json` lets Android open those links in the game: it holds the SHA-256 of the app signing key
   (Play Console, App integrity)
 - Page metadata, link-preview tags and structured data: `root-shell.tsx`
 - Static files in `public/`: `favicon.svg`, the link-preview cards `og-en.jpg` / `og-ar.jpg`
