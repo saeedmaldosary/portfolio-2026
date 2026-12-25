@@ -20,6 +20,9 @@ npm run build      # static export in out/
 - Routes: `src/app/(en)/page.tsx` (English) and `src/app/(ar)/ar/page.tsx` (Arabic, RTL). Each has its own layout,
   which picks that language's font (Geist for English, Almarai for Arabic) and passes it to `root-shell.tsx`,
   so a page only downloads the fonts it uses
+- Voice-note app pages in ten languages, `/nassuh/<lang>/`: texts in `src/lib/voice-app.ts`, page in
+  `src/components/site/voice-app-page.tsx`, pictures in `public/nassuh/<lang>/`. The facts come from the app's store texts
+  (`store/listing.md` and `store/listing-languages.md` in the nassuh-app repo): change both together
 - Page metadata, link-preview tags and structured data: `root-shell.tsx`
 - Static files in `public/`: `favicon.svg`, the link-preview cards `og-en.jpg` / `og-ar.jpg`
   (shown when the link is shared; regenerate them if the name, title or photo changes), `robots.txt`, `sitemap.xml`
