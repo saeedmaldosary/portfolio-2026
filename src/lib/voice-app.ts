@@ -1,7 +1,10 @@
-// Texts of the voice-note app's pages (/nassuh/<lang>/), one per store language.
-// Facts come only from the checked store texts: nassuh-app, store/listing.md and store/listing-languages.md.
+// Texts of the voice-note app's pages (/nassuh/<lang>/), one per store language. Each page first answers the question people
+// search for, how to get a voice message as text, and that answer differs by language: what WhatsApp or Live Caption can do does.
+// Facts about the app come only from the checked store texts (nassuh-app, store/listing.md and store/listing-languages.md) and
+// the privacy page. Facts about other companies were read in the pages under "sources" on 25 December 2026: when they change,
+// change the text and the date in "sourcesTitle".
 // The French text has no-break spaces before ? ! : » and after «: keep them.
-// Rules: no prices, no other chat app by name, no "best", no ratings; only the Arabic page says «نصّه».
+// Rules: no prices, no "best", no ratings; other companies by name only to describe what their own apps do; only the Arabic page says «نصّه».
 
 export type VoicePage = {
   hreflang: string; // also the utm_campaign and the hl of the Google Play link
@@ -15,10 +18,17 @@ export type VoicePage = {
   install: string;
   installNote: string;
   example: { label: string; time: string; text: string }; // the invented note of the store pictures
+  /** The answer to the page's question: every way to do it, also without the app. */
+  waysTitle: string;
+  waysIntro: string;
+  ways: { name: string; text: string }[];
+  sourcesTitle: string;
+  sources: { name: string; url: string }[]; // where the statements about other companies were checked
+  independent: string;
   stepsTitle: string;
   steps: [string, string, string];
   stepsMore: string;
-  stepsAlt?: string; // the three pictures are optional: the English store pictures show the Arabic app
+  stepsAlt: string;
   doesTitle: string;
   does: string[];
   freeTitle: string;
@@ -26,13 +36,13 @@ export type VoicePage = {
   plusTitle: string;
   plus: string[];
   plusPay: string;
-  plusAlt?: string;
+  plusAlt: string;
   privacyTitle: string;
   privacy: string[];
   privacyLink: string;
-  privacyAlt?: string;
   faqTitle: string;
   faq: { q: string; a: string }[];
+  closing: string; // above the last install button
   languagesTitle: string;
   madeBy: string;
 };
@@ -44,11 +54,10 @@ export const voicePages = {
     ogLocale: "en_US",
     langName: "English",
     appName: "Transcribe Voice Notes to Text",
-    title: "Voice Message to Text: Android App to Transcribe Voice Notes",
-    description:
-      "Turn a voice message into text on Android. Share the voice note from your chat app and read it instead. 5 notes a day are free, with no account.",
-    h1: "Turn voice messages into text",
-    lead: "Got a long voice note while you’re in a meeting, or somewhere you can’t listen? Share it to this app and read it instead. Text usually appears in seconds.",
+    title: "How to Turn a Voice Message into Text on Android",
+    description: "WhatsApp, Telegram and Android can turn some voice messages into text. See what works on your phone, where each way stops, and a free app for the rest.",
+    h1: "How to turn a voice message into text",
+    lead: "Check your chat app first: WhatsApp and Telegram can write out voice messages themselves, within limits. If yours can’t, share the voice message to a transcription app like this one and read it instead.",
     install: "Get it on Google Play",
     installNote: "For Android. Free to use every day, with ads.",
     example: {
@@ -56,9 +65,46 @@ export const voicePages = {
       time: "0:18",
       text: "Hey! Just landed, the flight was a bit late. Can you pick me up from Terminal 5 around 8? If you’re busy, no worries, I’ll grab a taxi. Oh, and Mom says dinner is at her place on Friday.",
     },
-    stepsTitle: "How to turn a voice message into text",
+    waysTitle: "Six ways to read a voice message",
+    waysIntro: "Start with what is already on your phone. It may be all you need.",
+    ways: [
+      {
+        name: "WhatsApp: built in for English",
+        text: "Go to Settings > Chats, turn on Voice message transcripts and choose your language. Then touch and hold a voice message, tap the three dots and choose Transcribe. The text is made on your phone, so nobody else sees it. On Android it covers only English, Portuguese, Spanish and Russian.",
+      },
+      {
+        name: "Telegram: a couple a week for free",
+        text: "Tap the →A button on the voice message. Telegram announced 2 messages a week for everyone; unlimited use comes with Telegram Premium.",
+      },
+      {
+        name: "Google Messages",
+        text: "Open the chat and tap View transcript at the top of the voice message. Not there? Look under Messages settings > Voice message transcription.",
+      },
+      {
+        name: "Live Caption: any app, while it plays",
+        text: "Press a volume button, tap the menu under the slider, then Live Caption, and play the message. The words appear on screen, even without internet once the language is downloaded. But you have to play the message to the end, and the captions are not saved. Pixel phones have it, and some other Android phones.",
+      },
+      {
+        name: "Ask the sender to dictate",
+        text: "Most phone keyboards have a microphone key that types what you say. For the friend who always sends five minutes of audio, it is just as quick, and you get normal text.",
+      },
+      {
+        name: "A transcription app",
+        text: "Worth it when your chat app has no transcripts, when the language isn’t covered, or when you want text you can copy and keep. The steps for ours are below.",
+      },
+    ],
+    sourcesTitle: "Checked on December 25, 2026, in the help pages of",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google Messages", url: "https://support.google.com/messages/answer/6080324?hl=en" },
+      { name: "Live Caption", url: "https://support.google.com/accessibility/android/answer/9350862?hl=en" },
+    ],
+    independent: "These features change, and phones differ. Our app is independent: none of the companies named here makes or endorses it.",
+    stepsTitle: "With this app, in three steps",
     steps: ["Long-press the voice note in your chat app", "Tap Share", "Pick Voice to Text, and the text appears"],
     stepsMore: "You can also pick an audio file from your phone, or record inside the app.",
+    stepsAlt: "The app’s home screen with the three steps to transcribe a voice note from a chat",
     doesTitle: "What the app does",
     does: [
       "Speech to text in English, Spanish, French, Hindi, Urdu, Turkish, Arabic and more. The language is detected for you.",
@@ -82,14 +128,14 @@ export const voicePages = {
     ],
     plusPay:
       "Take a 30-day pass, paid once, or subscribe monthly or yearly. You see the price in your currency before you buy.",
+    plusAlt: "A voice note as text, with its key points in a few bullets underneath",
     privacyTitle: "Your privacy",
     privacy: [
-      "Audio is sent over the internet to be turned into text. Our server doesn’t keep the audio or the text.",
+      "Audio goes over an encrypted connection to our server, which passes it to our speech-to-text providers only to produce the text: ElevenLabs, with Cloudflare as a backup. We never store the audio, and our server doesn’t keep the text.",
       "Your transcripts are saved on your phone, and you can delete them any time.",
       "No account and no sign-up.",
     ],
     privacyLink: "Read the privacy policy",
-    privacyAlt: "Private by design: audio deleted after transcribing, transcripts stay on your phone, no account",
     faqTitle: "Questions and answers",
     faq: [
       {
@@ -109,7 +155,12 @@ export const voicePages = {
         q: "Do I have to cancel anything?",
         a: "Not with the 30-day pass: it ends by itself. Subscriptions renew automatically until you cancel in your store account, which you can do any time.",
       },
+      {
+        q: "Is there a way on iPhone?",
+        a: "Our app is for Android only. On iPhone, WhatsApp can transcribe voice messages itself from iOS 16, and in more languages than on Android.",
+      },
     ],
+    closing: "Turn voice messages into text",
     languagesTitle: "This page in other languages",
     madeBy: "Made by Saeed Aldosary",
   },
@@ -119,11 +170,10 @@ export const voicePages = {
     ogLocale: "ar_SA",
     langName: "العربية",
     appName: "نصّه: تحويل الصوت إلى نص مكتوب",
-    title: "تحويل الصوت إلى نص: تطبيق نصّه يكتب لك الفويس",
-    description:
-      "حوّل الفويس والرسائل الصوتية إلى نص مكتوب على جوالك الأندرويد. يفهم السعودي والخليجي وباقي اللهجات. ٥ فويسات مجانية كل يوم وبدون حساب.",
-    h1: "حوّل الفويس إلى نص مكتوب",
-    lead: "جاك فويس طويل وأنت في اجتماع؟ أو في مكان ما تقدر تسمع فيه؟ شاركه مع نصّه واقرأه بدل ما تسمعه. غالبًا يطلع لك النص في ثواني.",
+    title: "كيف تحوّل الفويس إلى نص مكتوب على الأندرويد",
+    description: "واتساب على الأندرويد ما يكتب الفويس بالعربي للحين. هذي الطرق اللي تنفع فعلًا، من تيليجرام إلى التطبيقات، وحدود كل طريقة، وكيف تقرأ الفويس بدل ما تسمعه.",
+    h1: "كيف تحوّل الفويس إلى نص مكتوب",
+    lead: "واتساب عنده ميزة تكتب الرسائل الصوتية، بس على الأندرويد ما تدعم العربي. تقدر تجرّب زر التحويل في تيليجرام، أو تشارك الفويس مع تطبيق مثل نصّه وتقرأه.",
     install: "حمّله من Google Play",
     installNote: "لجوالات أندرويد. مجاني كل يوم، وفيه إعلانات.",
     example: {
@@ -131,7 +181,38 @@ export const voicePages = {
       time: "٠:٢٢",
       text: "السلام عليكم، شلونك؟ إن شاء الله تكون بخير. بس حبيت أقولك إن الاجتماع بكرة صار الساعة عشر الصبح بدل تسعة، ولا تنسى تجيب معك الأوراق اللي اتفقنا عليها.",
     },
-    stepsTitle: "كيف تحوّل الفويس إلى نص",
+    waysTitle: "وش الطرق الموجودة؟",
+    waysIntro: "شف أول وش موجود في جوالك، يمكن يكفيك.",
+    ways: [
+      {
+        name: "واتساب: على الأندرويد بدون عربي",
+        text: "فيه ميزة «تفريغ الرسائل الصوتية»، وتشغّلها من إعدادات واتساب، قسم الدردشات. بس على الأندرويد ما تدعم إلا الإنجليزي والبرتغالي والإسباني والروسي. إذا يجيك فويس بالإنجليزي فهي تنفعك، والنص يطلع داخل جوالك.",
+      },
+      {
+        name: "تيليجرام: كم فويس مجاني في الأسبوع",
+        text: "اضغط زر ‎→A‎ على الرسالة الصوتية. تيليجرام أعلن رسالتين في الأسبوع للكل، وبلا حدود مع Telegram Premium. وما وضّح أي لغات يفهمها، فجرّبه بنفسك.",
+      },
+      {
+        name: "النسخ النصي التلقائي: للإنجليزي ولغات ثانية",
+        text: "ميزة من Google موجودة في جوالات Pixel وبعض جوالات الأندرويد. تكتب لك الكلام على الشاشة والصوت شغّال، في أي تطبيق وبدون إنترنت. بس العربي مو من لغاتها، والنص ما ينحفظ.",
+      },
+      {
+        name: "اطلب من المرسل يملي رسالته",
+        text: "أغلب كيبوردات الجوال فيها زر مايك يكتب اللي تقوله. اللي ما يحب يكتب يقدر يملي رسالته، وتوصلك نص جاهز.",
+      },
+      {
+        name: "تطبيق يحوّل الصوت إلى نص",
+        text: "ينفعك إذا الفويس بالعربي أو بلهجة، أو إذا تبي تنسخ النص وتحتفظ فيه. وخطوات نصّه تحت.",
+      },
+    ],
+    sourcesTitle: "راجعناها يوم ٢٥ ديسمبر ٢٠٢٦ في صفحات المساعدة عند",
+    sources: [
+      { name: "واتساب", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "تيليجرام", url: "https://telegram.org/blog/similar-channels" },
+      { name: "النسخ النصي التلقائي", url: "https://support.google.com/accessibility/android/answer/9350862?hl=ar" },
+    ],
+    independent: "هالمزايا تتغير وتختلف من جوال لجوال. ونصّه تطبيق مستقل، ما سوّته ولا أوصت فيه أي شركة من الشركات المذكورة.",
+    stepsTitle: "مع نصّه في ثلاث خطوات",
     steps: ["اضغط مطوّل على الفويس في تطبيق المحادثة", "اختر «مشاركة»", "اختر «نصّه»، ويطلع لك النص"],
     stepsMore: "وتقدر كمان تختار ملف صوت من جوالك، أو تسجّل فويس داخل التطبيق.",
     stepsAlt: "شاشة نصّه الرئيسية وفيها خطوات تحويل الفويس من المحادثة",
@@ -156,7 +237,7 @@ export const voicePages = {
     plusAlt: "فويس مكتوب في نصّه وتحته الزبدة في نقاط",
     privacyTitle: "خصوصيتك",
     privacy: [
-      "الصوت ينرسل عبر الإنترنت عشان يتحول لنص، وخادمنا ما يحفظ الصوت ولا النص.",
+      "ينرسل الصوت عبر اتصال مشفّر إلى خادمنا، وخادمنا يرسله لمزوّدي تحويل الكلام إلى نص لغرض واحد هو استخراج النص: ElevenLabs، و Cloudflare كبديل احتياطي. ما نحفظ الصوت أبدًا، وخادمنا ما يحتفظ بالنص.",
       "النصوص محفوظة في جوالك، وتحذفها متى ما تبي.",
       "بدون حساب ولا تسجيل.",
     ],
@@ -174,7 +255,12 @@ export const voicePages = {
         q: "لازم ألغي شي بعد ما أدفع؟",
         a: "باقة ٣٠ يوم تخلص لحالها وما تحتاج تلغي شي. أما الاشتراك فيتجدد تلقائيًا لين تلغيه من حسابك في المتجر، وتقدر تلغيه متى ما تبي.",
       },
+      {
+        q: "وش عن الآيفون؟",
+        a: "نصّه للأندرويد بس. وعلى الآيفون، واتساب نفسه يكتب الرسائل الصوتية من iOS 16 وفوق، والعربي من ضمن اللغات.",
+      },
     ],
+    closing: "اقرأ الفويس بدل ما تسمعه",
     languagesTitle: "الصفحة بلغات ثانية",
     madeBy: "من تطوير سعيد الدوسري",
   },
@@ -184,11 +270,10 @@ export const voicePages = {
     ogLocale: "de_DE",
     langName: "Deutsch",
     appName: "Sprachnachrichten in Text",
-    title: "Sprachnachricht in Text umwandeln: App für Android",
-    description:
-      "Sprachnachrichten in Text umwandeln: aus deiner Chat-App teilen und einfach lesen. 5 Sprachnachrichten am Tag kostenlos, ohne Konto. Für Android.",
-    h1: "Sprachnachrichten in Text umwandeln",
-    lead: "Eine lange Sprachnachricht, und du sitzt im Meeting oder kannst gerade nicht zuhören? Teile sie mit dieser App und lies sie einfach. Der Text ist meist in Sekunden da.",
+    title: "Sprachnachricht in Text umwandeln: So geht’s auf Android",
+    description: "WhatsApp wandelt auf Android keine deutschen Sprachnachrichten in Text um. Welche Wege es trotzdem gibt, was sie können und wo ihre Grenzen liegen.",
+    h1: "Sprachnachricht in Text umwandeln",
+    lead: "WhatsApp kann Sprachnachrichten selbst in Text umwandeln, auf Android aber nicht auf Deutsch. Es gibt andere Wege: Telegram, die automatischen Untertitel deines Handys oder eine App wie diese, mit der du die Nachricht teilst und dann liest.",
     install: "Bei Google Play laden",
     installNote: "Für Android. Jeden Tag kostenlos nutzbar, mit Werbung.",
     example: {
@@ -196,7 +281,43 @@ export const voicePages = {
       time: "0:18",
       text: "Hey, ich bin gerade gelandet, der Flug hatte etwas Verspätung. Kannst du mich gegen acht am Ausgang B abholen? Sonst nehme ich einfach ein Taxi. Ach ja, am Freitag essen wir alle bei Mama.",
     },
-    stepsTitle: "So wird aus der Sprachnachricht Text",
+    waysTitle: "Welche Möglichkeiten du hast",
+    waysIntro: "Schau zuerst, was dein Handy schon kann. Vielleicht reicht dir das.",
+    ways: [
+      {
+        name: "WhatsApp: auf Android ohne Deutsch",
+        text: "Unter Einstellungen > Chats gibt es „Transkripte von Sprachnachrichten“. Auf Android nennt WhatsApp dafür aber nur Englisch, Portugiesisch, Spanisch und Russisch. Für Nachrichten in diesen Sprachen: einschalten, Sprachnachricht gedrückt halten, auf die drei Punkte tippen und „Transkribieren“ wählen.",
+      },
+      {
+        name: "Telegram: ein paar pro Woche gratis",
+        text: "Tippe an der Sprachnachricht auf →A. Laut Telegram sind 2 Nachrichten pro Woche für alle kostenlos, unbegrenzt geht es mit Telegram Premium. Welche Sprachen gehen, steht dort nicht: einfach ausprobieren.",
+      },
+      {
+        name: "Google Messages",
+        text: "Öffne den Chat und tippe oben an der Sprachnachricht auf „Transkript anzeigen“. Fehlt das, sieh in den Einstellungen für Messages unter „Transkript von Sprachnachrichten“ nach.",
+      },
+      {
+        name: "Automatische Untertitel: in jeder App",
+        text: "Lautstärketaste drücken, das Menü unter dem Regler öffnen, „Automatische Untertitel“ antippen und die Nachricht abspielen. Das geht auf Deutsch und, sobald das Sprachpaket geladen ist, ohne Internet. Du musst die Nachricht aber ganz abspielen, und der Text wird nicht gespeichert. Die Funktion gibt es auf Pixel-Handys ab Pixel 4 und auf einigen anderen Android-Handys.",
+      },
+      {
+        name: "Um getippten Text bitten",
+        text: "Die meisten Handytastaturen haben eine Mikrofontaste, die Gesprochenes mitschreibt. Wer lieber redet als tippt, kann so diktieren, und bei dir kommt normaler Text an.",
+      },
+      {
+        name: "Eine Transkriptions-App",
+        text: "Lohnt sich, wenn deine Chat-App kein Deutsch umwandelt oder wenn du den Text kopieren und behalten willst. Wie es mit unserer geht, steht weiter unten.",
+      },
+    ],
+    sourcesTitle: "Geprüft am 25. Dezember 2026 in den Hilfeseiten von",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google Messages", url: "https://support.google.com/messages/answer/6080324?hl=de" },
+      { name: "Automatische Untertitel", url: "https://support.google.com/accessibility/android/answer/9350862?hl=de" },
+    ],
+    independent: "Solche Funktionen ändern sich und sind nicht auf jedem Handy gleich. Unsere App ist unabhängig: Keines der genannten Unternehmen steht hinter ihr oder empfiehlt sie.",
+    stepsTitle: "Mit dieser App: drei Schritte",
     steps: [
       "Halte die Sprachnachricht in deiner Chat-App gedrückt",
       "Tippe auf „Teilen“",
@@ -230,7 +351,7 @@ export const voicePages = {
     plusAlt: "Eine Sprachnachricht als Text, darunter das Wichtigste in Stichpunkten",
     privacyTitle: "Deine Privatsphäre",
     privacy: [
-      "Das Audio wird über das Internet gesendet, um es in Text umzuwandeln. Unser Server behält weder Audio noch Text.",
+      "Das Audio geht verschlüsselt an unseren Server. Er gibt es nur zum Umwandeln an unsere Dienstleister für Spracherkennung weiter: ElevenLabs, ersatzweise Cloudflare. Wir speichern das Audio nie, und unser Server behält auch den Text nicht.",
       "Deine Texte sind auf deinem Handy gespeichert, und du kannst sie jederzeit löschen.",
       "Kein Konto und keine Anmeldung.",
     ],
@@ -257,7 +378,12 @@ export const voicePages = {
         q: "Muss ich etwas kündigen?",
         a: "Beim 30-Tage-Paket nicht, es endet von selbst. Abos verlängern sich automatisch, bis du sie in deinem Store-Konto kündigst. Das geht jederzeit.",
       },
+      {
+        q: "Geht das auch auf dem iPhone?",
+        a: "Unsere App gibt es nur für Android. Auf dem iPhone kann WhatsApp Sprachnachrichten ab iOS 16 selbst umwandeln, dort auch auf Deutsch.",
+      },
     ],
+    closing: "Lies deine Sprachnachrichten einfach",
     languagesTitle: "Diese Seite in anderen Sprachen",
     madeBy: "Entwickelt von Saeed Aldosary",
   },
@@ -267,11 +393,10 @@ export const voicePages = {
     ogLocale: "fr_FR",
     langName: "Français",
     appName: "Transcrire un vocal en texte",
-    title: "Transcrire un message vocal en texte : appli Android",
-    description:
-      "Transcrivez un message vocal en texte sur Android : partagez-le depuis votre messagerie et lisez-le. 5 vocaux gratuits par jour, sans compte.",
-    h1: "Transcrivez vos messages vocaux en texte",
-    lead: "Un long message vocal en pleine réunion, ou là où vous ne pouvez pas l’écouter ? Partagez-le avec cette appli et lisez-le. Le texte s’affiche en général en quelques secondes.",
+    title: "Transcrire un message vocal en texte sur Android",
+    description: "Sur Android, WhatsApp ne transcrit pas les vocaux en français. Ce qui marche : Telegram, sous-titres instantanés ou appli gratuite, avec leurs limites.",
+    h1: "Comment transcrire un message vocal en texte",
+    lead: "WhatsApp sait transcrire les vocaux, mais pas en français sur Android. Il reste d’autres solutions : Telegram, les sous-titres instantanés du téléphone, ou une appli comme celle-ci, avec laquelle vous partagez le vocal pour le lire.",
     install: "Télécharger sur Google Play",
     installNote: "Pour Android. Utilisable gratuitement chaque jour, avec des publicités.",
     example: {
@@ -279,7 +404,43 @@ export const voicePages = {
       time: "0:18",
       text: "Coucou, je viens d’atterrir, le vol a eu un peu de retard. Tu peux passer me prendre vers 20 h, sortie B ? Sinon, pas de souci, je prends un taxi. Ah, et vendredi, on dîne tous chez maman.",
     },
-    stepsTitle: "Comment transcrire un message vocal",
+    waysTitle: "Les solutions, une par une",
+    waysIntro: "Regardez d’abord ce que votre téléphone sait déjà faire. Cela suffit peut-être.",
+    ways: [
+      {
+        name: "WhatsApp : pas en français sur Android",
+        text: "L’option « Transcriptions de messages vocaux » se trouve dans Paramètres > Discussions. Sur Android, WhatsApp n’y propose que l’anglais, l’espagnol, le portugais et le russe. Pour un vocal dans une de ces langues : activez l’option, appuyez longuement sur le message, touchez les trois points, puis « Transcrire ».",
+      },
+      {
+        name: "Telegram : quelques vocaux gratuits",
+        text: "Touchez le bouton →A sur le message vocal. Telegram annonce 2 messages par semaine pour tout le monde ; sans limite, c’est avec Telegram Premium. Les langues prises en charge ne sont pas précisées : faites un essai.",
+      },
+      {
+        name: "Google Messages",
+        text: "Ouvrez la conversation et touchez « Afficher la transcription » en haut du message vocal. Rien ne s’affiche ? Vérifiez « Transcription des messages vocaux » dans les paramètres de Messages.",
+      },
+      {
+        name: "Sous-titres instantanés : dans toutes les applis",
+        text: "Appuyez sur une touche de volume, ouvrez le menu sous le curseur, touchez « Sous-titres instantanés », puis lancez le vocal. Cela marche en français et, une fois la langue téléchargée, sans Internet. En revanche, il faut lire le vocal jusqu’au bout, et le texte n’est pas conservé. La fonction existe sur les Pixel à partir du Pixel 4 et sur certains autres téléphones Android.",
+      },
+      {
+        name: "Demander un message dicté",
+        text: "La plupart des claviers de téléphone ont une touche micro qui écrit ce que l’on dit. Vos amis bavards peuvent dicter au lieu d’enregistrer, et vous recevez du texte.",
+      },
+      {
+        name: "Une appli de transcription",
+        text: "Utile si votre messagerie ne transcrit pas le français, ou si vous voulez copier et garder le texte. Le mode d’emploi de la nôtre est juste en dessous.",
+      },
+    ],
+    sourcesTitle: "Vérifié le 25 décembre 2026 dans les pages d’aide de",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google Messages", url: "https://support.google.com/messages/answer/6080324?hl=fr" },
+      { name: "Sous-titres instantanés", url: "https://support.google.com/accessibility/android/answer/9350862?hl=fr" },
+    ],
+    independent: "Ces fonctions évoluent et varient selon les téléphones. Notre appli est indépendante : aucune des entreprises citées ne l’édite ni ne la recommande.",
+    stepsTitle: "Avec cette appli, en trois étapes",
     steps: [
       "Appuyez longuement sur le message vocal dans votre appli de messagerie",
       "Touchez « Partager »",
@@ -313,7 +474,7 @@ export const voicePages = {
     plusAlt: "Un message vocal transcrit, avec l’essentiel en quelques points en dessous",
     privacyTitle: "Votre vie privée",
     privacy: [
-      "L’audio est envoyé par Internet pour être transformé en texte. Notre serveur ne garde ni l’audio ni le texte.",
+      "L’audio est envoyé par une connexion chiffrée à notre serveur, qui le transmet à nos prestataires de reconnaissance vocale dans le seul but d’obtenir le texte : ElevenLabs, et Cloudflare en secours. Nous ne stockons jamais l’audio, et notre serveur ne garde pas le texte.",
       "Vos textes sont enregistrés sur votre téléphone, et vous pouvez les supprimer à tout moment.",
       "Sans compte ni inscription.",
     ],
@@ -340,7 +501,12 @@ export const voicePages = {
         q: "Faut-il annuler quelque chose ?",
         a: "Pas avec le forfait 30 jours : il s’arrête tout seul. Les abonnements se renouvellent automatiquement jusqu’à ce que vous les annuliez dans votre compte de la boutique, ce que vous pouvez faire à tout moment.",
       },
+      {
+        q: "Et sur iPhone ?",
+        a: "Notre appli existe seulement pour Android. Sur iPhone, à partir d’iOS 16, WhatsApp transcrit lui-même les messages vocaux, y compris en français.",
+      },
     ],
+    closing: "Lisez vos messages vocaux",
     languagesTitle: "Cette page dans d’autres langues",
     madeBy: "Créée par Saeed Aldosary",
   },
@@ -350,11 +516,10 @@ export const voicePages = {
     ogLocale: "es_419",
     langName: "Español",
     appName: "Transcribir audios a texto",
-    title: "Transcribir audios a texto: app Android para notas de voz",
-    description:
-      "Pasa notas de voz a texto en Android: comparte el audio desde tu app de chat y léelo. 5 notas de voz gratis al día, sin cuenta ni registro.",
-    h1: "Transcribe tus audios a texto",
-    lead: "¿Te llegó una nota de voz larga en plena reunión o en un lugar donde no puedes escuchar? Compártela con esta app y léela. El texto suele aparecer en segundos.",
+    title: "Cómo pasar un audio a texto en Android",
+    description: "WhatsApp ya transcribe audios en español en Android. Te contamos cómo activarlo, qué hacen Telegram y el propio teléfono, y cuándo conviene una app gratuita.",
+    h1: "Cómo pasar un audio a texto",
+    lead: "Si el audio te llegó por WhatsApp, quizá no necesites nada más: puede transcribirlo en español, solo hay que activarlo. Para otras apps y otros idiomas, comparte el audio con una app como esta y léelo.",
     install: "Descargar en Google Play",
     installNote: "Para Android. Gratis todos los días, con anuncios.",
     example: {
@@ -362,7 +527,43 @@ export const voicePages = {
       time: "0:18",
       text: "¡Hola! Acabo de aterrizar, el vuelo se retrasó un poco. ¿Puedes pasar por mí como a las ocho, en la salida B? Si no puedes, no te preocupes, tomo un taxi. Ah, y el viernes cenamos todos en casa de mamá.",
     },
-    stepsTitle: "Cómo pasar una nota de voz a texto",
+    waysTitle: "Seis formas de leer un audio",
+    waysIntro: "Empieza por lo que tu teléfono ya trae. Puede que te alcance.",
+    ways: [
+      {
+        name: "WhatsApp: ya lo hace en español",
+        text: "Entra a Ajustes > Chats, activa “Transcripciones de mensajes de voz” y elige el idioma. Después mantén presionado un audio, toca los tres puntos y elige “Transcribir”. El texto se genera en tu teléfono. En Android solo funciona con español, inglés, portugués y ruso.",
+      },
+      {
+        name: "Telegram: un par por semana gratis",
+        text: "Toca el botón →A en el mensaje de voz. Telegram anunció 2 mensajes por semana para todos; sin límite, con Telegram Premium. No aclara qué idiomas reconoce, así que haz la prueba.",
+      },
+      {
+        name: "Mensajes de Google",
+        text: "Abre el chat y toca “Ver transcripción” en el mensaje de voz. Si no aparece, búscala en la configuración de Mensajes, en “Transcripción de mensajes de voz”.",
+      },
+      {
+        name: "Subtitulado instantáneo: en cualquier app",
+        text: "Presiona un botón de volumen, abre el menú debajo del control, toca “Subtitulado instantáneo” y reproduce el audio. Funciona en español y, una vez descargado el idioma, sin internet. Eso sí, tienes que reproducirlo completo y el texto no se guarda. Está en los Pixel desde el Pixel 4 y en algunos otros teléfonos Android.",
+      },
+      {
+        name: "Pedir que te lo dicten",
+        text: "Casi todos los teclados del celular tienen un micrófono que escribe lo que dices. Quien prefiere hablar puede dictar el mensaje, y a ti te llega como texto.",
+      },
+      {
+        name: "Una app para transcribir",
+        text: "Sirve cuando tu app de chat no transcribe, cuando el audio está en otro idioma o cuando quieres copiar y guardar el texto. Los pasos con la nuestra están más abajo.",
+      },
+    ],
+    sourcesTitle: "Revisado el 25 de diciembre de 2026 en las páginas de ayuda de",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Mensajes de Google", url: "https://support.google.com/messages/answer/6080324?hl=es-419" },
+      { name: "Subtitulado instantáneo", url: "https://support.google.com/accessibility/android/answer/9350862?hl=es-419" },
+    ],
+    independent: "Estas funciones cambian y dependen del teléfono. Nuestra app es independiente: ninguna de las empresas nombradas la hace ni la recomienda.",
+    stepsTitle: "Con esta app, en tres pasos",
     steps: [
       "Mantén presionada la nota de voz en tu app de chat",
       "Toca “Compartir”",
@@ -396,7 +597,7 @@ export const voicePages = {
     plusAlt: "Una nota de voz en texto y, debajo, lo más importante en pocos puntos",
     privacyTitle: "Tu privacidad",
     privacy: [
-      "El audio se envía por internet para convertirlo en texto. Nuestro servidor no guarda el audio ni el texto.",
+      "El audio viaja por una conexión cifrada a nuestro servidor, que lo pasa a nuestros proveedores de voz a texto solo para obtener el texto: ElevenLabs y, como respaldo, Cloudflare. Nunca almacenamos el audio, y nuestro servidor no guarda el texto.",
       "Tus textos se guardan en tu teléfono y puedes borrarlos cuando quieras.",
       "Sin cuenta ni registro.",
     ],
@@ -423,7 +624,12 @@ export const voicePages = {
         q: "¿Tengo que cancelar algo?",
         a: "Con el pase de 30 días, no: termina solo. Las suscripciones se renuevan automáticamente hasta que las canceles en tu cuenta de la tienda, y puedes hacerlo cuando quieras.",
       },
+      {
+        q: "¿Y en iPhone?",
+        a: "Nuestra app es solo para Android. En iPhone, WhatsApp transcribe los mensajes de voz por su cuenta desde iOS 16, también en español.",
+      },
     ],
+    closing: "Lee tus audios en vez de escucharlos",
     languagesTitle: "Esta página en otros idiomas",
     madeBy: "Creada por Saeed Aldosary",
   },
@@ -433,11 +639,10 @@ export const voicePages = {
     ogLocale: "pt_BR",
     langName: "Português (Brasil)",
     appName: "Transcrever áudio em texto",
-    title: "Transcrever áudio em texto: app para Android",
-    description:
-      "Transforme áudios em texto no Android: compartilhe o áudio do seu app de mensagens e leia. 5 áudios grátis por dia, sem conta e sem cadastro.",
-    h1: "Transcreva seus áudios em texto",
-    lead: "Chegou um áudio longo no meio da reunião, ou em um lugar onde você não pode ouvir? Compartilhe com este app e leia. O texto costuma aparecer em segundos.",
+    title: "Como transcrever áudio em texto no Android",
+    description: "O WhatsApp já transcreve áudios em português no Android. Veja como ativar, o que o Telegram e o próprio celular fazem e quando vale usar um app grátis.",
+    h1: "Como transcrever um áudio em texto",
+    lead: "Se o áudio chegou pelo WhatsApp, talvez você não precise de mais nada: ele transcreve em português, é só ativar. Para outros apps e idiomas, compartilhe o áudio com um app como este e leia.",
     install: "Baixar no Google Play",
     installNote: "Para Android. Grátis todos os dias, com anúncios.",
     example: {
@@ -445,7 +650,43 @@ export const voicePages = {
       time: "0:18",
       text: "Oi! Acabei de pousar, o voo atrasou um pouco. Você consegue me buscar umas oito horas, na saída B? Se não der, sem problema, eu pego um táxi. Ah, e sexta o jantar é na casa da mamãe.",
     },
-    stepsTitle: "Como transformar um áudio em texto",
+    waysTitle: "Seis jeitos de ler um áudio",
+    waysIntro: "Comece pelo que o seu celular já tem. Pode ser o suficiente.",
+    ways: [
+      {
+        name: "WhatsApp: já funciona em português",
+        text: "Abra Configurações > Conversas, ative “Transcrição de mensagens de voz” e escolha o idioma. Depois toque e segure um áudio, toque nos três pontos e em “Transcrever”. O texto é gerado no seu celular. No Android, só há português, inglês, espanhol e russo.",
+      },
+      {
+        name: "Telegram: uns dois por semana de graça",
+        text: "Toque no botão →A na mensagem de voz. O Telegram anunciou 2 mensagens por semana para todo mundo; sem limite, só com o Telegram Premium. Ele não informa quais idiomas reconhece, então vale testar.",
+      },
+      {
+        name: "Google Mensagens",
+        text: "Abra a conversa e toque em “Exibir transcrição” na mensagem de voz. Não apareceu? Veja nas configurações do Mensagens, em “Transcrição de mensagens de voz”.",
+      },
+      {
+        name: "Legenda instantânea: em qualquer app",
+        text: "Aperte um botão de volume, abra o menu abaixo do controle, toque em “Legenda instantânea” e dê play no áudio. Depois de baixar o idioma, funciona sem internet. Mas é preciso tocar o áudio até o fim, e o texto não fica salvo. Em português, ela existe no Pixel 6 ou mais novo e em alguns celulares com Android 14 ou mais recente.",
+      },
+      {
+        name: "Pedir para a pessoa ditar",
+        text: "Quase todo teclado de celular tem um microfone que escreve o que você fala. Quem gosta de mandar áudio pode ditar a mensagem, e para você ela chega em texto.",
+      },
+      {
+        name: "Um app de transcrição",
+        text: "Vale a pena quando o seu app de mensagens não transcreve, quando o áudio está em outro idioma ou quando você quer copiar e guardar o texto. O passo a passo do nosso está logo abaixo.",
+      },
+    ],
+    sourcesTitle: "Conferido em 25 de dezembro de 2026 nas páginas de ajuda de",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google Mensagens", url: "https://support.google.com/messages/answer/6080324?hl=pt-BR" },
+      { name: "Legenda instantânea", url: "https://support.google.com/accessibility/android/answer/9350862?hl=pt-BR" },
+    ],
+    independent: "Esses recursos mudam e variam de celular para celular. Nosso app é independente: nenhuma das empresas citadas faz ou recomenda o app.",
+    stepsTitle: "Com este app, em três passos",
     steps: [
       "Toque e segure o áudio no seu app de mensagens",
       "Toque em “Compartilhar”",
@@ -479,7 +720,7 @@ export const voicePages = {
     plusAlt: "Um áudio em texto e, embaixo, o mais importante em poucos tópicos",
     privacyTitle: "Sua privacidade",
     privacy: [
-      "O áudio é enviado pela internet para virar texto. Nosso servidor não guarda o áudio nem o texto.",
+      "O áudio vai por uma conexão criptografada até o nosso servidor, que o repassa aos nossos fornecedores de transcrição só para gerar o texto: ElevenLabs e, como reserva, Cloudflare. Nunca armazenamos o áudio, e nosso servidor não guarda o texto.",
       "Seus textos ficam salvos no seu celular, e você pode apagar quando quiser.",
       "Sem conta e sem cadastro.",
     ],
@@ -506,7 +747,12 @@ export const voicePages = {
         q: "Preciso cancelar alguma coisa?",
         a: "No passe de 30 dias, não: ele termina sozinho. As assinaturas renovam automaticamente até você cancelar na sua conta da loja, e isso pode ser feito quando quiser.",
       },
+      {
+        q: "E no iPhone?",
+        a: "Nosso app é só para Android. No iPhone, o próprio WhatsApp transcreve mensagens de voz a partir do iOS 16, também em português.",
+      },
     ],
+    closing: "Leia seus áudios em vez de ouvir",
     languagesTitle: "Esta página em outros idiomas",
     madeBy: "Criado por Saeed Aldosary",
   },
@@ -516,11 +762,10 @@ export const voicePages = {
     ogLocale: "it_IT",
     langName: "Italiano",
     appName: "Trascrivi vocali in testo",
-    title: "Trascrivere messaggi vocali in testo: app per Android",
-    description:
-      "Trasforma i messaggi vocali in testo su Android: condividi il vocale dalla tua app di chat e leggilo. 5 vocali gratis al giorno, senza account.",
-    h1: "Trascrivi i messaggi vocali in testo",
-    lead: "Un messaggio vocale lungo mentre sei in riunione, o in un posto dove non puoi ascoltarlo? Condividilo con questa app e leggilo. Di solito il testo appare in pochi secondi.",
+    title: "Trascrivere un messaggio vocale in testo su Android",
+    description: "Su Android WhatsApp non trascrive i vocali in italiano. Ecco cosa funziona: Telegram, i sottotitoli del telefono o un’app gratuita, con i limiti di ognuno.",
+    h1: "Come trascrivere un messaggio vocale",
+    lead: "WhatsApp sa trascrivere i vocali, ma su Android non in italiano. Le alternative ci sono: Telegram, i sottotitoli in tempo reale del telefono, oppure un’app come questa, con cui condividi il vocale e lo leggi.",
     install: "Scarica da Google Play",
     installNote: "Per Android. Gratis ogni giorno, con pubblicità.",
     example: {
@@ -528,7 +773,43 @@ export const voicePages = {
       time: "0:18",
       text: "Ciao! Sono appena atterrata, il volo era un po’ in ritardo. Riesci a venirmi a prendere verso le otto, all’uscita B? Se non puoi, tranquillo, prendo un taxi. Ah, venerdì si cena tutti da mamma.",
     },
-    stepsTitle: "Come trascrivere un messaggio vocale",
+    waysTitle: "Tutti i modi per leggere un vocale",
+    waysIntro: "Parti da quello che il telefono sa già fare. Potrebbe bastarti.",
+    ways: [
+      {
+        name: "WhatsApp: su Android niente italiano",
+        text: "La trascrizione dei messaggi vocali si attiva nelle impostazioni di WhatsApp, nella sezione Chat. Su Android però le lingue sono solo quattro: inglese, portoghese, spagnolo e russo. Se ricevi vocali in una di queste, attivala, tieni premuto il messaggio, tocca i tre puntini e scegli di trascriverlo.",
+      },
+      {
+        name: "Telegram: un paio a settimana gratis",
+        text: "Tocca il pulsante →A sul messaggio vocale. Telegram ha annunciato 2 messaggi a settimana per tutti; senza limiti serve Telegram Premium. Non dice quali lingue riconosce: fai una prova.",
+      },
+      {
+        name: "Google Messaggi",
+        text: "Apri la chat e tocca «Visualizza trascrizione» sul messaggio vocale. Se non c’è, controlla «Trascrizione di messaggi vocali» nelle impostazioni di Messaggi.",
+      },
+      {
+        name: "Sottotitoli in tempo reale: in ogni app",
+        text: "Premi un tasto del volume, apri il menu sotto il cursore, tocca «Sottotitoli in tempo reale» e fai partire il vocale. Funziona in italiano e, una volta scaricata la lingua, senza Internet. Devi però riprodurlo fino in fondo, e il testo non viene salvato. C’è sui Pixel dal Pixel 4 in poi e su alcuni altri telefoni Android.",
+      },
+      {
+        name: "Chiedere di dettare",
+        text: "Quasi tutte le tastiere del telefono hanno un microfono che scrive quello che dici. Chi manda sempre vocali infiniti può dettare il messaggio, e a te arriva già scritto.",
+      },
+      {
+        name: "Un’app di trascrizione",
+        text: "Conviene se la tua app di chat non trascrive l’italiano, o se vuoi copiare e conservare il testo. I passaggi con la nostra sono qui sotto.",
+      },
+    ],
+    sourcesTitle: "Verificato il 25 dicembre 2026 nelle pagine di assistenza di",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google Messaggi", url: "https://support.google.com/messages/answer/6080324?hl=it" },
+      { name: "Sottotitoli in tempo reale", url: "https://support.google.com/accessibility/android/answer/9350862?hl=it" },
+    ],
+    independent: "Queste funzioni cambiano e dipendono dal telefono. La nostra app è indipendente: nessuna delle aziende citate la realizza o la consiglia.",
+    stepsTitle: "Con questa app, in tre passaggi",
     steps: [
       "Tieni premuto il messaggio vocale nella tua app di chat",
       "Tocca «Condividi»",
@@ -562,7 +843,7 @@ export const voicePages = {
     plusAlt: "Un messaggio vocale in testo e, sotto, i punti principali",
     privacyTitle: "La tua privacy",
     privacy: [
-      "L’audio viene inviato via Internet per diventare testo. Il nostro server non conserva né l’audio né il testo.",
+      "L’audio arriva al nostro server con una connessione cifrata. Il server lo passa ai nostri fornitori di riconoscimento vocale solo per ottenere il testo: ElevenLabs e, come riserva, Cloudflare. Non archiviamo mai l’audio, e il nostro server non conserva il testo.",
       "I tuoi testi sono salvati sul telefono e puoi eliminarli quando vuoi.",
       "Nessun account e nessuna registrazione.",
     ],
@@ -589,7 +870,12 @@ export const voicePages = {
         q: "Devo annullare qualcosa?",
         a: "Con il pacchetto di 30 giorni no: finisce da solo. Gli abbonamenti si rinnovano automaticamente finché non li annulli dal tuo account dello store, e puoi farlo quando vuoi.",
       },
+      {
+        q: "E su iPhone?",
+        a: "La nostra app è solo per Android. Su iPhone, da iOS 16, WhatsApp trascrive da solo i messaggi vocali, anche in italiano.",
+      },
     ],
+    closing: "Leggi i vocali invece di ascoltarli",
     languagesTitle: "Questa pagina in altre lingue",
     madeBy: "Creata da Saeed Aldosary",
   },
@@ -599,11 +885,10 @@ export const voicePages = {
     ogLocale: "tr_TR",
     langName: "Türkçe",
     appName: "Sesli Mesajı Yazıya Çevir",
-    title: "Sesli Mesajı Yazıya Çevirme: Android Uygulaması",
-    description:
-      "Sesli mesajları Android’de yazıya çevirin: sohbet uygulamanızdan paylaşın ve okuyun. Günde 5 sesli mesaj ücretsiz, hesap gerekmez.",
-    h1: "Sesli mesajları yazıya çevirin",
-    lead: "Toplantıdayken ya da ses açamadığınız bir yerdeyken uzun bir sesli mesaj mı geldi? Bu uygulamayla paylaşın ve okuyun. Metin genellikle saniyeler içinde hazır olur.",
+    title: "Sesli Mesaj Nasıl Yazıya Çevrilir? (Android)",
+    description: "WhatsApp, Android’de Türkçe sesli mesajları yazıya dökmüyor. Telegram, Canlı Altyazı ve ücretsiz bir uygulama: hangisi ne yapar, sınırı nerede?",
+    h1: "Sesli mesaj nasıl yazıya çevrilir?",
+    lead: "WhatsApp sesli mesajları yazıya dökebiliyor, ama Android’de Türkçe desteklemiyor. Başka yollar var: Telegram, telefonunuzdaki Canlı Altyazı ya da bunun gibi bir uygulama. Mesajı uygulamayla paylaşıp okuyabilirsiniz.",
     install: "Google Play’den indirin",
     installNote: "Android için. Her gün ücretsiz kullanılabilir, reklam içerir.",
     example: {
@@ -611,7 +896,43 @@ export const voicePages = {
       time: "0:18",
       text: "Selam, şimdi indim, uçak biraz gecikti. Beni sekiz gibi B çıkışından alabilir misin? Müsait değilsen sorun değil, taksiye binerim. Bu arada cuma akşamı yemek annemde, unutma.",
     },
-    stepsTitle: "Sesli mesaj nasıl yazıya çevrilir?",
+    waysTitle: "Hangi yollar var?",
+    waysIntro: "Önce telefonunuzda hazır olanlara bakın. Belki size yeter.",
+    ways: [
+      {
+        name: "WhatsApp: Android’de Türkçe yok",
+        text: "WhatsApp ayarlarındaki Sohbetler bölümünden sesli mesajların metne dökülmesini açabilirsiniz. Ancak Android’de yalnızca İngilizce, Portekizce, İspanyolca ve Rusça var. Bu dillerde mesaj alıyorsanız özelliği açın, mesaja uzun basın, üç noktaya dokunun ve metne dökme seçeneğini seçin.",
+      },
+      {
+        name: "Telegram: haftada birkaç mesaj ücretsiz",
+        text: "Sesli mesajdaki →A düğmesine dokunun. Telegram herkese haftada 2 mesaj hakkı duyurdu; sınırsız kullanım Telegram Premium’da. Hangi dilleri tanıdığı belirtilmiyor, deneyip görün.",
+      },
+      {
+        name: "Google Mesajlar",
+        text: "Sohbeti açın ve sesli mesajdaki “Transkripti Göster” seçeneğine dokunun. Göremiyorsanız Mesajlar ayarlarında “Sesli mesajı metne dönüştürme” bölümüne bakın.",
+      },
+      {
+        name: "Canlı Altyazı: her uygulamada",
+        text: "Ses düğmesine basın, ses çubuğunun altındaki menüyü açın, “Canlı Altyazı”ya dokunun ve mesajı oynatın. Dil paketi indikten sonra internetsiz de çalışır. Ama mesajı sonuna kadar oynatmanız gerekir ve yazı kaydedilmez. Türkçe, Pixel 6 ve sonrası ile Android 14 veya üstü bazı telefonlarda var.",
+      },
+      {
+        name: "Karşı taraftan dikte etmesini istemek",
+        text: "Çoğu telefon klavyesinde söyleneni yazan bir mikrofon tuşu vardır. Yazmak yerine konuşmayı seven biri mesajını dikte edebilir, size de düz yazı gelir.",
+      },
+      {
+        name: "Yazıya çevirme uygulaması",
+        text: "Sohbet uygulamanız Türkçeyi yazıya dökmüyorsa ya da metni kopyalayıp saklamak istiyorsanız işe yarar. Bizim uygulamamızın adımları aşağıda.",
+      },
+    ],
+    sourcesTitle: "25 Aralık 2026’da şu yardım sayfalarından kontrol edildi:",
+    sources: [
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google Mesajlar", url: "https://support.google.com/messages/answer/6080324?hl=tr" },
+      { name: "Canlı Altyazı", url: "https://support.google.com/accessibility/android/answer/9350862?hl=tr" },
+    ],
+    independent: "Bu özellikler zamanla değişir ve telefona göre farklı olabilir. Uygulamamız bağımsızdır: adı geçen şirketlerin hiçbiri onu yapmıyor veya önermiyor.",
+    stepsTitle: "Bu uygulamayla üç adımda",
     steps: [
       "Sohbet uygulamanızdaki sesli mesaja uzun basın",
       "“Paylaş” seçeneğine dokunun",
@@ -645,7 +966,7 @@ export const voicePages = {
     plusAlt: "Yazıya dökülmüş bir sesli mesaj ve altında önemli noktalar",
     privacyTitle: "Gizliliğiniz",
     privacy: [
-      "Ses, yazıya dökülmek üzere internet üzerinden gönderilir. Sunucumuz ne sesi ne de metni saklar.",
+      "Ses, şifreli bir bağlantıyla sunucumuza gider. Sunucumuz onu yalnızca metni çıkarmak için konuşma tanıma sağlayıcılarımıza iletir: ElevenLabs, yedek olarak da Cloudflare. Sesi asla depolamayız, sunucumuz metni de saklamaz.",
       "Metinleriniz telefonunuzda saklanır ve istediğiniz zaman silebilirsiniz.",
       "Hesap ve kayıt gerekmez.",
     ],
@@ -672,7 +993,12 @@ export const voicePages = {
         q: "Bir şeyi iptal etmem gerekir mi?",
         a: "30 günlük pakette gerekmez, paket kendiliğinden biter. Abonelikler, siz mağaza hesabınızdan iptal edene kadar otomatik yenilenir; istediğiniz zaman iptal edebilirsiniz.",
       },
+      {
+        q: "iPhone’da oluyor mu?",
+        a: "Uygulamamız yalnızca Android için. iPhone’da ise WhatsApp, iOS 16 ve sonrasında sesli mesajları kendisi yazıya dökebiliyor; Türkçe de destekleniyor.",
+      },
     ],
+    closing: "Sesli mesajları dinlemeden okuyun",
     languagesTitle: "Bu sayfa diğer dillerde",
     madeBy: "Geliştiren: Saeed Aldosary",
   },
@@ -682,11 +1008,10 @@ export const voicePages = {
     ogLocale: "ja_JP",
     langName: "日本語",
     appName: "音声文字起こし：ボイスメッセージをテキストに",
-    title: "ボイスメッセージを文字起こしするAndroidアプリ",
-    description:
-      "ボイスメッセージをテキストに変換するAndroidアプリ。チャットアプリから共有するだけで、音声を文字で読めます。1日5件まで無料、アカウント登録は不要です。",
-    h1: "ボイスメッセージを文字起こし",
-    lead: "会議中や、音を出せない場所で長いボイスメッセージが届いたら、このアプリに共有して文字で読めます。テキストはたいてい数秒で表示されます。",
+    title: "ボイスメッセージを文字にする方法｜LINE・Android",
+    description: "LINEやWhatsAppのボイスメッセージを文字で読む方法をまとめました。スマホの自動字幕起こしなど標準機能でできること、できないこと、無料アプリの使い方。",
+    h1: "ボイスメッセージを文字にする方法",
+    lead: "LINEで届いたボイスメッセージを文字にする機能は、公式ヘルプでは見つかりませんでした。Androidなら、再生しながら字幕を出す「自動字幕起こし」か、音声を渡して文字にするこのようなアプリが使えます。",
     install: "Google Playで入手",
     installNote: "Android用。毎日無料で使えます（広告あり）。",
     example: {
@@ -694,13 +1019,51 @@ export const voicePages = {
       time: "0:18",
       text: "お疲れさま。いま空港に着いたよ。飛行機が少し遅れちゃって。8時ごろB出口まで迎えに来てもらえる？難しかったらタクシーで帰るから大丈夫。あ、金曜の夜ごはんはお母さんの家ね。",
     },
-    stepsTitle: "ボイスメッセージを文字にする方法",
+    waysTitle: "文字で読むための方法",
+    waysIntro: "まずはスマホにもともとある機能から。それで足りるかもしれません。",
+    ways: [
+      {
+        name: "LINE：音声を別のアプリに渡す",
+        text: "LINEのヘルプに案内があるのは、1対1の通話の文字起こし（日本語のみ）です。ボイスメッセージは、長押しして「転送」から「他のアプリ」を選ぶと、文字起こしアプリなどに渡せます。表示はLINEのバージョンによって変わることがあります。",
+      },
+      {
+        name: "自動字幕起こし：どのアプリでも",
+        text: "音量ボタンを押し、音量バーの下のメニューから「自動字幕起こし」をオンにして、メッセージを再生します。日本語に対応し、言語データを一度ダウンロードすれば、ネット接続なしでも動きます。ただし最後まで再生する必要があり、字幕は保存されません。Pixel 4以降と、一部のAndroidスマホで使えます。",
+      },
+      {
+        name: "WhatsApp：Androidでは日本語なし",
+        text: "ボイスメッセージの文字起こし機能がありますが、Androidで選べるのは英語、ポルトガル語、スペイン語、ロシア語だけです。",
+      },
+      {
+        name: "Telegram：週に数件まで無料",
+        text: "ボイスメッセージの「→A」ボタンをタップします。Telegramの発表では、だれでも週2件まで。無制限で使うにはTelegram Premiumが必要です。対応言語は書かれていないので、まず試してみてください。",
+      },
+      {
+        name: "Google メッセージ",
+        text: "チャットを開き、音声メッセージの上にある「文字起こしを表示」をタップします。見当たらないときは、メッセージの設定の「ボイス メッセージ文字起こし」を確認してください。",
+      },
+      {
+        name: "相手に音声入力をお願いする",
+        text: "スマホのキーボードにはたいていマイクのボタンがあり、話した言葉がそのまま文字になります。入力が面倒でボイスメッセージを送ってくる相手なら、これで文字のメッセージが届きます。",
+      },
+    ],
+    sourcesTitle: "2026年12月25日に次のヘルプページなどで確認：",
+    sources: [
+      { name: "LINE", url: "https://help.line.me/line/smartphone?contentId=200003130&lang=ja" },
+      { name: "LINEの転送手順（アプリオ）", url: "https://appllio.com/line-send-voice-message" },
+      { name: "自動字幕起こし", url: "https://support.google.com/accessibility/android/answer/9350862?hl=ja" },
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "Google メッセージ", url: "https://support.google.com/messages/answer/6080324?hl=ja" },
+    ],
+    independent: "機能は変わることがあり、機種によっても異なります。このアプリは独立したもので、ここに挙げた各社が作ったり推奨したりしているものではありません。",
+    stepsTitle: "このアプリなら3ステップ",
     steps: [
       "チャットアプリでボイスメッセージを長押し",
       "「共有」をタップ",
       "「音声文字起こし」を選ぶと、テキストが表示されます",
     ],
-    stepsMore: "スマホ内の音声ファイルを選んだり、アプリで録音したりすることもできます。",
+    stepsMore: "LINEの場合は、「共有」の代わりに「転送」から「他のアプリ」を選びます。スマホ内の音声ファイルを選んだり、アプリで録音したりすることもできます。",
     stepsAlt: "ボイスメッセージを文字にする3つの手順が表示されたアプリのホーム画面",
     doesTitle: "できること",
     does: [
@@ -724,7 +1087,7 @@ export const voicePages = {
     plusAlt: "文字になったボイスメッセージと、その下に表示された要点の箇条書き",
     privacyTitle: "プライバシー",
     privacy: [
-      "音声はテキストにするためにインターネットで送信されます。サーバーは音声もテキストも保管しません。",
+      "音声は暗号化された接続でサーバーに送られ、テキストにする目的だけで音声認識の提供会社（ElevenLabs、予備としてCloudflare）に渡されます。音声を保存することはなく、サーバーはテキストも保管しません。",
       "テキストはスマホに保存され、いつでも削除できます。",
       "アカウントも登録も不要です。",
     ],
@@ -745,7 +1108,12 @@ export const voicePages = {
         q: "解約の手続きは必要ですか？",
         a: "30日パスは自動で終了するので、解約は不要です。定期購入は、ストアのアカウントで解約するまで自動で更新されます。解約はいつでもできます。",
       },
+      {
+        q: "iPhoneでもできますか？",
+        a: "このアプリはAndroid専用です。iPhoneのWhatsAppなら、iOS 16以降でボイスメッセージを日本語でも文字起こしできます。",
+      },
     ],
+    closing: "ボイスメッセージを文字で読もう",
     languagesTitle: "ほかの言語で見る",
     madeBy: "開発者：Saeed Aldosary",
   },
@@ -755,11 +1123,10 @@ export const voicePages = {
     ogLocale: "ko_KR",
     langName: "한국어",
     appName: "음성 텍스트 변환: 음성 메시지 받아쓰기",
-    title: "음성 메시지 텍스트 변환 앱 (안드로이드)",
-    description:
-      "음성 메시지를 텍스트로 변환하는 안드로이드 앱이에요. 채팅 앱에서 공유하고 글로 읽으세요. 하루 5개까지 무료, 계정도 가입도 필요 없어요.",
-    h1: "음성 메시지를 텍스트로 변환하세요",
-    lead: "회의 중이거나 소리를 들을 수 없는 곳에서 긴 음성 메시지를 받았나요? 이 앱으로 공유하고 글로 읽으세요. 텍스트는 보통 몇 초 안에 나와요.",
+    title: "음성 메시지를 텍스트로 바꾸는 방법 (안드로이드)",
+    description: "카카오톡, 텔레그램, WhatsApp 음성 메시지를 글로 읽는 방법을 정리했어요. 안드로이드 기본 기능인 실시간 자막으로 되는 것과 안 되는 것, 무료 앱 사용법까지.",
+    h1: "음성 메시지를 텍스트로 바꾸는 방법",
+    lead: "안드로이드에서는 재생하면서 자막을 보여 주는 ‘실시간 자막’을 먼저 써 보세요. 소리를 재생하기 어렵거나 글을 복사해 두고 싶다면, 음성 메시지를 이런 변환 앱으로 공유해서 읽으면 돼요.",
     install: "Google Play에서 받기",
     installNote: "안드로이드용. 매일 무료로 쓸 수 있고, 광고가 있어요.",
     example: {
@@ -767,7 +1134,44 @@ export const voicePages = {
       time: "0:18",
       text: "나 방금 도착했어. 비행기가 조금 늦었네. 8시쯤 B 출구로 데리러 와 줄 수 있어? 바쁘면 괜찮아, 택시 타고 갈게. 아, 그리고 금요일 저녁은 엄마 집에서 먹기로 했어.",
     },
-    stepsTitle: "음성 메시지를 텍스트로 바꾸는 방법",
+    waysTitle: "글로 읽는 여러 가지 방법",
+    waysIntro: "휴대전화에 이미 있는 기능부터 확인해 보세요. 그걸로 충분할 수도 있어요.",
+    ways: [
+      {
+        name: "카카오톡: 안드로이드용 기능은 못 찾았어요",
+        text: "2023년 보도에 따르면 음성메시지 글자 변환은 아이폰용 카카오톡의 실험실 기능이고, 안드로이드에는 없었어요. 2026년 12월에 고객센터를 찾아봤을 때도 안드로이드용 안내는 보이지 않았어요. 음성메시지를 공유하거나 저장할 수 있다면 그 파일을 변환 앱에서 여세요.",
+      },
+      {
+        name: "실시간 자막: 어느 앱에서나",
+        text: "볼륨 버튼을 누르고 볼륨 조절 아래 메뉴에서 ‘실시간 자막’을 켠 다음 메시지를 재생하세요. 언어 팩을 한 번 내려받으면 인터넷 없이도 돼요. 다만 끝까지 재생해야 하고 자막은 저장되지 않아요. 한국어는 Pixel 6 이상과 안드로이드 14 이상인 일부 휴대전화에서 지원해요.",
+      },
+      {
+        name: "텔레그램: 일주일에 몇 개는 무료",
+        text: "음성 메시지의 →A 버튼을 누르세요. 텔레그램은 누구나 일주일에 2개까지 쓸 수 있다고 발표했고, 무제한은 텔레그램 프리미엄에서 돼요. 어떤 언어를 알아듣는지는 나와 있지 않으니 먼저 시험해 보세요.",
+      },
+      {
+        name: "WhatsApp: 안드로이드에서는 한국어 없음",
+        text: "음성 메시지를 글로 바꾸는 기능이 있지만, 안드로이드에서는 영어, 포르투갈어, 스페인어, 러시아어만 지원해요.",
+      },
+      {
+        name: "Google 메시지",
+        text: "음성 메시지에서 ‘스크립트 보기’를 누르세요. 보이지 않으면 메시지 설정의 ‘음성 메시지 텍스트 변환’을 확인하세요.",
+      },
+      {
+        name: "보내는 사람에게 음성 입력 부탁하기",
+        text: "휴대전화 키보드에는 대부분 말을 글로 적어 주는 마이크 버튼이 있어요. 타자가 귀찮아서 음성을 보내는 친구라면 이 방법을 알려 주세요. 처음부터 글로 도착해요.",
+      },
+    ],
+    sourcesTitle: "2026년 12월 25일에 다음 도움말 등에서 확인했어요:",
+    sources: [
+      { name: "카카오톡 관련 2023년 기사", url: "https://www.unicornfactory.co.kr/article/2023042015092756803" },
+      { name: "실시간 자막", url: "https://support.google.com/accessibility/android/answer/9350862?hl=ko" },
+      { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
+      { name: "WhatsApp", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
+      { name: "Google 메시지", url: "https://support.google.com/messages/answer/6080324?hl=ko" },
+    ],
+    independent: "기능은 바뀔 수 있고 휴대전화마다 달라요. 이 앱은 독립적으로 만든 앱이며, 여기에 나온 회사들이 만들거나 추천한 것이 아니에요.",
+    stepsTitle: "이 앱으로는 세 단계면 돼요",
     steps: [
       "채팅 앱에서 음성 메시지를 길게 누르세요",
       "‘공유’를 누르세요",
@@ -797,7 +1201,7 @@ export const voicePages = {
     plusAlt: "텍스트로 변환된 음성 메시지와 그 아래 정리된 핵심 내용",
     privacyTitle: "개인정보 보호",
     privacy: [
-      "음성은 텍스트로 변환하기 위해 인터넷으로 전송돼요. 서버는 음성도 텍스트도 보관하지 않아요.",
+      "음성은 암호화된 연결로 서버에 전송되고, 서버는 텍스트로 바꾸는 용도로만 음성 인식 업체(ElevenLabs, 예비로 Cloudflare)에 전달해요. 음성은 절대 저장하지 않고, 서버는 텍스트도 보관하지 않아요.",
       "텍스트는 휴대전화에 저장되고 언제든 삭제할 수 있어요.",
       "계정도 가입도 필요 없어요.",
     ],
@@ -818,7 +1222,12 @@ export const voicePages = {
         q: "따로 취소해야 하나요?",
         a: "30일 이용권은 자동으로 종료되어 취소할 필요가 없어요. 구독은 스토어 계정에서 취소할 때까지 자동으로 갱신되고, 언제든 취소할 수 있어요.",
       },
+      {
+        q: "아이폰에서도 되나요?",
+        a: "이 앱은 안드로이드 전용이에요. 아이폰에서는 iOS 16부터 WhatsApp이 음성 메시지를 직접 글로 바꿔 주고, 한국어도 지원해요.",
+      },
     ],
+    closing: "음성 메시지, 듣지 말고 읽으세요",
     languagesTitle: "다른 언어로 보기",
     madeBy: "만든 사람: Saeed Aldosary",
   },
