@@ -68,7 +68,9 @@ export default function NassuhPrivacy() {
           With that ID our server also keeps the platform (Android), when the app was first and last used, and how
           many free summaries were used. If you buy Plus, it also keeps which plan it is, when a 30-day pass ends, and
           Google Play&apos;s purchase token. The plan and the token are removed when the app tells our server that
-          Plus is no longer active.
+          Plus is no longer active. For up to about 8 days after you first use the app, our server also keeps with
+          this ID whether you have had your first text and have used your one long first note (over 3 minutes);
+          &quot;Delete my data&quot; removes this too.
         </p>
         <p>
           A daily cleanup deletes the whole record when the app has not contacted our server for 365 days, but never
@@ -226,7 +228,9 @@ export default function NassuhPrivacy() {
         <p>
           ويحفظ خادمنا مع هذا الرقم أيضًا: المنصة (أندرويد)، ووقت أول استخدام وآخر استخدام للتطبيق، وعدد الملخصات
           المجانية المستخدمة. وإذا اشتريت نصّه بلس، يحفظ كذلك نوع الباقة، ووقت انتهاء باقة ٣٠ يوم، ورمز الشراء من
-          Google Play. ويُحذف نوع الباقة ورمز الشراء عندما يُبلغ التطبيق خادمنا أن بلس لم يعد فعّالًا.
+          Google Play. ويُحذف نوع الباقة ورمز الشراء عندما يُبلغ التطبيق خادمنا أن بلس لم يعد فعّالًا. ولمدة تصل إلى ٨
+          أيام تقريبًا من أول استخدام للتطبيق، يحفظ خادمنا مع هذا الرقم أيضًا هل وصلك أول نص، وهل استخدمت فويسك الأول
+          الطويل (أكثر من ٣ دقائق)، وزر «احذف بياناتي» يحذف ذلك أيضًا.
         </p>
         <p>
           ويحذف تنظيف يومي السجل كاملًا إذا لم يتصل التطبيق بخادمنا لمدة ٣٦٥ يومًا، لكنه لا يحذفه أبدًا ما دام يظهر
