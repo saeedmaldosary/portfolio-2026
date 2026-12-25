@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
-// Privacy policy for the Android app "Nassuh" (نصّه), which turns voice notes into text. Linked from the app and its Google Play listing.
+// Privacy policy for the Android app "Voice to Text" («نصّه» in Arabic), which turns voice notes into text. Linked from the app and its Google Play listing.
 export const metadata: Metadata = {
-  title: "Nassuh – Privacy Policy",
-  description: "Privacy policy for the Nassuh voice-note-to-text app.",
+  title: "Voice to Text – Privacy Policy",
+  description: "Privacy policy for the Voice to Text app, which turns voice notes into text.",
   robots: { index: true, follow: true },
 };
 
@@ -17,10 +17,10 @@ export default function NassuhPrivacy() {
   return (
     <main className="mx-auto max-w-2xl px-5 py-12 space-y-12 leading-7">
       <section className="space-y-4">
-        <h1 className="text-2xl font-semibold">Nassuh – Privacy Policy</h1>
+        <h1 className="text-2xl font-semibold">Voice to Text – Privacy Policy</h1>
         <p className="text-sm text-muted-foreground">Last updated: {updated}</p>
         <p>
-          Nassuh (نصّه) is an Android app that turns voice notes into text. You share a voice note to it from a chat
+          Voice to Text is an Android app that turns voice notes into text. You share a voice note to it from a chat
           app, pick an audio file, or record inside the app. It is made by Saeed Mohammed Saad Aldosari. This policy
           explains what data the app uses.
         </p>
@@ -71,7 +71,7 @@ export default function NassuhPrivacy() {
           after 365 days too.
         </p>
 
-        <h2 className="text-lg font-semibold">Subscriptions and the 30-day pass (Nassuh Plus)</h2>
+        <h2 className="text-lg font-semibold">Subscriptions and the 30-day pass (Voice to Text Plus)</h2>
         <p>
           Payments are handled by Google Play; we never see your card details. The app tells our server whether your
           subscription is active, with Google Play&apos;s purchase token, so that the Plus limits apply. You can manage
@@ -98,7 +98,7 @@ export default function NassuhPrivacy() {
           ads and to prevent fraud, Google may collect your device&apos;s advertising ID, IP address (which gives an
           approximate location), and information about how the app and ads are used. In the EU, UK and similar regions
           the app asks for your consent first, and you can change your choice later from the app&apos;s settings. You
-          can reset your advertising ID or turn off ad personalization in your Android settings. Nassuh Plus has no ads.
+          can reset your advertising ID or turn off ad personalization in your Android settings. Voice to Text Plus has no ads.
           Learn more:{" "}
           <a className="underline" href={googleAds}>
             {googleAds}
