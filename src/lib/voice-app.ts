@@ -1319,6 +1319,7 @@ export const voicePages = {
     privacyTitle: "Je privacy",
     privacy: [
       "De audio gaat via een versleutelde verbinding naar onze server. Die geeft de audio alleen door aan onze diensten voor spraakherkenning om er tekst van te maken: ElevenLabs, met Cloudflare als reserve. We slaan de audio nooit op, en onze server bewaart ook de tekst niet.",
+      "Als je op ‘Samenvatten’ tikt, geeft onze server de tekst alleen voor de samenvatting door aan Anthropic, met Cloudflare als reserve.",
       "Je teksten staan op je telefoon en je kunt ze altijd verwijderen.",
       "Geen account en geen registratie.",
     ],
@@ -1446,6 +1447,7 @@ export const voicePages = {
     privacyTitle: "Din integritet",
     privacy: [
       "Ljudet skickas via en krypterad anslutning till vår server. Den skickar det vidare till våra leverantörer av taligenkänning, bara för att få fram texten: ElevenLabs, med Cloudflare som reserv. Vi lagrar aldrig ljudet, och vår server sparar inte heller texten.",
+      "Om du trycker på ”Sammanfatta” skickar vår server texten vidare till Anthropic, med Cloudflare som reserv, bara för att skriva sammanfattningen.",
       "Dina texter sparas på telefonen och du kan radera dem när du vill.",
       "Inget konto och ingen registrering.",
     ],
@@ -1573,6 +1575,7 @@ export const voicePages = {
     privacyTitle: "Dit privatliv",
     privacy: [
       "Lyden sendes via en krypteret forbindelse til vores server. Den sender kun lyden videre til vores leverandører af talegenkendelse for at få teksten: ElevenLabs, med Cloudflare som reserve. Vi gemmer aldrig lyden, og vores server gemmer heller ikke teksten.",
+      "Hvis du trykker på ”Opsummer”, sender vores server teksten videre til Anthropic, med Cloudflare som reserve, kun for at skrive opsummeringen.",
       "Dine tekster ligger på din telefon, og du kan altid slette dem.",
       "Ingen konto og ingen tilmelding.",
     ],
@@ -1700,6 +1703,7 @@ export const voicePages = {
     privacyTitle: "Personvernet ditt",
     privacy: [
       "Lyden sendes over en kryptert forbindelse til serveren vår. Den sender bare lyden videre til våre leverandører av talegjenkjenning for å få teksten: ElevenLabs, med Cloudflare som reserve. Vi lagrer aldri lyden, og serveren vår lagrer heller ikke teksten.",
+      "Hvis du trykker på «Oppsummer», sender serveren vår teksten videre til Anthropic, med Cloudflare som reserve, bare for å skrive oppsummeringen.",
       "Tekstene ligger på telefonen din, og du kan slette dem når som helst.",
       "Ingen konto og ingen registrering.",
     ],
@@ -1827,6 +1831,7 @@ export const voicePages = {
     privacyTitle: "Twoja prywatność",
     privacy: [
       "Dźwięk trafia szyfrowanym połączeniem na nasz serwer. Serwer przekazuje go naszym dostawcom rozpoznawania mowy tylko po to, żeby powstał tekst: ElevenLabs, a zapasowo Cloudflare. Nigdy nie zapisujemy dźwięku, a nasz serwer nie przechowuje też tekstu.",
+      "Gdy klikniesz „Podsumuj”, nasz serwer przekaże tekst firmie Anthropic, a zapasowo Cloudflare, tylko po to, żeby powstało podsumowanie.",
       "Teksty są zapisane na Twoim telefonie i możesz je usunąć w każdej chwili.",
       "Bez konta i bez rejestracji.",
     ],
