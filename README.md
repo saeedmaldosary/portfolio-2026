@@ -30,6 +30,7 @@ npm run build      # static export in out/
 - Page metadata, link-preview tags and structured data: `root-shell.tsx`
 - Static files in `public/`: `favicon.svg`, the link-preview cards `og-en.jpg` / `og-ar.jpg`
   (shown when the link is shared; regenerate them if the name, title or photo changes), `robots.txt`, `sitemap.xml`
+  (when a page's text changes, set its `lastmod` there to that day)
 - shadcn components: `src/components/ui/` (add more with `npx shadcn add <name>`)
 - Theme colors: `src/app/globals.css`
 
