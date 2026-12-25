@@ -62,7 +62,10 @@ export default function NassuhPrivacy() {
         <p>
           There is no account or sign-up. To apply the free daily limit, the app creates a random ID for this install
           (it is not your advertising ID, phone number or name). Our server keeps that ID with a count of how many notes
-          were used each day; daily counts are deleted after about a week.
+          were used each day; daily counts are deleted after about a week. From app version 1.6.4, our server may also
+          keep a mark for each note with this ID, for about two days at most, so that trying again after a lost answer
+          does not use a second note: a one-way code made from a random key and the note&apos;s length, the time and the
+          number of tries, but no audio or text.
         </p>
         <p>
           With that ID our server also keeps the platform (Android), when the app was first and last used, and how
@@ -223,7 +226,9 @@ export default function NassuhPrivacy() {
         <p>
           لا يوجد حساب ولا تسجيل. لتطبيق الحد اليومي المجاني ينشئ التطبيق رقمًا عشوائيًا لهذا التثبيت (ليس معرّف الإعلانات
           ولا رقم جوالك ولا اسمك)، ويحفظ خادمنا هذا الرقم مع عدد الفويسات المستخدمة كل يوم، وتُحذف أعداد الأيام بعد أسبوع
-          تقريبًا.
+          تقريبًا. ومن الإصدار ١٫٦٫٤ قد يحفظ خادمنا مع هذا الرقم أيضًا علامة لكل فويس، لمدة يومين تقريبًا كحد أقصى،
+          حتى لا تُحسب إعادة المحاولة بعد ضياع الرد فويسًا ثانيًا: رمز باتجاه واحد من مفتاح عشوائي وطول الفويس، والوقت
+          وعدد المحاولات، بدون الصوت ولا النص.
         </p>
         <p>
           ويحفظ خادمنا مع هذا الرقم أيضًا: المنصة (أندرويد)، ووقت أول استخدام وآخر استخدام للتطبيق، وعدد الملخصات
