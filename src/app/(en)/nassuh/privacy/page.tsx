@@ -36,10 +36,11 @@ export default function NassuhPrivacy() {
           copy of the file. Audio is only sent when you choose a voice note.
         </p>
         <p>
-          We ask ElevenLabs once to delete a transcript, and do not repeat the request if it fails. If ElevenLabs does
-          not answer in time (30 to 60 seconds, depending on the length of the note), our server stops waiting and
-          uses Cloudflare instead. It then has no transcript number to send, so it cannot ask for deletion, and a
-          transcript may stay in our ElevenLabs account.
+          If a deletion request fails, our server repeats it up to two times. If ElevenLabs does not answer in time
+          (30 to 60 seconds, depending on the length of the note), our server stops waiting and uses Cloudflare
+          instead. If the answer arrives late, our server asks for that transcript to be deleted too, but it
+          can only listen for up to about 30 seconds after it has sent you the text. So if every request fails, or the
+          answer comes later than that, a transcript may stay in our ElevenLabs account.
         </p>
 
         <h2 className="text-lg font-semibold">Transcripts stay on your phone</h2>
@@ -66,31 +67,49 @@ export default function NassuhPrivacy() {
         <p>
           With that ID our server also keeps the platform (Android), when the app was first and last used, and how
           many free summaries were used. If you buy Plus, it also keeps which plan it is, when a 30-day pass ends, and
-          Google Play&apos;s purchase token. The plan and the token are removed when the app tells our server that Plus is
-          no longer active. Apart from that, this record has no fixed end date at present.
+          Google Play&apos;s purchase token. The plan and the token are removed when the app tells our server that
+          Plus is no longer active.
         </p>
         <p>
-          The record has no name, email or phone number, and the app does not show you the ID. So if you write to us,
-          we cannot tell which record is yours, and we cannot delete it on request. What you can do is uninstall the
-          app or clear its data in your phone&apos;s settings: this deletes the app&apos;s key to the record from your phone,
-          and if you use the app again it gets a new ID. The old record stays on our server. For questions, use the
-          email address at the end of this policy.
+          A daily cleanup deletes the whole record when the app has not contacted our server for 365 days, but never
+          while the record shows an active subscription or pass. Our server learns only from the app that a
+          subscription has ended. So if you remove the app while you are subscribed, the record stays. To avoid that,
+          open the app once after the subscription has ended.
+        </p>
+        <p>
+          You can delete the record yourself in app version 1.6.1 and later: open Settings and tap &quot;Delete my
+          data&quot;. This deletes what our server keeps with your ID: when you first and last used the app, the daily
+          counts, your free summaries and your plan. The transcripts on your phone stay, and Google Play keeps your
+          purchases. The next time you use the app, it gets a new ID and a new record starts. With an active plan or
+          pass this happens right away, because the app has to report it to our server again.
+        </p>
+        <p>
+          Two traces go later. Counters that limit requests per minute carry the ID until the next daily
+          cleanup, about 25 hours at most. Cloudflare also keeps a history of our database for up to 30 days, so that
+          it can be restored after a fault.
+        </p>
+        <p>
+          Removing the app does not delete the record on our server, only the app&apos;s key to it on your phone. The
+          record has no name, email or phone number, and the app does not show you the ID. So if you write to us, we
+          cannot tell which record is yours: please use the button in the app. For questions, use the email address at
+          the end of this policy.
         </p>
 
         <h2 className="text-lg font-semibold">Your IP address</h2>
         <p>
-          When the app first connects, our server stores your IP address with a count of requests in that minute, so
-          that one address cannot create a large number of installs. It is not saved with your ID. A daily cleanup
-          deletes it, about 25 hours later at most. For the anonymous counts below, our server uses a scrambled form
-          (hash) of the IP address for the same kind of limit, and the same cleanup deletes it.
+          Our server does not store your IP address itself. When the app first connects, and for the anonymous counts
+          below, it stores a scrambled form (hash) of the address with a count of requests in that minute, so that one
+          address cannot send too many. It is not saved with your ID, and a daily cleanup deletes it, about 25 hours
+          later at most. Cloudflare, which runs our server, receives the address with every connection.
         </p>
 
         <h2 className="text-lg font-semibold">Technical logs</h2>
         <p>
           For each voice note, our server writes a technical log with details such as its length, file format and
-          language, how long the work took, which service wrote the text, and whether Plus was active. It does not
-          contain the audio, the text or your ID. Cloudflare keeps these logs, and a log of each request to our server
-          that can include your IP address, for up to 7 days.
+          language, how long the work took, which service wrote the text, and whether Plus was active. It also logs
+          errors. Our server does not write the audio, the text, your ID or your IP address in these logs. Cloudflare
+          keeps them for up to 7 days. We have turned off Cloudflare&apos;s own log of each request, which could
+          include your IP address.
         </p>
 
         <h2 className="text-lg font-semibold">Anonymous usage counts</h2>
@@ -173,9 +192,10 @@ export default function NassuhPrivacy() {
           المؤقتة من الملف كذلك. لا يُرسل أي صوت إلا عندما تختار فويس.
         </p>
         <p>
-          نطلب من ElevenLabs حذف النص مرة واحدة، ولا نعيد الطلب إذا فشل. وإذا لم يرد ElevenLabs في الوقت المحدد (من ٣٠
-          إلى ٦٠ ثانية حسب طول الفويس)، يتوقف خادمنا عن الانتظار ويستخدم Cloudflare بدلًا منه. وقتها لا يكون عند
-          خادمنا رقم النص، فلا يقدر يطلب حذفه، وقد يبقى نص في حسابنا عند ElevenLabs.
+          إذا فشل طلب الحذف، يعيده خادمنا مرتين كحد أقصى. وإذا لم يرد ElevenLabs في الوقت المحدد (من ٣٠ إلى ٦٠ ثانية
+          حسب طول الفويس)، يتوقف خادمنا عن الانتظار ويستخدم Cloudflare بدلًا منه. وإذا وصل الرد متأخرًا، يطلب خادمنا
+          حذف ذلك النص أيضًا، لكنه يقدر ينتظر الرد المتأخر إلى ٣٠ ثانية تقريبًا فقط بعد ما يرسل لك النص. فإذا فشلت كل
+          الطلبات، أو تأخر الرد أكثر من ذلك، فقد يبقى نص في حسابنا عند ElevenLabs.
         </p>
 
         <h3 className="text-lg font-semibold">النصوص في جوالك فقط</h3>
@@ -201,29 +221,43 @@ export default function NassuhPrivacy() {
         <p>
           ويحفظ خادمنا مع هذا الرقم أيضًا: المنصة (أندرويد)، ووقت أول استخدام وآخر استخدام للتطبيق، وعدد الملخصات
           المجانية المستخدمة. وإذا اشتريت نصّه بلس، يحفظ كذلك نوع الباقة، ووقت انتهاء باقة ٣٠ يوم، ورمز الشراء من
-          Google Play. ويُحذف نوع الباقة ورمز الشراء عندما يُبلغ التطبيق خادمنا أن بلس لم يعد فعّالًا. وما عدا ذلك،
-          ليس لهذا السجل مدة حفظ محددة حاليًا.
+          Google Play. ويُحذف نوع الباقة ورمز الشراء عندما يُبلغ التطبيق خادمنا أن بلس لم يعد فعّالًا.
         </p>
         <p>
-          لا يحتوي السجل على اسم ولا بريد ولا رقم جوال، والتطبيق لا يعرض لك الرقم العشوائي. لذلك إذا راسلتنا فلا نقدر
-          نعرف أي سجل يخصّك، ولا نقدر نحذفه عند الطلب. اللي تقدر تسويه هو حذف التطبيق أو مسح بياناته من إعدادات جوالك:
-          ينحذف من جوالك مفتاح التطبيق لهذا السجل، وإذا استخدمت التطبيق مرة ثانية ياخذ رقمًا جديدًا. أما السجل القديم
-          فيبقى في خادمنا. وللاستفسار استخدم البريد الموجود في آخر هذه السياسة.
+          ويحذف تنظيف يومي السجل كاملًا إذا لم يتصل التطبيق بخادمنا لمدة ٣٦٥ يومًا، لكنه لا يحذفه أبدًا ما دام يظهر
+          فيه اشتراك أو باقة فعّالة. ولا يعرف خادمنا بانتهاء الاشتراك إلا من التطبيق، فإذا حذفت التطبيق وأنت مشترك
+          يبقى السجل. ولتجنّب ذلك، افتح التطبيق مرة واحدة بعد انتهاء الاشتراك.
+        </p>
+        <p>
+          تقدر تحذف السجل بنفسك من الإصدار ١٫٦٫١ وما بعده: افتح الإعدادات واضغط «احذف بياناتي». ينحذف ما يحفظه خادمنا
+          مع رقمك العشوائي: وقت أول استخدام وآخر استخدام، وأعداد الأيام، وملخصاتك المجانية، وباقتك. وتبقى النصوص في
+          جوالك، وتبقى مشترياتك عند Google Play. وعندما تستخدم التطبيق مرة ثانية ياخذ رقمًا جديدًا ويبدأ سجل جديد.
+          وإذا كان عندك اشتراك أو باقة فعّالة يصير هذا مباشرة، لأن التطبيق لازم يُبلغ خادمنا بها من جديد.
+        </p>
+        <p>
+          ويبقى أثران لفترة: عدّادات تحدّ من عدد الطلبات في الدقيقة وفيها الرقم، ويحذفها التنظيف اليومي خلال ٢٥
+          ساعة تقريبًا كحد أقصى. وتحتفظ Cloudflare كذلك بتاريخ قاعدة بياناتنا لمدة تصل إلى ٣٠ يومًا، حتى يمكن
+          استرجاعها عند حدوث عطل.
+        </p>
+        <p>
+          حذف التطبيق لا يحذف السجل من خادمنا، بل يحذف من جوالك مفتاح التطبيق لهذا السجل فقط. ولا يحتوي السجل على اسم
+          ولا بريد ولا رقم جوال، والتطبيق لا يعرض لك الرقم العشوائي. لذلك إذا راسلتنا فلا نقدر نعرف أي سجل يخصّك،
+          فاستخدم الزر الموجود في التطبيق. وللاستفسار استخدم البريد الموجود في آخر هذه السياسة.
         </p>
 
         <h3 className="text-lg font-semibold">عنوان IP</h3>
         <p>
-          عندما يتصل التطبيق أول مرة، يحفظ خادمنا عنوان IP مع عدد الطلبات في تلك الدقيقة، حتى لا ينشئ عنوان واحد عددًا
-          كبيرًا من التثبيتات. ولا يُحفظ العنوان مع رقمك العشوائي. ويحذفه تنظيف يومي خلال ٢٥ ساعة تقريبًا كحد أقصى.
-          وللإحصاءات المجهولة المذكورة تحت، يستخدم خادمنا صيغة مشفّرة (hash) من عنوان IP لحدّ مشابه، ويحذفها التنظيف
-          نفسه.
+          لا يحفظ خادمنا عنوان IP نفسه. عندما يتصل التطبيق أول مرة، وللإحصاءات المجهولة المذكورة تحت، يحفظ بصمة رقمية
+          (hash) من العنوان مع عدد الطلبات في تلك الدقيقة، حتى لا يرسل عنوان واحد طلبات كثيرة. ولا تُحفظ البصمة مع
+          رقمك العشوائي، ويحذفها تنظيف يومي خلال ٢٥ ساعة تقريبًا كحد أقصى. ويصل العنوان مع كل اتصال إلى Cloudflare
+          التي تشغّل خادمنا.
         </p>
 
         <h3 className="text-lg font-semibold">السجلات التقنية</h3>
         <p>
           لكل فويس يكتب خادمنا سجلًا تقنيًا فيه تفاصيل مثل طوله وصيغة الملف واللغة، وكم استغرق التحويل، وأي خدمة كتبت
-          النص، وهل بلس فعّال. ولا يحتوي على الصوت ولا النص ولا رقمك العشوائي. وتحتفظ Cloudflare بهذه السجلات، وبسجل
-          لكل طلب يصل إلى خادمنا وقد يتضمن عنوان IP، لمدة تصل إلى ٧ أيام.
+          النص، وهل بلس فعّال. ويسجّل الأخطاء أيضًا. ولا يكتب فيها الصوت ولا النص ولا رقمك العشوائي ولا عنوان IP.
+          وتحتفظ بها Cloudflare لمدة تصل إلى ٧ أيام. وأوقفنا سجل Cloudflare الخاص بكل طلب، لأنه قد يتضمن عنوان IP.
         </p>
 
         <h3 className="text-lg font-semibold">إحصاءات استخدام مجهولة</h3>
