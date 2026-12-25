@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const updated = "24 December 2026";
+const updated = "25 December 2026";
 const email = "saeedmaldosary@gmail.com";
 const googleAds = "https://policies.google.com/technologies/partner-sites";
 const playSubs = "https://play.google.com/store/account/subscriptions";
@@ -54,15 +54,25 @@ export default function NassuhPrivacy() {
         <h2 className="text-lg font-semibold">No account; a random install ID</h2>
         <p>
           There is no account or sign-up. To apply the free daily limit, the app creates a random ID for this install
-          (it is not your advertising ID, phone number or name). Our server keeps that ID with a count of how many notes
-          were used each day; daily counts are deleted after about a week.
+          (it is not your advertising ID, phone number or name). Our server keeps that ID with a count of how many
+          notes were used each day; daily counts are deleted after about a week. For up to about 8 days after you
+          first use the app, our server also keeps with this ID whether you have had your first text and have used
+          your one long first note (over 3 minutes); then this is deleted automatically.
+        </p>
+        <p>
+          Our server also uses a scrambled form (hash) of your internet (IP) address to limit how many requests come
+          from one address, and how many long first voice notes (over 3 minutes) come from it in a day. It is not
+          saved with your ID, and it is deleted after about 25 hours at most.
         </p>
 
         <h2 className="text-lg font-semibold">Anonymous usage counts</h2>
         <p>
           To see which app features are used, the app and our server count anonymous events such as &quot;app
-          opened&quot; or &quot;voice note transcribed&quot;. Each count stores only the event name, the platform (Android) and the time:
-          no identifiers (not even the install ID above), no content, and it cannot be linked to you. Counts are deleted after 365 days.
+          opened&quot; or &quot;voice note transcribed&quot;. Each count stores only the event name, the platform
+          (Android) and the time: no identifiers (not even the install ID above), no content, and it cannot be linked
+          to you. When a voice note cannot be turned into text, we also count the reason, the file type and a length
+          band (such as &quot;3 to 15 minutes&quot;), without the audio, the text or anything that identifies your
+          install. Counts are deleted after 365 days.
         </p>
         <p>
           When you press a buy button (app version 1.4 and later), we also store one anonymous record: which plan it was,
@@ -123,7 +133,7 @@ export default function NassuhPrivacy() {
 
       <section dir="rtl" lang="ar" className="space-y-4 border-t pt-10" style={{ fontFamily: "var(--font-arabic)" }}>
         <h2 className="text-2xl font-semibold">نصّه – سياسة الخصوصية</h2>
-        <p className="text-sm text-muted-foreground">آخر تحديث: ٢٤ ديسمبر ٢٠٢٦</p>
+        <p className="text-sm text-muted-foreground">آخر تحديث: ٢٥ ديسمبر ٢٠٢٦</p>
         <p>
           «نصّه» تطبيق أندرويد يحوّل الرسائل الصوتية (الفويسات) إلى نص: تشارك الفويس له من تطبيق المحادثة، أو تختار ملف
           صوت، أو تسجّل داخل التطبيق. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
@@ -154,15 +164,23 @@ export default function NassuhPrivacy() {
 
         <h3 className="text-lg font-semibold">بدون حساب، مع رقم عشوائي للتثبيت</h3>
         <p>
-          لا يوجد حساب ولا تسجيل. لتطبيق الحد اليومي المجاني ينشئ التطبيق رقمًا عشوائيًا لهذا التثبيت (ليس معرّف الإعلانات
-          ولا رقم جوالك ولا اسمك)، ويحفظ خادمنا هذا الرقم مع عدد الفويسات المستخدمة كل يوم، وتُحذف أعداد الأيام بعد أسبوع
-          تقريبًا.
+          لا يوجد حساب ولا تسجيل. لتطبيق الحد اليومي المجاني ينشئ التطبيق رقمًا عشوائيًا لهذا التثبيت (ليس معرّف
+          الإعلانات ولا رقم جوالك ولا اسمك)، ويحفظ خادمنا هذا الرقم مع عدد الفويسات المستخدمة كل يوم، وتُحذف أعداد
+          الأيام بعد أسبوع تقريبًا. ولمدة تصل إلى ٨ أيام تقريبًا من أول استخدام للتطبيق، يحفظ خادمنا مع هذا الرقم
+          أيضًا هل وصلك أول نص، وهل استخدمت فويسك الأول الطويل (أكثر من ٣ دقائق)، ثم يُحذف ذلك تلقائيًا.
+        </p>
+        <p>
+          ويستخدم خادمنا أيضًا بصمة رقمية (hash) من عنوان الإنترنت (IP) ليحدّ من عدد الطلبات من العنوان الواحد، ومن
+          عدد الفويسات الأولى الطويلة (أكثر من ٣ دقائق) منه في اليوم. ولا تُحفظ البصمة مع رقمك العشوائي، وتُحذف خلال
+          ٢٥ ساعة تقريبًا كحد أقصى.
         </p>
 
         <h3 className="text-lg font-semibold">إحصاءات استخدام مجهولة</h3>
         <p>
-          لمعرفة أي مزايا التطبيق تُستخدم، يحسب التطبيق وخادمنا أحداثًا مجهولة مثل «فتح التطبيق» أو «تحويل فويس». كل حدث يُحفظ فيه
-          اسم الحدث والمنصة (أندرويد) والوقت فقط: بدون أي معرّفات (ولا حتى رقم التثبيت) ولا محتوى، ولا يمكن ربطه بك. وتُحذف بعد ٣٦٥ يومًا.
+          لمعرفة أي مزايا التطبيق تُستخدم، يحسب التطبيق وخادمنا أحداثًا مجهولة مثل «فتح التطبيق» أو «تحويل فويس». كل
+          حدث يُحفظ فيه اسم الحدث والمنصة (أندرويد) والوقت فقط: بدون أي معرّفات (ولا حتى رقم التثبيت) ولا محتوى، ولا
+          يمكن ربطه بك. وإذا تعذّر تحويل فويس إلى نص، نحسب أيضًا السبب ونوع الملف وفئة الطول (مثل «من ٣ إلى ١٥
+          دقيقة»)، بدون الصوت ولا النص ولا أي شيء يدل على تثبيتك. وتُحذف هذه الإحصاءات بعد ٣٦٥ يومًا.
         </p>
         <p>
           عندما تضغط زر الشراء (من الإصدار ١٫٤ وما بعده) نحفظ أيضًا سجلًا مجهولًا واحدًا: أي باقة اخترت، وكيف انتهت العملية (مثل تم الشراء
