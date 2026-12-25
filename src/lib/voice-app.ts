@@ -117,6 +117,7 @@ export const voicePages = {
     free: [
       "5 voice notes a day, up to 3 minutes each",
       "Watch an ad to get 5 more, twice a day",
+      "1 summary to try: the key points of a note in a few bullets",
       "The free app shows ads",
     ],
     plusTitle: "What is paid: Plus",
@@ -174,7 +175,7 @@ export const voicePages = {
     title: "كيف تحوّل الفويس إلى نص مكتوب على الأندرويد",
     description: "واتساب على الأندرويد ما يكتب الفويس بالعربي للحين. هذي الطرق اللي تنفع فعلًا، من تيليجرام إلى التطبيقات، وحدود كل طريقة، وكيف تقرأ الفويس بدل ما تسمعه.",
     h1: "كيف تحوّل الفويس إلى نص مكتوب",
-    lead: "واتساب عنده ميزة تكتب الرسائل الصوتية، بس على الأندرويد ما تدعم العربي. تقدر تجرّب زر التحويل في تيليجرام، أو تشارك الفويس مع تطبيق مثل نصّه وتقرأه.",
+    lead: "واتساب عنده ميزة تكتب الرسائل الصوتية، بس على الأندرويد ما تدعم العربي. تقدر تجرّب زر التحويل في تيليجرام، أو تشغّل الفويس بصوت عالي لتطبيق «الكتابة المباشرة» من Google، أو تشاركه مع تطبيق مثل نصّه وتقرأه.",
     install: "حمّله من Google Play",
     installNote: "لجوالات أندرويد. مجاني كل يوم، وفيه إعلانات.",
     example: {
@@ -198,6 +199,10 @@ export const voicePages = {
         text: "ميزة من Google موجودة في جوالات Pixel وبعض جوالات الأندرويد. تكتب لك الكلام على الشاشة والصوت شغّال، في تطبيقات كثيرة وبدون إنترنت. بس العربي مو من لغاتها، والنص ما ينحفظ.",
       },
       {
+        name: "«الكتابة المباشرة» من Google: شغّل الفويس بصوت عالي",
+        text: "تطبيق مجاني من Google يكتب اللي يسمعه المايك. موجود جاهز في جوالات Pixel وبعض جوالات الأندرويد، وغيرها تحمّله من Google Play. ابحث عن «الكتابة المباشرة» في إعدادات جوالك، وشغّل الفويس بصوت عالي من جهاز ثاني، مثل واتساب على الكمبيوتر. Google تقول إنه يدعم أكثر من ٨٠ لغة ولهجة، فتأكد من لغتك في إعدادات التطبيق. وتقدر تنسخ النص.",
+      },
+      {
         name: "اطلب من المرسل يملي رسالته",
         text: "أغلب كيبوردات الجوال فيها زر مايك يكتب اللي تقوله. اللي ما يحب يكتب يقدر يملي رسالته، وتوصلك نص جاهز.",
       },
@@ -211,6 +216,7 @@ export const voicePages = {
       { name: "واتساب", url: "https://faq.whatsapp.com/241617298315321/?cms_platform=android" },
       { name: "تيليجرام", url: "https://telegram.org/blog/similar-channels" },
       { name: "النسخ النصي التلقائي", url: "https://support.google.com/accessibility/android/answer/9350862?hl=ar" },
+      { name: "الكتابة المباشرة", url: "https://support.google.com/accessibility/android/answer/9158064?hl=ar" },
     ],
     independent: "هالمزايا تتغير وتختلف من جوال لجوال. ونصّه تطبيق مستقل، ما سوّته ولا أوصت فيه أي شركة من الشركات المذكورة.",
     stepsTitle: "مع نصّه في ثلاث خطوات",
@@ -226,7 +232,7 @@ export const voicePages = {
       "تنسخ النص أو تشاركه بضغطة، وآخر فويساتك محفوظة في جوالك.",
     ],
     freeTitle: "وش المجاني",
-    free: ["٥ فويسات في اليوم، كل واحد لين ٣ دقايق", "تشاهد إعلان وتاخذ ٥ زيادة، مرتين في اليوم", "النسخة المجانية فيها إعلانات"],
+    free: ["٥ فويسات في اليوم، كل واحد لين ٣ دقايق", "تشاهد إعلان وتاخذ ٥ زيادة، مرتين في اليوم", "تلخيص واحد تجرّبه: زبدة الفويس في نقاط", "النسخة المجانية فيها إعلانات"],
     plusTitle: "وش المدفوع: نصّه بلس",
     plus: [
       "فويسات بلا حدود (وفيه حد استخدام عادل يومي)",
@@ -339,6 +345,7 @@ export const voicePages = {
     free: [
       "5 Sprachnachrichten am Tag, jede bis zu 3 Minuten",
       "5 weitere, wenn du dir eine Werbung ansiehst, bis zu zweimal am Tag",
+      "1 Kurzfassung zum Ausprobieren: das Wichtigste in wenigen Stichpunkten",
       "Die kostenlose App zeigt Werbung",
     ],
     plusTitle: "Was kostet: Plus",
@@ -463,6 +470,7 @@ export const voicePages = {
     free: [
       "5 messages vocaux par jour, 3 minutes maximum chacun",
       "5 de plus en regardant une pub, deux fois par jour",
+      "1 résumé pour essayer : l’essentiel d’un message en quelques points",
       "L’appli gratuite affiche des publicités",
     ],
     plusTitle: "Ce qui est payant : Plus",
@@ -587,6 +595,7 @@ export const voicePages = {
     free: [
       "5 notas de voz al día, de hasta 3 minutos cada una",
       "5 más si ves un anuncio, dos veces al día",
+      "1 resumen para probar: lo más importante de una nota en pocos puntos",
       "La app gratuita muestra anuncios",
     ],
     plusTitle: "Qué es de pago: Plus",
@@ -711,6 +720,7 @@ export const voicePages = {
     free: [
       "5 áudios por dia, de até 3 minutos cada",
       "Mais 5 ao ver um anúncio, duas vezes por dia",
+      "1 resumo para experimentar: o mais importante de um áudio em poucos tópicos",
       "O app grátis mostra anúncios",
     ],
     plusTitle: "O que é pago: Plus",
@@ -835,6 +845,7 @@ export const voicePages = {
     free: [
       "5 messaggi vocali al giorno, fino a 3 minuti ciascuno",
       "Altri 5 guardando una pubblicità, due volte al giorno",
+      "1 riassunto di prova: i punti principali di un messaggio",
       "L’app gratuita mostra pubblicità",
     ],
     plusTitle: "Cosa è a pagamento: Plus",
@@ -959,6 +970,7 @@ export const voicePages = {
     free: [
       "Günde 5 sesli mesaj, her biri en fazla 3 dakika",
       "Reklam izleyerek günde iki kez 5 hak daha",
+      "Denemek için 1 özet: mesajın önemli noktaları birkaç maddede",
       "Ücretsiz uygulamada reklam gösterilir",
     ],
     plusTitle: "Neler ücretli? Plus",
@@ -1082,7 +1094,7 @@ export const voicePages = {
       "最近のテキストはスマホに保存されます。",
     ],
     freeTitle: "無料でできること",
-    free: ["1日5件まで、1件3分以内", "広告を見ると5件追加（1日2回まで）", "無料版には広告が表示されます"],
+    free: ["1日5件まで、1件3分以内", "広告を見ると5件追加（1日2回まで）", "要約を1回お試し：要点を短い箇条書きにします", "無料版には広告が表示されます"],
     plusTitle: "有料のPlusでできること",
     plus: [
       "ボイスメッセージが無制限（1日あたりの公正利用の上限があります）",
@@ -1197,7 +1209,7 @@ export const voicePages = {
       "최근 텍스트는 휴대전화에 저장돼요.",
     ],
     freeTitle: "무료로 쓸 수 있는 것",
-    free: ["하루 음성 메시지 5개, 각 3분까지", "광고를 보면 5개 더, 하루 두 번까지", "무료 앱에는 광고가 표시돼요"],
+    free: ["하루 음성 메시지 5개, 각 3분까지", "광고를 보면 5개 더, 하루 두 번까지", "요약 1회 체험: 핵심 내용을 짧게 정리해요", "무료 앱에는 광고가 표시돼요"],
     plusTitle: "유료로 쓸 수 있는 것: Plus",
     plus: [
       "음성 메시지 무제한 (하루 공정 사용 한도가 적용돼요)",
@@ -1247,10 +1259,10 @@ export const voicePages = {
     ogLocale: "nl_NL",
     langName: "Nederlands",
     appName: "Spraakberichten naar tekst",
-    title: "Spraakbericht omzetten naar tekst: zo doe je dat",
+    title: "Spraakbericht omzetten naar tekst op Android: zo doe je dat",
     description: "WhatsApp zet op Android geen Nederlandse spraakberichten om naar tekst. Lees welke manieren er wel zijn, wat ze kunnen en waar de grenzen liggen.",
     h1: "Spraakbericht omzetten naar tekst",
-    lead: "WhatsApp kan spraakberichten zelf omzetten naar tekst, maar op Android niet in het Nederlands. Je kunt de knop in Telegram proberen, of het bericht delen met een app zoals deze en het daarna gewoon lezen.",
+    lead: "WhatsApp kan spraakberichten zelf omzetten naar tekst, maar op Android niet in het Nederlands. Je kunt de knop in Telegram proberen, het bericht hardop afspelen bij Live transcriptie van Google, of het delen met een app zoals deze en het daarna gewoon lezen.",
     install: "Downloaden via Google Play",
     installNote: "Voor Android. Elke dag gratis te gebruiken, met advertenties.",
     example: {
@@ -1258,7 +1270,7 @@ export const voicePages = {
       time: "0:18",
       text: "Hoi, ik ben net geland, de vlucht had wat vertraging. Kun je me rond acht uur ophalen bij uitgang B? Als het niet lukt, geen probleem, dan pak ik een taxi. O ja, vrijdag eten we met z’n allen bij mama.",
     },
-    waysTitle: "Zes manieren om een spraakbericht te lezen",
+    waysTitle: "Zeven manieren om een spraakbericht te lezen",
     waysIntro: "Kijk eerst wat je telefoon al kan. Misschien heb je daar genoeg aan.",
     ways: [
       {
@@ -1278,6 +1290,10 @@ export const voicePages = {
         text: "Pixel-telefoons en sommige andere Android-telefoons kunnen spraak op het scherm meeschrijven terwijl je het geluid afspeelt, in veel apps. Nederlands zit er niet bij. Engels wel, en vanaf de Pixel 4 ook Duits, Frans en Spaans. Je moet het bericht wel helemaal afspelen, en de tekst wordt niet bewaard.",
       },
       {
+        name: "Live transcriptie: het bericht hardop afspelen",
+        text: "Deze gratis app van Google schrijft mee wat de microfoon hoort. Op Pixel-telefoons en sommige andere Android-telefoons staat hij al, anders haal je hem uit Google Play. Zoek in de instellingen van je telefoon naar ‘Live transcriptie’ en speel het bericht hardop af op een ander apparaat, bijvoorbeeld in WhatsApp op je computer. Google noemt meer dan 80 talen en dialecten: kijk in de instellingen van de app of jouw taal erbij staat. De tekst kun je kopiëren.",
+      },
+      {
         name: "Vragen of de ander wil dicteren",
         text: "De meeste toetsenborden op telefoons hebben een microfoontoets die meeschrijft terwijl je praat. Wie liever praat dan typt, kan zo zijn bericht dicteren, en jij krijgt gewone tekst.",
       },
@@ -1292,6 +1308,7 @@ export const voicePages = {
       { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
       { name: "Google Berichten", url: "https://support.google.com/messages/answer/6080324?hl=nl" },
       { name: "Live ondertiteling", url: "https://support.google.com/accessibility/android/answer/9350862?hl=nl" },
+      { name: "Live transcriptie", url: "https://support.google.com/accessibility/android/answer/9158064?hl=nl" },
     ],
     independent: "Zulke functies veranderen en zijn niet op elke telefoon hetzelfde. Onze app is onafhankelijk: geen van de genoemde bedrijven maakt hem of beveelt hem aan.",
     stepsTitle: "Met deze app in drie stappen",
@@ -1314,6 +1331,7 @@ export const voicePages = {
     free: [
       "5 spraakberichten per dag, elk tot 3 minuten",
       "5 extra als je een advertentie bekijkt, tot twee keer per dag",
+      "1 samenvatting om te proberen: het belangrijkste van een bericht in een paar punten",
       "De gratis app toont advertenties",
     ],
     plusTitle: "Wat betaald is: Plus",
@@ -1375,10 +1393,10 @@ export const voicePages = {
     ogLocale: "sv_SE",
     langName: "Svenska",
     appName: "Röstmeddelande till text",
-    title: "Röstmeddelande till text: så gör du",
+    title: "Röstmeddelande till text på Android: så gör du",
     description: "WhatsApp gör inte om svenska röstmeddelanden till text på Android. Här är sätten som finns i stället, vad de klarar och var gränserna går.",
     h1: "Så gör du om ett röstmeddelande till text",
-    lead: "WhatsApp kan själv göra om röstmeddelanden till text, men på Android inte på svenska. Du kan prova knappen i Telegram, eller dela meddelandet med en app som den här och läsa det i stället.",
+    lead: "WhatsApp kan själv göra om röstmeddelanden till text, men på Android inte på svenska. Du kan prova knappen i Telegram, spela upp meddelandet högt för Googles app Transkribering, eller dela det med en app som den här och läsa det i stället.",
     install: "Ladda ned på Google Play",
     installNote: "För Android. Gratis att använda varje dag, med annonser.",
     example: {
@@ -1386,7 +1404,7 @@ export const voicePages = {
       time: "0:18",
       text: "Hej! Jag har precis landat, planet var lite försenat. Kan du hämta mig vid åttatiden, vid utgång B? Om det inte går är det lugnt, då tar jag en taxi. Just det, på fredag äter vi middag hemma hos mamma.",
     },
-    waysTitle: "Sex sätt att läsa ett röstmeddelande",
+    waysTitle: "Sju sätt att läsa ett röstmeddelande",
     waysIntro: "Börja med det som redan finns i telefonen. Det kanske räcker.",
     ways: [
       {
@@ -1406,6 +1424,10 @@ export const voicePages = {
         text: "Pixel-telefoner och vissa andra Android-telefoner kan visa det som sägs som text på skärmen medan ljudet spelas upp, i många appar. Svenska ingår inte. Engelska gör det, och från Pixel 4 även tyska, franska och spanska. Du måste dock spela upp hela meddelandet, och texten sparas inte.",
       },
       {
+        name: "Transkribering från Google: spela upp högt",
+        text: "Den här gratisappen från Google skriver det som mikrofonen hör. Den finns redan på Pixel-telefoner och vissa andra Android-telefoner, annars hämtar du den på Google Play. Sök efter ”Transkribering” i telefonens inställningar och spela upp meddelandet högt på en annan enhet, till exempel i WhatsApp på datorn. Google anger fler än 80 språk och dialekter: se efter i appens inställningar om ditt språk finns med. Texten går att kopiera.",
+      },
+      {
         name: "Be avsändaren att diktera",
         text: "De flesta mobiltangentbord har en mikrofonknapp som skriver det man säger. Den som hellre pratar än skriver kan diktera sitt meddelande, och du får vanlig text.",
       },
@@ -1420,6 +1442,7 @@ export const voicePages = {
       { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
       { name: "Google Messages", url: "https://support.google.com/messages/answer/6080324?hl=sv" },
       { name: "Live Caption", url: "https://support.google.com/accessibility/android/answer/9350862?hl=sv" },
+      { name: "Transkribering", url: "https://support.google.com/accessibility/android/answer/9158064?hl=sv" },
     ],
     independent: "Sådana här funktioner ändras och skiljer sig mellan telefoner. Vår app är fristående: inget av företagen som nämns här står bakom den eller rekommenderar den.",
     stepsTitle: "Med den här appen i tre steg",
@@ -1442,6 +1465,7 @@ export const voicePages = {
     free: [
       "5 röstmeddelanden om dagen, upp till 3 minuter vardera",
       "5 till om du ser en annons, högst två gånger om dagen",
+      "1 sammanfattning att prova: det viktigaste i ett meddelande i några få punkter",
       "Gratisversionen visar annonser",
     ],
     plusTitle: "Det här kostar: Plus",
@@ -1506,7 +1530,7 @@ export const voicePages = {
     title: "Lyd til tekst: sådan laver du en talebesked om til tekst",
     description: "WhatsApp laver ikke danske talebeskeder om til tekst på Android. Se, hvilke muligheder du har i stedet, hvad de kan, og hvor grænserne går.",
     h1: "Sådan laver du en talebesked om til tekst",
-    lead: "WhatsApp kan selv lave talebeskeder om til tekst, men på Android ikke på dansk. Du kan prøve knappen i Telegram, eller du kan dele talebeskeden med en app som denne og læse den i stedet. Det virker også med lydfiler.",
+    lead: "WhatsApp kan selv lave talebeskeder om til tekst, men på Android ikke på dansk. Du kan prøve knappen i Telegram, afspille beskeden højt for Googles app Livetransskribering eller dele den med en app som denne og læse den i stedet. Det virker også med lydfiler.",
     install: "Hent på Google Play",
     installNote: "Til Android. Gratis at bruge hver dag, med reklamer.",
     example: {
@@ -1514,7 +1538,7 @@ export const voicePages = {
       time: "0:18",
       text: "Hej! Jeg er lige landet, flyet var lidt forsinket. Kan du hente mig ved ottetiden ved udgang B? Hvis ikke, er det helt fint, så tager jeg en taxa. Nå ja, og på fredag spiser vi alle sammen hos mor.",
     },
-    waysTitle: "Seks måder at læse en talebesked på",
+    waysTitle: "Syv måder at læse en talebesked på",
     waysIntro: "Start med det, din telefon allerede kan. Måske er det nok.",
     ways: [
       {
@@ -1534,6 +1558,10 @@ export const voicePages = {
         text: "Pixel-telefoner og nogle andre Android-telefoner kan vise det, der bliver sagt, som tekst på skærmen, mens lyden afspilles, i mange apps. Dansk er ikke blandt sprogene, men det er engelsk og fra Pixel 4 også tysk, fransk og spansk. Du skal dog afspille hele beskeden, og teksten bliver ikke gemt.",
       },
       {
+        name: "Livetransskribering: afspil beskeden højt",
+        text: "Denne gratis app fra Google skriver det, mikrofonen hører. Den ligger allerede på Pixel-telefoner og nogle andre Android-telefoner, og ellers kan du hente den på Google Play. Søg efter ”Livetransskribering” i telefonens indstillinger, og afspil beskeden højt på en anden enhed, for eksempel i WhatsApp på computeren. Google nævner over 80 sprog og dialekter: Se i appens indstillinger, om dit sprog er med. Teksten kan kopieres.",
+      },
+      {
         name: "Bed afsenderen om at diktere",
         text: "De fleste tastaturer på telefoner har en mikrofonknap, der skriver det, man siger. Den, der hellere vil tale end skrive, kan diktere sin besked, og du får almindelig tekst.",
       },
@@ -1548,6 +1576,7 @@ export const voicePages = {
       { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
       { name: "Google Beskeder", url: "https://support.google.com/messages/answer/6080324?hl=da" },
       { name: "Livetekstning", url: "https://support.google.com/accessibility/android/answer/9350862?hl=da" },
+      { name: "Livetransskribering", url: "https://support.google.com/accessibility/android/answer/9158064?hl=da" },
     ],
     independent: "Den slags funktioner ændrer sig og er ikke ens på alle telefoner. Vores app er uafhængig: Ingen af de nævnte virksomheder står bag den eller anbefaler den.",
     stepsTitle: "Med denne app i tre trin",
@@ -1570,6 +1599,7 @@ export const voicePages = {
     free: [
       "5 talebeskeder om dagen, hver på op til 3 minutter",
       "5 mere, hvis du ser en reklame, op til to gange om dagen",
+      "1 opsummering til at prøve: det vigtigste i en besked i få punkter",
       "Gratisversionen viser reklamer",
     ],
     plusTitle: "Det koster penge: Plus",
@@ -1634,7 +1664,7 @@ export const voicePages = {
     title: "Lyd til tekst: slik gjør du om en talemelding til tekst",
     description: "WhatsApp gjør ikke om norske talemeldinger til tekst på Android. Se hvilke muligheter du har i stedet, hva de kan, og hvor grensene går.",
     h1: "Slik gjør du om en talemelding til tekst",
-    lead: "WhatsApp kan selv gjøre om talemeldinger til tekst, men på Android ikke på norsk. Du kan prøve knappen i Telegram, eller dele talemeldingen med en app som denne og lese den i stedet. Det fungerer også med lydfiler.",
+    lead: "WhatsApp kan selv gjøre om talemeldinger til tekst, men på Android ikke på norsk. Du kan prøve knappen i Telegram, spille av meldingen høyt for Googles app Transkribering, eller dele den med en app som denne og lese den i stedet. Det fungerer også med lydfiler.",
     install: "Last ned på Google Play",
     installNote: "For Android. Gratis å bruke hver dag, med annonser.",
     example: {
@@ -1642,7 +1672,7 @@ export const voicePages = {
       time: "0:18",
       text: "Hei! Jeg har akkurat landet, flyet var litt forsinket. Kan du hente meg rundt åtte, ved utgang B? Hvis det ikke passer, går det helt fint, da tar jeg en taxi. Å ja, på fredag spiser vi middag hos mamma.",
     },
-    waysTitle: "Seks måter å lese en talemelding på",
+    waysTitle: "Sju måter å lese en talemelding på",
     waysIntro: "Begynn med det telefonen din allerede kan. Kanskje det er nok.",
     ways: [
       {
@@ -1662,6 +1692,10 @@ export const voicePages = {
         text: "Pixel-telefoner og noen andre Android-telefoner kan vise det som blir sagt, som tekst på skjermen mens lyden spilles av, i mange apper. Norsk er ikke blant språkene, men det er engelsk og fra Pixel 4 også fransk og spansk. Du må riktignok spille av hele meldingen, og teksten blir ikke lagret.",
       },
       {
+        name: "Transkribering fra Google: spill av høyt",
+        text: "Denne gratisappen fra Google skriver det mikrofonen hører. Den ligger allerede på Pixel-telefoner og noen andre Android-telefoner, ellers kan du laste den ned fra Google Play. Søk etter «Transkribering» i innstillingene på telefonen, og spill av meldingen høyt på en annen enhet, for eksempel i WhatsApp på datamaskinen. Google oppgir over 80 språk og dialekter: Se i innstillingene i appen om språket ditt er med. Teksten kan kopieres.",
+      },
+      {
         name: "Be avsenderen om å diktere",
         text: "De fleste mobiltastaturer har en mikrofonknapp som skriver det man sier. Den som heller vil snakke enn skrive, kan diktere meldingen sin, og du får vanlig tekst.",
       },
@@ -1676,6 +1710,7 @@ export const voicePages = {
       { name: "Telegram", url: "https://telegram.org/blog/similar-channels" },
       { name: "Google Meldinger", url: "https://support.google.com/messages/answer/6080324?hl=no" },
       { name: "Direkteteksting", url: "https://support.google.com/accessibility/android/answer/9350862?hl=no" },
+      { name: "Transkribering", url: "https://support.google.com/accessibility/android/answer/9158064?hl=no" },
     ],
     independent: "Slike funksjoner endrer seg og er ikke like på alle telefoner. Appen vår er uavhengig: Ingen av selskapene som er nevnt her, står bak den eller anbefaler den.",
     stepsTitle: "Med denne appen i tre trinn",
@@ -1698,6 +1733,7 @@ export const voicePages = {
     free: [
       "5 talemeldinger om dagen, hver på opptil 3 minutter",
       "5 til hvis du ser en annonse, opptil to ganger om dagen",
+      "1 oppsummering å prøve: det viktigste i en melding i noen få punkter",
       "Gratisversjonen viser annonser",
     ],
     plusTitle: "Dette koster penger: Plus",
@@ -1759,7 +1795,7 @@ export const voicePages = {
     ogLocale: "pl_PL",
     langName: "Polski",
     appName: "Wiadomość głosowa na tekst",
-    title: "Wiadomość głosowa na tekst: jak ją zamienić?",
+    title: "Wiadomość głosowa na tekst: jak zamienić głosówkę",
     description: "WhatsApp na Androidzie nie zamienia polskich głosówek na tekst. Sprawdź, jakie są inne sposoby, co potrafią i gdzie mają ograniczenia.",
     h1: "Jak zamienić wiadomość głosową na tekst",
     lead: "WhatsApp potrafi sam zamieniać wiadomości głosowe na tekst, ale na Androidzie nie po polsku. Możesz użyć napisów na żywo, jeśli Twój telefon ma je po polsku, wypróbować przycisk w Telegramie albo udostępnić głosówkę takiej aplikacji jak ta i po prostu ją przeczytać.",
@@ -1826,6 +1862,7 @@ export const voicePages = {
     free: [
       "5 wiadomości głosowych dziennie, każda do 3 minut",
       "5 kolejnych po obejrzeniu reklamy, do dwóch razy dziennie",
+      "1 podsumowanie na próbę: to, co w wiadomości najważniejsze, w kilku punktach",
       "Bezpłatna aplikacja wyświetla reklamy",
     ],
     plusTitle: "Co jest płatne: Plus",
