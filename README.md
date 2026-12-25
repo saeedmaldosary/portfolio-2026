@@ -20,7 +20,7 @@ npm run build      # static export in out/
 - Routes: `src/app/(en)/page.tsx` (English) and `src/app/(ar)/ar/page.tsx` (Arabic, RTL). Each has its own layout,
   which picks that language's font (Geist for English, Almarai for Arabic) and passes it to `root-shell.tsx`,
   so a page only downloads the fonts it uses
-- Voice-note app pages in ten languages, `/nassuh/<lang>/`: texts in `src/lib/voice-app.ts`, page in
+- Voice-note app pages in fifteen languages, `/nassuh/<lang>/`: texts in `src/lib/voice-app.ts`, page in
   `src/components/site/voice-app-page.tsx`, pictures in `public/nassuh/<lang>/`. The facts come from the app's store texts
   (`store/listing.md` and `store/listing-languages.md` in the nassuh-app repo): change both together. Each page starts with every
   way to read a voice message, also in other companies' apps: check those statements in the linked `sources` now and then

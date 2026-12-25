@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- The two pages of the site, each pointing at its other-language version, then the voice-note app in ten languages
+<!-- The two pages of the site, each pointing at its other-language version, then the voice-note app in fifteen languages
      and the Quran revision app in eight (those pages carry their hreflang links themselves) -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
@@ -41,6 +41,21 @@
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/ko/</loc>
+  </url>
+  <url>
+    <loc>https://saeedmaldosary.com/nassuh/nl/</loc>
+  </url>
+  <url>
+    <loc>https://saeedmaldosary.com/nassuh/sv/</loc>
+  </url>
+  <url>
+    <loc>https://saeedmaldosary.com/nassuh/da/</loc>
+  </url>
+  <url>
+    <loc>https://saeedmaldosary.com/nassuh/no/</loc>
+  </url>
+  <url>
+    <loc>https://saeedmaldosary.com/nassuh/pl/</loc>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/quran-revision/en/</loc>
