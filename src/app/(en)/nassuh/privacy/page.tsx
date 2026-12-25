@@ -99,8 +99,10 @@ export default function NassuhPrivacy() {
         <p>
           Our server does not store your IP address itself. When the app first connects, and for the anonymous counts
           below, it stores a scrambled form (hash) of the address with a count of requests in that minute, so that one
-          address cannot send too many. It is not saved with your ID, and a daily cleanup deletes it, about 25 hours
-          later at most. Cloudflare, which runs our server, receives the address with every connection.
+          address cannot send too many. The same kind of hash also limits how many long first voice notes (over 3
+          minutes) come from one address in a day. These hashes are not saved with your ID, and a daily cleanup
+          deletes them, about 25 hours later at most. Cloudflare, which runs our server, receives the address with
+          every connection.
         </p>
 
         <h2 className="text-lg font-semibold">Technical logs</h2>
@@ -115,8 +117,11 @@ export default function NassuhPrivacy() {
         <h2 className="text-lg font-semibold">Anonymous usage counts</h2>
         <p>
           To see which app features are used, the app and our server count anonymous events such as &quot;app
-          opened&quot; or &quot;voice note transcribed&quot;. Each count stores only the event name, the platform (Android) and the time:
-          no identifiers (not even the install ID above), no content, and it cannot be linked to you. Counts are deleted after 365 days.
+          opened&quot; or &quot;voice note transcribed&quot;. Each count stores only the event name, the platform
+          (Android) and the time: no identifiers (not even the install ID above), no content, and it cannot be linked
+          to you. When a voice note cannot be turned into text, we also count the reason, the file type and a length
+          band (such as &quot;3 to 15 minutes&quot;), without the audio, the text or anything that identifies your
+          install. Counts are deleted after 365 days.
         </p>
         <p>
           When you press a buy button (app version 1.4 and later), we also store one anonymous record: which plan it was,
@@ -248,9 +253,10 @@ export default function NassuhPrivacy() {
         <h3 className="text-lg font-semibold">عنوان IP</h3>
         <p>
           لا يحفظ خادمنا عنوان IP نفسه. عندما يتصل التطبيق أول مرة، وللإحصاءات المجهولة المذكورة تحت، يحفظ بصمة رقمية
-          (hash) من العنوان مع عدد الطلبات في تلك الدقيقة، حتى لا يرسل عنوان واحد طلبات كثيرة. ولا تُحفظ البصمة مع
-          رقمك العشوائي، ويحذفها تنظيف يومي خلال ٢٥ ساعة تقريبًا كحد أقصى. ويصل العنوان مع كل اتصال إلى Cloudflare
-          التي تشغّل خادمنا.
+          (hash) من العنوان مع عدد الطلبات في تلك الدقيقة، حتى لا يرسل عنوان واحد طلبات كثيرة. وببصمة مماثلة يحدّ من
+          عدد الفويسات الأولى الطويلة (أكثر من ٣ دقائق) من العنوان الواحد في اليوم. ولا تُحفظ هذه البصمات مع رقمك
+          العشوائي، ويحذفها تنظيف يومي خلال ٢٥ ساعة تقريبًا كحد أقصى. ويصل العنوان مع كل اتصال إلى Cloudflare التي
+          تشغّل خادمنا.
         </p>
 
         <h3 className="text-lg font-semibold">السجلات التقنية</h3>
@@ -262,8 +268,10 @@ export default function NassuhPrivacy() {
 
         <h3 className="text-lg font-semibold">إحصاءات استخدام مجهولة</h3>
         <p>
-          لمعرفة أي مزايا التطبيق تُستخدم، يحسب التطبيق وخادمنا أحداثًا مجهولة مثل «فتح التطبيق» أو «تحويل فويس». كل حدث يُحفظ فيه
-          اسم الحدث والمنصة (أندرويد) والوقت فقط: بدون أي معرّفات (ولا حتى رقم التثبيت) ولا محتوى، ولا يمكن ربطه بك. وتُحذف بعد ٣٦٥ يومًا.
+          لمعرفة أي مزايا التطبيق تُستخدم، يحسب التطبيق وخادمنا أحداثًا مجهولة مثل «فتح التطبيق» أو «تحويل فويس». كل
+          حدث يُحفظ فيه اسم الحدث والمنصة (أندرويد) والوقت فقط: بدون أي معرّفات (ولا حتى رقم التثبيت) ولا محتوى، ولا
+          يمكن ربطه بك. وإذا تعذّر تحويل فويس إلى نص، نحسب أيضًا السبب ونوع الملف وفئة الطول (مثل «من ٣ إلى ١٥
+          دقيقة»)، بدون الصوت ولا النص ولا أي شيء يدل على تثبيتك. وتُحذف هذه الإحصاءات بعد ٣٦٥ يومًا.
         </p>
         <p>
           عندما تضغط زر الشراء (من الإصدار ١٫٤ وما بعده) نحفظ أيضًا سجلًا مجهولًا واحدًا: أي باقة اخترت، وكيف انتهت العملية (مثل تم الشراء
