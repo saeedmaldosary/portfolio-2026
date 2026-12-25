@@ -132,6 +132,7 @@ export const voicePages = {
     privacyTitle: "Your privacy",
     privacy: [
       "Audio goes over an encrypted connection to our server, which passes it to our speech-to-text providers only to produce the text: ElevenLabs, with Cloudflare as a backup. We never store the audio, and our server doesn’t keep the text.",
+      "If you tap Summarize, our server passes the text to Anthropic, with Cloudflare as a backup, only to write the summary.",
       "Your transcripts are saved on your phone, and you can delete them any time.",
       "No account and no sign-up.",
     ],
@@ -238,6 +239,7 @@ export const voicePages = {
     privacyTitle: "خصوصيتك",
     privacy: [
       "ينرسل الصوت عبر اتصال مشفّر إلى خادمنا، وخادمنا يرسله لمزوّدي تحويل الكلام إلى نص لغرض واحد هو استخراج النص: ElevenLabs، و Cloudflare كبديل احتياطي. ما نحفظ الصوت أبدًا، وخادمنا ما يحتفظ بالنص.",
+      "وإذا ضغطت «لخّص»، يرسل خادمنا النص إلى Anthropic، و Cloudflare كبديل احتياطي، لغرض واحد هو كتابة الملخص.",
       "النصوص محفوظة في جوالك، وتحذفها متى ما تبي.",
       "بدون حساب ولا تسجيل.",
     ],
@@ -352,6 +354,7 @@ export const voicePages = {
     privacyTitle: "Deine Privatsphäre",
     privacy: [
       "Das Audio geht verschlüsselt an unseren Server. Er gibt es nur zum Umwandeln an unsere Dienstleister für Spracherkennung weiter: ElevenLabs, ersatzweise Cloudflare. Wir speichern das Audio nie, und unser Server behält auch den Text nicht.",
+      "Wenn du auf „Kurzfassung“ tippst, gibt unser Server den Text nur zum Zusammenfassen an Anthropic weiter, ersatzweise an Cloudflare.",
       "Deine Texte sind auf deinem Handy gespeichert, und du kannst sie jederzeit löschen.",
       "Kein Konto und keine Anmeldung.",
     ],
@@ -475,6 +478,7 @@ export const voicePages = {
     privacyTitle: "Votre vie privée",
     privacy: [
       "L’audio est envoyé par une connexion chiffrée à notre serveur, qui le transmet à nos prestataires de reconnaissance vocale dans le seul but d’obtenir le texte : ElevenLabs, et Cloudflare en secours. Nous ne stockons jamais l’audio, et notre serveur ne garde pas le texte.",
+      "Si vous touchez « Résumer », notre serveur transmet le texte à Anthropic, ou à Cloudflare en secours, dans le seul but d’écrire le résumé.",
       "Vos textes sont enregistrés sur votre téléphone, et vous pouvez les supprimer à tout moment.",
       "Sans compte ni inscription.",
     ],
@@ -598,6 +602,7 @@ export const voicePages = {
     privacyTitle: "Tu privacidad",
     privacy: [
       "El audio viaja por una conexión cifrada a nuestro servidor, que lo pasa a nuestros proveedores de voz a texto solo para obtener el texto: ElevenLabs y, como respaldo, Cloudflare. Nunca almacenamos el audio, y nuestro servidor no guarda el texto.",
+      "Si tocas “Resumir”, nuestro servidor pasa el texto a Anthropic o, como respaldo, a Cloudflare, solo para escribir el resumen.",
       "Tus textos se guardan en tu teléfono y puedes borrarlos cuando quieras.",
       "Sin cuenta ni registro.",
     ],
@@ -721,6 +726,7 @@ export const voicePages = {
     privacyTitle: "Sua privacidade",
     privacy: [
       "O áudio vai por uma conexão criptografada até o nosso servidor, que o repassa aos nossos fornecedores de transcrição só para gerar o texto: ElevenLabs e, como reserva, Cloudflare. Nunca armazenamos o áudio, e nosso servidor não guarda o texto.",
+      "Se você tocar em “Resumir”, nosso servidor repassa o texto à Anthropic ou, como reserva, à Cloudflare, só para escrever o resumo.",
       "Seus textos ficam salvos no seu celular, e você pode apagar quando quiser.",
       "Sem conta e sem cadastro.",
     ],
@@ -844,6 +850,7 @@ export const voicePages = {
     privacyTitle: "La tua privacy",
     privacy: [
       "L’audio arriva al nostro server con una connessione cifrata. Il server lo passa ai nostri fornitori di riconoscimento vocale solo per ottenere il testo: ElevenLabs e, come riserva, Cloudflare. Non archiviamo mai l’audio, e il nostro server non conserva il testo.",
+      "Se tocchi «Riassumi», il nostro server passa il testo ad Anthropic o, come riserva, a Cloudflare, solo per scrivere il riassunto.",
       "I tuoi testi sono salvati sul telefono e puoi eliminarli quando vuoi.",
       "Nessun account e nessuna registrazione.",
     ],
@@ -967,6 +974,7 @@ export const voicePages = {
     privacyTitle: "Gizliliğiniz",
     privacy: [
       "Ses, şifreli bir bağlantıyla sunucumuza gider. Sunucumuz onu yalnızca metni çıkarmak için konuşma tanıma sağlayıcılarımıza iletir: ElevenLabs, yedek olarak da Cloudflare. Sesi asla depolamayız, sunucumuz metni de saklamaz.",
+      "“Özetle” düğmesine dokunursanız sunucumuz metni yalnızca özeti yazmak için Anthropic’e, ona ulaşılamazsa Cloudflare’e iletir.",
       "Metinleriniz telefonunuzda saklanır ve istediğiniz zaman silebilirsiniz.",
       "Hesap ve kayıt gerekmez.",
     ],
@@ -1088,6 +1096,7 @@ export const voicePages = {
     privacyTitle: "プライバシー",
     privacy: [
       "音声は暗号化された接続でサーバーに送られ、テキストにする目的だけで音声認識の提供会社（ElevenLabs、予備としてCloudflare）に渡されます。音声を保存することはなく、サーバーはテキストも保管しません。",
+      "「要約」をタップすると、要約を作る目的だけで、サーバーからAnthropic（予備としてCloudflare）にテキストが渡されます。",
       "テキストはスマホに保存され、いつでも削除できます。",
       "アカウントも登録も不要です。",
     ],
@@ -1202,6 +1211,7 @@ export const voicePages = {
     privacyTitle: "개인정보 보호",
     privacy: [
       "음성은 암호화된 연결로 서버에 전송되고, 서버는 텍스트로 바꾸는 용도로만 음성 인식 업체(ElevenLabs, 예비로 Cloudflare)에 전달해요. 음성은 절대 저장하지 않고, 서버는 텍스트도 보관하지 않아요.",
+      "‘요약’을 누르면 서버는 요약을 만드는 용도로만 텍스트를 Anthropic(예비로 Cloudflare)에 전달해요.",
       "텍스트는 휴대전화에 저장되고 언제든 삭제할 수 있어요.",
       "계정도 가입도 필요 없어요.",
     ],
