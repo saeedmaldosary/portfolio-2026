@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const updated = "26 December 2026";
+const updated = "27 December 2026";
 const email = "saeedmaldosary@gmail.com";
 const googleAds = "https://policies.google.com/technologies/partner-sites";
 const playSubs = "https://play.google.com/store/account/subscriptions";
@@ -33,7 +33,16 @@ export default function NassuhPrivacy() {
           unavailable. We request deletion of the transcript at ElevenLabs right after it is returned to us. We never
           store the audio: our server holds it in memory only while it is being transcribed and discards it as soon as
           the text is ready. We do not listen to it or use it to train any model. The app also deletes its own temporary
-          copy of the file. Audio is only sent when you choose a voice note.
+          copy of the file. The only audio it sends is a voice note you shared, picked or recorded.
+        </p>
+        <p>
+          From app version 1.6.4, a voice note without a text can stay on your phone if the app closes before the text is
+          ready. From version 1.6.8, this is also so when you keep several shared ones for later. When you next open the
+          app, it sends the note by itself or asks you first. The audio is deleted once it has its text or when you leave
+          its screen without keeping it, and otherwise after 7 days, or when you next open the app after that.
+          &quot;Delete my data&quot; and &quot;Delete all transcripts&quot; do not delete this audio; uninstalling the
+          app does. If the app closes while you record, the unfinished recording can stay in the app&apos;s temporary
+          files until Android clears them or you uninstall the app.
         </p>
         <p>
           If a deletion request fails, our server repeats it up to two times. If ElevenLabs does not answer in time
@@ -189,7 +198,7 @@ export default function NassuhPrivacy() {
 
       <section dir="rtl" lang="ar" className="space-y-4 border-t pt-10" style={{ fontFamily: "var(--font-arabic)" }}>
         <h2 className="text-2xl font-semibold">نصّه – سياسة الخصوصية</h2>
-        <p className="text-sm text-muted-foreground">آخر تحديث: ٢٦ ديسمبر ٢٠٢٦</p>
+        <p className="text-sm text-muted-foreground">آخر تحديث: ٢٧ ديسمبر ٢٠٢٦</p>
         <p>
           «نصّه» تطبيق أندرويد يحوّل الرسائل الصوتية (الفويسات) إلى نص: تشارك الفويس له من تطبيق المحادثة، أو تختار ملف
           صوت، أو تسجّل داخل التطبيق. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
@@ -201,7 +210,14 @@ export default function NassuhPrivacy() {
           مزوّدي تحويل الكلام إلى نص لغرض واحد فقط هو استخراج النص: ElevenLabs، و Cloudflare Workers AI كبديل احتياطي إذا
           تعذّر ElevenLabs. ونطلب من ElevenLabs حذف النص عندهم مباشرة بعد ما يرجع لنا. لا نحفظ الصوت أبدًا: يبقى في ذاكرة
           خادمنا فقط أثناء التحويل ويُحذف أول ما يجهز النص، ولا نسمعه ولا نستخدمه لتدريب أي نموذج. ويحذف التطبيق نسخته
-          المؤقتة من الملف كذلك. لا يُرسل أي صوت إلا عندما تختار فويس.
+          المؤقتة من الملف كذلك. والصوت الوحيد الذي يرسله هو فويس شاركته أو اخترته أو سجّلته.
+        </p>
+        <p>
+          ومن الإصدار ١٫٦٫٤ قد يبقى في جوالك فويس ما تحوّل إلى نص، إذا انغلق التطبيق قبل ما يجهز النص. ومن الإصدار ١٫٦٫٨
+          يبقى أيضًا إذا شاركت عدة فويسات واخترت تحتفظ بالباقي لوقت ثاني. وعندما تفتح التطبيق مرة ثانية يرسله من نفسه أو
+          يسألك أولًا. ويُحذف الصوت أول ما يجهز نصه أو عندما تطلع من شاشته بدون ما تحتفظ به، وإلا فبعد ٧ أيام، أو عندما
+          تفتح التطبيق أول مرة بعدها. و«احذف بياناتي» و«احذف كل النصوص» ما تحذف هذا الصوت، لكن حذف التطبيق يحذفه. وإذا
+          انغلق التطبيق وأنت تسجّل، قد يبقى التسجيل الناقص في ملفات التطبيق المؤقتة إلى أن يمسحها أندرويد أو تحذف التطبيق.
         </p>
         <p>
           إذا فشل طلب الحذف، يعيده خادمنا مرتين كحد أقصى. وإذا لم يرد ElevenLabs في الوقت المحدد (من ٣٠ إلى ٦٠ ثانية
