@@ -54,7 +54,7 @@ export default function NassuhPrivacy() {
           too, and you can delete a single recording in Settings. Uninstalling the app deletes it in every version.
         </p>
         <p>
-          From the version after 1.6.9, the app asks under your first two texts whether the text is right. For this, the
+          From version 1.7.0, the app asks under your first two texts whether the text is right. For this, the
           audio of these two texts stays on your phone a little longer: until you say yes, the text has been written again
           or cannot be, or you leave it, and otherwise for an hour, or until you next open the app after that. &quot;Delete
           my data&quot; and &quot;Delete all transcripts&quot; delete it too. If you say no and choose a language, the app
@@ -96,7 +96,7 @@ export default function NassuhPrivacy() {
           audio or text.
         </p>
         <p>
-          From the version after 1.6.9, when a text is written again in a language you choose, our server keeps with this
+          From version 1.7.0, when a text is written again in a language you choose, our server keeps with this
           ID how many notes were written again, for 7 days, and a mark for each of these notes, for one day. The next daily
           cleanup, about 25 hours later at most, deletes them. The mark holds one-way codes made from the random key, the
           note&apos;s length and the language, with the time and the number of tries. The language itself is not kept.
@@ -254,7 +254,7 @@ export default function NassuhPrivacy() {
           الإعدادات. وحذف التطبيق يحذفه في كل الإصدارات.
         </p>
         <p>
-          ومن الإصدار اللي بعد ١٫٦٫٩ يسألك التطبيق تحت أول نصّين هل النص صحيح. وعشان كذا يبقى صوت هذين النصّين في جوالك
+          ومن الإصدار ١٫٧٫٠ يسألك التطبيق تحت أول نصّين هل النص صحيح. وعشان كذا يبقى صوت هذين النصّين في جوالك
           مدة أطول شوي: إلى أن تقول نعم، أو يُكتب النص من جديد أو يتعذّر ذلك، أو تطلع من النص، وإلا فلمدة ساعة، أو إلى أن
           تفتح التطبيق أول مرة بعدها. ويحذفه أيضًا «احذف بياناتي» و«احذف كل النصوص». وإذا قلت لا واخترت لغة، يرسل التطبيق
           الصوت مرة ثانية ومعه هذه اللغة. ويرسلهما خادمنا إلى ElevenLabs، أو إلى Cloudflare Workers AI كبديل احتياطي،
@@ -291,7 +291,7 @@ export default function NassuhPrivacy() {
           وعدد المحاولات، بدون الصوت ولا النص.
         </p>
         <p>
-          ومن الإصدار اللي بعد ١٫٦٫٩، إذا كُتب نص من جديد بلغة تختارها، يحفظ خادمنا مع هذا الرقم عدد الفويسات التي كُتبت من
+          ومن الإصدار ١٫٧٫٠، إذا كُتب نص من جديد بلغة تختارها، يحفظ خادمنا مع هذا الرقم عدد الفويسات التي كُتبت من
           جديد لمدة ٧ أيام، وعلامة لكل واحد منها لمدة يوم. ويحذفها التنظيف اليومي التالي خلال ٢٥ ساعة تقريبًا كحد أقصى.
           وفي العلامة رموز باتجاه واحد من المفتاح العشوائي وطول الفويس واللغة، مع الوقت وعدد المحاولات. ولا تُحفظ اللغة
           نفسها. وزر «احذف بياناتي» يحذف كل هذا مباشرة.
