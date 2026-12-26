@@ -37,12 +37,16 @@ export default function NassuhPrivacy() {
         </p>
         <p>
           From app version 1.6.4, a voice note without a text can stay on your phone if the app closes before the text is
-          ready. From version 1.6.8, this is also so when you keep several shared ones for later. When you next open the
-          app, it sends the note by itself or asks you first. The audio is deleted once it has its text or when you leave
-          its screen without keeping it, and otherwise after 7 days, or when you next open the app after that.
-          &quot;Delete my data&quot; and &quot;Delete all transcripts&quot; do not delete this audio; uninstalling the
-          app does. If the app closes while you record, the unfinished recording can stay in the app&apos;s temporary
-          files until Android clears them or you uninstall the app.
+          ready. From version 1.6.8, this is also so when you keep several shared ones for later, and from version 1.6.9
+          when you keep a recording, for example because you have no connection or have used up the day&apos;s notes. When
+          you next open the app, it may send the note by itself or ask you first. The audio is deleted once it has its
+          text or when you leave its screen without keeping it, and otherwise after 7 days, or when you next open the app
+          after that. If the app closes while you record, the unfinished recording can stay in the app&apos;s temporary
+          files too; version 1.6.9 and later delete it after the same time.
+        </p>
+        <p>
+          From version 1.6.9, &quot;Delete my data&quot; and &quot;Delete all transcripts&quot; delete all this audio
+          too, and you can delete a single recording in Settings. Uninstalling the app deletes it in every version.
         </p>
         <p>
           If a deletion request fails, our server repeats it up to two times. If ElevenLabs does not answer in time
@@ -95,9 +99,10 @@ export default function NassuhPrivacy() {
         <p>
           You can delete the record yourself in app version 1.6.1 and later: open Settings and tap &quot;Delete my
           data&quot;. This deletes what our server keeps with your ID: when you first and last used the app, the daily
-          counts, your free summaries and your plan. The transcripts on your phone stay, and Google Play keeps your
-          purchases. The next time you use the app, it gets a new ID and a new record starts. With an active plan or
-          pass this happens right away, because the app has to report it to our server again.
+          counts, your free summaries and your plan. From version 1.6.9, it also deletes audio on your phone that still
+          waits for its text. The transcripts on your phone stay, and Google Play keeps your purchases. The next time you
+          use the app, it gets a new ID and a new record starts. With an active plan or pass this happens right away,
+          because the app has to report it to our server again.
         </p>
         <p>
           Two traces go later. Counters that limit requests per minute carry the ID until the next daily
@@ -214,10 +219,15 @@ export default function NassuhPrivacy() {
         </p>
         <p>
           ومن الإصدار ١٫٦٫٤ قد يبقى في جوالك فويس ما تحوّل إلى نص، إذا انغلق التطبيق قبل ما يجهز النص. ومن الإصدار ١٫٦٫٨
-          يبقى أيضًا إذا شاركت عدة فويسات واخترت تحتفظ بالباقي لوقت ثاني. وعندما تفتح التطبيق مرة ثانية يرسله من نفسه أو
-          يسألك أولًا. ويُحذف الصوت أول ما يجهز نصه أو عندما تطلع من شاشته بدون ما تحتفظ به، وإلا فبعد ٧ أيام، أو عندما
-          تفتح التطبيق أول مرة بعدها. و«احذف بياناتي» و«احذف كل النصوص» ما تحذف هذا الصوت، لكن حذف التطبيق يحذفه. وإذا
-          انغلق التطبيق وأنت تسجّل، قد يبقى التسجيل الناقص في ملفات التطبيق المؤقتة إلى أن يمسحها أندرويد أو تحذف التطبيق.
+          يبقى أيضًا إذا شاركت عدة فويسات واخترت تحتفظ بالباقي لوقت ثاني، ومن الإصدار ١٫٦٫٩ إذا اخترت تحتفظ بتسجيل، مثلًا
+          لأن ما عندك اتصال أو انتهت فويسات اليوم. وعندما تفتح التطبيق مرة ثانية قد يرسله من نفسه أو يسألك أولًا. ويُحذف
+          الصوت أول ما يجهز نصه أو عندما تطلع من شاشته بدون ما تحتفظ به، وإلا فبعد ٧ أيام، أو عندما تفتح التطبيق أول مرة
+          بعدها. وإذا انغلق التطبيق وأنت تسجّل، قد يبقى التسجيل الناقص في ملفات التطبيق المؤقتة، ومن الإصدار ١٫٦٫٩
+          يُحذف بعد نفس المدة.
+        </p>
+        <p>
+          ومن الإصدار ١٫٦٫٩ يحذف «احذف بياناتي» و«احذف كل النصوص» كل هذا الصوت أيضًا، وتقدر تحذف تسجيلًا واحدًا من
+          الإعدادات. وحذف التطبيق يحذفه في كل الإصدارات.
         </p>
         <p>
           إذا فشل طلب الحذف، يعيده خادمنا مرتين كحد أقصى. وإذا لم يرد ElevenLabs في الوقت المحدد (من ٣٠ إلى ٦٠ ثانية
@@ -263,8 +273,9 @@ export default function NassuhPrivacy() {
         </p>
         <p>
           تقدر تحذف السجل بنفسك من الإصدار ١٫٦٫١ وما بعده: افتح الإعدادات واضغط «احذف بياناتي». ينحذف ما يحفظه خادمنا
-          مع رقمك العشوائي: وقت أول استخدام وآخر استخدام، وأعداد الأيام، وملخصاتك المجانية، وباقتك. وتبقى النصوص في
-          جوالك، وتبقى مشترياتك عند Google Play. وعندما تستخدم التطبيق مرة ثانية ياخذ رقمًا جديدًا ويبدأ سجل جديد.
+          مع رقمك العشوائي: وقت أول استخدام وآخر استخدام، وأعداد الأيام، وملخصاتك المجانية، وباقتك. ومن الإصدار ١٫٦٫٩
+          ينحذف معه أي صوت في جوالك ما تحوّل إلى نص. وتبقى النصوص في جوالك، وتبقى مشترياتك عند Google Play. وعندما
+          تستخدم التطبيق مرة ثانية ياخذ رقمًا جديدًا ويبدأ سجل جديد.
           وإذا كان عندك اشتراك أو باقة فعّالة يصير هذا مباشرة، لأن التطبيق لازم يُبلغ خادمنا بها من جديد.
         </p>
         <p>
