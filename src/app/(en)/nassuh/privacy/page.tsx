@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const updated = "25 December 2026";
+const updated = "26 December 2026";
 const email = "saeedmaldosary@gmail.com";
 const googleAds = "https://policies.google.com/technologies/partner-sites";
 const playSubs = "https://play.google.com/store/account/subscriptions";
@@ -62,10 +62,12 @@ export default function NassuhPrivacy() {
         <p>
           There is no account or sign-up. To apply the free daily limit, the app creates a random ID for this install
           (it is not your advertising ID, phone number or name). Our server keeps that ID with a count of how many notes
-          were used each day; daily counts are deleted after about a week. From app version 1.6.4, our server may also
-          keep a mark for each note with this ID, for about two days at most, so that trying again after a lost answer
-          does not use a second note: a one-way code made from a random key and the note&apos;s length, the time and the
-          number of tries, but no audio or text.
+          were used each day; daily counts are deleted after about a week. With Plus, it also keeps how many minutes of
+          audio and summaries were used that day (a summary counts as a number of minutes); a daily cleanup deletes
+          this, about 25 hours later at most. From app version 1.6.4, our server may also keep a mark for each note with
+          this ID, for about two days at most, so that trying again after a lost answer does not use a second note: a
+          one-way code made from a random key and the note&apos;s length, the time and the number of tries, but no
+          audio or text.
         </p>
         <p>
           With that ID our server also keeps the platform (Android), when the app was first and last used, and how
@@ -105,9 +107,9 @@ export default function NassuhPrivacy() {
           Our server does not store your IP address itself. When the app first connects, and for the anonymous counts
           below, it stores a scrambled form (hash) of the address with a count of requests in that minute, so that one
           address cannot send too many. The same kind of hash also limits how many long first voice notes (over 3
-          minutes) come from one address in a day. These hashes are not saved with your ID, and a daily cleanup
-          deletes them, about 25 hours later at most. Cloudflare, which runs our server, receives the address with
-          every connection.
+          minutes) and how many minutes of audio and summaries come from one address in a day. These hashes are not
+          saved with your ID, and a daily cleanup deletes them, about 25 hours later at most. Cloudflare, which runs our
+          server, receives the address with every connection.
         </p>
 
         <h2 className="text-lg font-semibold">Technical logs</h2>
@@ -187,7 +189,7 @@ export default function NassuhPrivacy() {
 
       <section dir="rtl" lang="ar" className="space-y-4 border-t pt-10" style={{ fontFamily: "var(--font-arabic)" }}>
         <h2 className="text-2xl font-semibold">نصّه – سياسة الخصوصية</h2>
-        <p className="text-sm text-muted-foreground">آخر تحديث: ٢٥ ديسمبر ٢٠٢٦</p>
+        <p className="text-sm text-muted-foreground">آخر تحديث: ٢٦ ديسمبر ٢٠٢٦</p>
         <p>
           «نصّه» تطبيق أندرويد يحوّل الرسائل الصوتية (الفويسات) إلى نص: تشارك الفويس له من تطبيق المحادثة، أو تختار ملف
           صوت، أو تسجّل داخل التطبيق. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
@@ -226,7 +228,8 @@ export default function NassuhPrivacy() {
         <p>
           لا يوجد حساب ولا تسجيل. لتطبيق الحد اليومي المجاني ينشئ التطبيق رقمًا عشوائيًا لهذا التثبيت (ليس معرّف الإعلانات
           ولا رقم جوالك ولا اسمك)، ويحفظ خادمنا هذا الرقم مع عدد الفويسات المستخدمة كل يوم، وتُحذف أعداد الأيام بعد أسبوع
-          تقريبًا. ومن الإصدار ١٫٦٫٤ قد يحفظ خادمنا مع هذا الرقم أيضًا علامة لكل فويس، لمدة يومين تقريبًا كحد أقصى،
+          تقريبًا. ومع بلس يحفظ أيضًا عدد دقائق الصوت والملخصات المستخدمة في اليوم (يُحسب الملخص بعدد من الدقائق)،
+          ويحذفه تنظيف يومي خلال ٢٥ ساعة تقريبًا كحد أقصى. ومن الإصدار ١٫٦٫٤ قد يحفظ خادمنا مع هذا الرقم أيضًا علامة لكل فويس، لمدة يومين تقريبًا كحد أقصى،
           حتى لا تُحسب إعادة المحاولة بعد ضياع الرد فويسًا ثانيًا: رمز باتجاه واحد من مفتاح عشوائي وطول الفويس، والوقت
           وعدد المحاولات، بدون الصوت ولا النص.
         </p>
@@ -263,7 +266,7 @@ export default function NassuhPrivacy() {
         <p>
           لا يحفظ خادمنا عنوان IP نفسه. عندما يتصل التطبيق أول مرة، وللإحصاءات المجهولة المذكورة تحت، يحفظ بصمة رقمية
           (hash) من العنوان مع عدد الطلبات في تلك الدقيقة، حتى لا يرسل عنوان واحد طلبات كثيرة. وببصمة مماثلة يحدّ من
-          عدد الفويسات الأولى الطويلة (أكثر من ٣ دقائق) من العنوان الواحد في اليوم. ولا تُحفظ هذه البصمات مع رقمك
+          عدد الفويسات الأولى الطويلة (أكثر من ٣ دقائق) وعدد دقائق الصوت والملخصات من العنوان الواحد في اليوم. ولا تُحفظ هذه البصمات مع رقمك
           العشوائي، ويحذفها تنظيف يومي خلال ٢٥ ساعة تقريبًا كحد أقصى. ويصل العنوان مع كل اتصال إلى Cloudflare التي
           تشغّل خادمنا.
         </p>
