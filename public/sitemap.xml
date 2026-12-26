@@ -1,69 +1,110 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- The two pages of the site, each pointing at its other-language version, then the voice-note app in ten languages
-     and the Quran revision app in eight (those pages carry their hreflang links themselves) -->
+<!-- The two pages of the site, each pointing at its other-language version, then the voice-note app in fifteen languages
+     and the Quran revision app in eight (those pages carry their hreflang links themselves).
+     lastmod: the day the page's text last changed. Search engines ignore it once it is wrong, so change it only with the text -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://saeedmaldosary.com/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saeedmaldosary.com/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://saeedmaldosary.com/ar/" />
   </url>
   <url>
     <loc>https://saeedmaldosary.com/ar/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saeedmaldosary.com/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://saeedmaldosary.com/ar/" />
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/en/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/ar/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/de/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/fr/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/es/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/pt-br/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/it/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/tr/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/ja/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/nassuh/ko/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://saeedmaldosary.com/nassuh/nl/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://saeedmaldosary.com/nassuh/sv/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://saeedmaldosary.com/nassuh/da/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://saeedmaldosary.com/nassuh/no/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://saeedmaldosary.com/nassuh/pl/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/quran-revision/en/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/quran-revision/ar/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/quran-revision/id/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/quran-revision/ms/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/quran-revision/tr/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/quran-revision/ur/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/quran-revision/fr/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://saeedmaldosary.com/quran-revision/bn/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>

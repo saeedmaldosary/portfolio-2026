@@ -258,6 +258,7 @@ export const t = {
     showSummary: "Show summary",
     contactTitle: "Contact",
     contactBody: "Have a role, a project or a question? Email me.",
+    appLink: "My Android app: turn a voice message into text",
   },
   ar: {
     dir: "rtl" as const,
@@ -281,5 +282,6 @@ export const t = {
     showSummary: "عرض الملخص",
     contactTitle: "تواصل",
     contactBody: "عندك فرصة وظيفية أو مشروع أو استفسار؟ راسلني على الإيميل.",
+    appLink: "تطبيقي على الأندرويد: حوّل الفويس إلى نص مكتوب",
   },
 };
