@@ -41,8 +41,13 @@ export default function NassuhPrivacy() {
           when you keep a recording, for example because you have no connection or have used up the day&apos;s notes. When
           you next open the app, it may send the note by itself or ask you first. The audio is deleted once it has its
           text or when you leave its screen without keeping it, and otherwise after 7 days, or when you next open the app
-          after that. If the app closes while you record, the unfinished recording can stay in the app&apos;s temporary
-          files too; version 1.6.9 and later delete it after the same time.
+          after that.
+        </p>
+        <p>
+          If the app closes while you record, version 1.6.9 and later ask you when you next open the app whether to turn
+          the unfinished recording into text. Without your yes, nothing of it is sent, and it is deleted after the same
+          time. In earlier versions it can stay in the app&apos;s temporary files; version 1.6.9 deletes those files when
+          it starts.
         </p>
         <p>
           From version 1.6.9, &quot;Delete my data&quot; and &quot;Delete all transcripts&quot; delete all this audio
@@ -222,8 +227,12 @@ export default function NassuhPrivacy() {
           يبقى أيضًا إذا شاركت عدة فويسات واخترت تحتفظ بالباقي لوقت ثاني، ومن الإصدار ١٫٦٫٩ إذا اخترت تحتفظ بتسجيل، مثلًا
           لأن ما عندك اتصال أو انتهت فويسات اليوم. وعندما تفتح التطبيق مرة ثانية قد يرسله من نفسه أو يسألك أولًا. ويُحذف
           الصوت أول ما يجهز نصه أو عندما تطلع من شاشته بدون ما تحتفظ به، وإلا فبعد ٧ أيام، أو عندما تفتح التطبيق أول مرة
-          بعدها. وإذا انغلق التطبيق وأنت تسجّل، قد يبقى التسجيل الناقص في ملفات التطبيق المؤقتة، ومن الإصدار ١٫٦٫٩
-          يُحذف بعد نفس المدة.
+          بعدها.
+        </p>
+        <p>
+          وإذا انغلق التطبيق وأنت تسجّل، يسألك من الإصدار ١٫٦٫٩ عندما تفتحه مرة ثانية إذا تبغى تحوّل التسجيل الناقص إلى
+          نص. وبدون موافقتك ما يُرسل منه شيء، ويُحذف بعد نفس المدة. وفي الإصدارات الأقدم قد يبقى في ملفات التطبيق
+          المؤقتة، ويحذف الإصدار ١٫٦٫٩ هذه الملفات عندما يشتغل.
         </p>
         <p>
           ومن الإصدار ١٫٦٫٩ يحذف «احذف بياناتي» و«احذف كل النصوص» كل هذا الصوت أيضًا، وتقدر تحذف تسجيلًا واحدًا من
