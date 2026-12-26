@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.saldosary.sahba",
+      "sha256_cert_fingerprints": ["7A:06:2C:E9:BA:0C:00:DD:CA:07:2F:83:DB:89:BE:6C:4A:A4:B2:96:73:5A:6C:44:C1:B0:F5:0C:E6:55:05:4E"]
+    }
+  }
+]

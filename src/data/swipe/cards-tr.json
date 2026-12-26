@@ -1,0 +1,6252 @@
+[
+ {
+  "id": "tr-emoji-001",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🩺🏥",
+  "answer": "Doktor",
+  "wrong": [
+   "Öğretmen",
+   "Pilot",
+   "Aşçı"
+  ],
+  "why": "Hastanede stetoskop kullanan kişi doktordur.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-002",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🍳🍝🍽️",
+  "answer": "Aşçı",
+  "wrong": [
+   "Diş hekimi",
+   "Pilot",
+   "Tesisatçı"
+  ],
+  "why": "Yemeği pişirip sunan kişi aşçıdır.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-003",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🕹️✈️",
+  "answer": "Pilot",
+  "wrong": [
+   "Çiftçi",
+   "Fırıncı",
+   "Öğretmen"
+  ],
+  "why": "Uçağı kullanan kişi pilottur.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-004",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🔥🚒",
+  "answer": "İtfaiyeci",
+  "wrong": [
+   "Tesisatçı",
+   "Aşçı",
+   "Diş hekimi"
+  ],
+  "why": "İtfaiye aracıyla yangına giden itfaiyecidir.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-005",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "👮🚓",
+  "answer": "Polis",
+  "wrong": [
+   "Fırıncı",
+   "Doktor",
+   "Ressam"
+  ],
+  "why": "Üniforma ve devriye aracı: polis.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-006",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🦷🩺",
+  "answer": "Diş hekimi",
+  "wrong": [
+   "Kuaför",
+   "Fırıncı",
+   "Terzi"
+  ],
+  "why": "Dişlerin doktoru diş hekimidir.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-007",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🍞🥐",
+  "answer": "Fırıncı",
+  "wrong": [
+   "Terzi",
+   "Tesisatçı",
+   "Pilot"
+  ],
+  "why": "Ekmek yapan kişi fırıncıdır.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-008",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🧵✂️👔",
+  "answer": "Terzi",
+  "wrong": [
+   "Ressam",
+   "Fırıncı",
+   "Elektrikçi"
+  ],
+  "why": "İplik, makas ve gömlek: terzi.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-009",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "✂️💇",
+  "answer": "Kuaför",
+  "wrong": [
+   "Aşçı",
+   "Pilot",
+   "Oto tamircisi"
+  ],
+  "why": "Saçı makasla kesen kişi kuafördür.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-010",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🚜🌾",
+  "answer": "Çiftçi",
+  "wrong": [
+   "Öğretmen",
+   "Diş hekimi",
+   "Pilot"
+  ],
+  "why": "Buğday tarlasında traktör: çiftçi.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-011",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🔧🚿",
+  "answer": "Tesisatçı",
+  "wrong": [
+   "Elektrikçi",
+   "Ressam",
+   "Fırıncı"
+  ],
+  "why": "Duşu tamir eden kişi tesisatçıdır.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-012",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🔌💡",
+  "answer": "Elektrikçi",
+  "wrong": [
+   "Tesisatçı",
+   "Çiftçi",
+   "Terzi"
+  ],
+  "why": "Fişler ve ampuller elektrikçinin işidir.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-013",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🚀🌕",
+  "answer": "Astronot",
+  "wrong": [
+   "Çiftçi",
+   "Fırıncı",
+   "Aşçı"
+  ],
+  "why": "Roketle Ay’a giden kişi astronottur.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-014",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🚗🔧",
+  "answer": "Oto tamircisi",
+  "wrong": [
+   "Fırıncı",
+   "Ressam",
+   "Diş hekimi"
+  ],
+  "why": "Arabaları onaran kişi oto tamircisidir.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-015",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🧪🥼",
+  "answer": "Bilim insanı",
+  "wrong": [
+   "Pilot",
+   "Çiftçi",
+   "Aşçı"
+  ],
+  "why": "Önlük ve deney tüpü: bilim insanı.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-016",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "📐📚🏫",
+  "answer": "Öğretmen",
+  "wrong": [
+   "Pilot",
+   "Fırıncı",
+   "Tesisatçı"
+  ],
+  "why": "Okulda ders veren kişi öğretmendir.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-017",
+  "type": "emoji",
+  "q": "Bu hangi meslek?",
+  "big": "🎨🖼️",
+  "answer": "Ressam",
+  "wrong": [
+   "Doktor",
+   "Çiftçi",
+   "Oto tamircisi"
+  ],
+  "why": "Palet ve tablo: ressam.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-emoji-018",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "✈️🧳🛂",
+  "answer": "Havalimanı",
+  "wrong": [
+   "Kütüphane",
+   "Çiftlik",
+   "Liman"
+  ],
+  "why": "Uçak, bavul ve pasaport: havalimanı.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-019",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "⛱️🌊🐚",
+  "answer": "Plaj",
+  "wrong": [
+   "Kütüphane",
+   "Tren garı",
+   "Müze"
+  ],
+  "why": "Şemsiye, dalga ve deniz kabuğu: plaj.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-020",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🌵🐪☀️",
+  "answer": "Çöl",
+  "wrong": [
+   "Akvaryum",
+   "Fırın",
+   "Liman"
+  ],
+  "why": "Kaktüs, deve ve güneş: çöl.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-021",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "📚🤫",
+  "answer": "Kütüphane",
+  "wrong": [
+   "Fırın",
+   "Havalimanı",
+   "Hayvanat bahçesi"
+  ],
+  "why": "Bol kitap ve sessizlik: kütüphane.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-022",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🦁🐘🦒",
+  "answer": "Hayvanat bahçesi",
+  "wrong": [
+   "Çiftlik",
+   "Akvaryum",
+   "Fırın"
+  ],
+  "why": "Aslan, fil ve zürafa bir arada: hayvanat bahçesi.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-023",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🐠🐙🦈",
+  "answer": "Akvaryum",
+  "wrong": [
+   "Kütüphane",
+   "Havalimanı",
+   "Çiftlik"
+  ],
+  "why": "Balık, ahtapot ve köpek balığı: akvaryum.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-024",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🐄🐓🚜",
+  "answer": "Çiftlik",
+  "wrong": [
+   "Liman",
+   "Kütüphane",
+   "Hastane"
+  ],
+  "why": "İnek, tavuk ve traktör: çiftlik.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-025",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🛒🍎🥖",
+  "answer": "Süpermarket",
+  "wrong": [
+   "Kütüphane",
+   "Spor salonu",
+   "Havalimanı"
+  ],
+  "why": "Alışveriş arabası ve yiyecekler: süpermarket.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-026",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🏋️💪",
+  "answer": "Spor salonu",
+  "wrong": [
+   "Hastane",
+   "Kütüphane",
+   "Sinema"
+  ],
+  "why": "Ağırlık ve kas: spor salonu.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-027",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🎬🍿🎟️",
+  "answer": "Sinema",
+  "wrong": [
+   "Eczane",
+   "Fırın",
+   "Müze"
+  ],
+  "why": "Film, patlamış mısır ve bilet: sinema.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-028",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "⚽🏟️",
+  "answer": "Stadyum",
+  "wrong": [
+   "Sinema",
+   "Kütüphane",
+   "Hastane"
+  ],
+  "why": "Seyircili futbol maçı: stadyum.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-029",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🏥🚑",
+  "answer": "Hastane",
+  "wrong": [
+   "Fırın",
+   "Okul",
+   "Tren garı"
+  ],
+  "why": "Ambulans hastaneye gider.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-030",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🏫🎒✏️",
+  "answer": "Okul",
+  "wrong": [
+   "Hastane",
+   "Süpermarket",
+   "Spor salonu"
+  ],
+  "why": "Okul çantası ve kalem: okul.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-031",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🏔️⛷️",
+  "answer": "Kayak merkezi",
+  "wrong": [
+   "Plaj",
+   "Çöl",
+   "Çiftlik"
+  ],
+  "why": "Karlı dağda kayak yapılır: kayak merkezi.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-032",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "⛺🔥🌲",
+  "answer": "Kamp alanı",
+  "wrong": [
+   "Sinema",
+   "Havalimanı",
+   "Stadyum"
+  ],
+  "why": "Ormanda çadır ve kamp ateşi: kamp alanı.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-033",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🚂🎫🕒",
+  "answer": "Tren garı",
+  "wrong": [
+   "Liman",
+   "Kütüphane",
+   "Spor salonu"
+  ],
+  "why": "Tren, bilet ve kalkış saati: tren garı.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-034",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "⚓🚢",
+  "answer": "Liman",
+  "wrong": [
+   "Havalimanı",
+   "Çöl",
+   "Kütüphane"
+  ],
+  "why": "Gemi ve çapa: liman.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-035",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🖼️🏛️",
+  "answer": "Müze",
+  "wrong": [
+   "Spor salonu",
+   "Eczane",
+   "Çiftlik"
+  ],
+  "why": "Büyük bir binada tablolar: müze.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-036",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "💊🏪",
+  "answer": "Eczane",
+  "wrong": [
+   "Okul",
+   "Çiftlik",
+   "Sinema"
+  ],
+  "why": "İlaç satılan yer eczanedir.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-037",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🥖🥐🏪",
+  "answer": "Fırın",
+  "wrong": [
+   "Eczane",
+   "Spor salonu",
+   "Kütüphane"
+  ],
+  "why": "Ekmek satılan dükkân fırındır.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-038",
+  "type": "emoji",
+  "q": "Burası neresi?",
+  "big": "🍽️🧾",
+  "answer": "Restoran",
+  "wrong": [
+   "Kütüphane",
+   "Hastane",
+   "Stadyum"
+  ],
+  "why": "Önce yemek, sonra hesap: restoran.",
+  "cat": "places"
+ },
+ {
+  "id": "tr-emoji-039",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "☀️🌧️",
+  "answer": "Gökkuşağı",
+  "wrong": [
+   "Yanardağ",
+   "Kardan adam",
+   "Güneş tutulması"
+  ],
+  "why": "Güneş ile yağmur bir araya gelince gökkuşağı çıkar.",
+  "cat": "nature"
+ },
+ {
+  "id": "tr-emoji-040",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🏔️🔥",
+  "answer": "Yanardağ",
+  "wrong": [
+   "Gökkuşağı",
+   "Kardan adam",
+   "Kumdan kale"
+  ],
+  "why": "İçinde ateş olan dağ yanardağdır.",
+  "cat": "nature"
+ },
+ {
+  "id": "tr-emoji-041",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "☀️⬆️",
+  "answer": "Gün doğumu",
+  "wrong": [
+   "Dolunay",
+   "Yanardağ",
+   "Kardan adam"
+  ],
+  "why": "Güneş yükseliyor: gün doğumu.",
+  "cat": "nature"
+ },
+ {
+  "id": "tr-emoji-042",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "❄️👨🥕",
+  "answer": "Kardan adam",
+  "wrong": [
+   "Yanardağ",
+   "Kumdan kale",
+   "Arı kovanı"
+  ],
+  "why": "Kar, adam ve havuç burun: kardan adam.",
+  "cat": "nature"
+ },
+ {
+  "id": "tr-emoji-043",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "☀️🌑",
+  "answer": "Güneş tutulması",
+  "wrong": [
+   "Gün doğumu",
+   "Gökkuşağı",
+   "Yanardağ"
+  ],
+  "why": "Ay, Güneş’in önüne geçer: Güneş tutulması.",
+  "cat": "nature"
+ },
+ {
+  "id": "tr-emoji-044",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🌍🌡️⬆️",
+  "answer": "Küresel ısınma",
+  "wrong": [
+   "Gün doğumu",
+   "Güneş tutulması",
+   "Gökkuşağı"
+  ],
+  "why": "Dünya’nın sıcaklığı artıyor: küresel ısınma.",
+  "cat": "nature"
+ },
+ {
+  "id": "tr-emoji-045",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🐝🏠",
+  "answer": "Arı kovanı",
+  "wrong": [
+   "Ağaç ev",
+   "Köpek kulübesi",
+   "Kumdan kale"
+  ],
+  "why": "Arıların evi arı kovanıdır.",
+  "cat": "nature"
+ },
+ {
+  "id": "tr-emoji-046",
+  "type": "emoji",
+  "q": "Hava nasıl?",
+  "big": "⚡🌧️💨",
+  "answer": "Fırtına",
+  "wrong": [
+   "Sis",
+   "Sıcak hava dalgası",
+   "Kar yağışı"
+  ],
+  "why": "Şimşek, yağmur ve rüzgâr: fırtına.",
+  "cat": "nature"
+ },
+ {
+  "id": "tr-emoji-047",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🌳🏠",
+  "answer": "Ağaç ev",
+  "wrong": [
+   "Arı kovanı",
+   "Köpek kulübesi",
+   "Kumdan kale"
+  ],
+  "why": "Ağaç ve ev: ağaç ev.",
+  "cat": "objects"
+ },
+ {
+  "id": "tr-emoji-048",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🐶🏠",
+  "answer": "Köpek kulübesi",
+  "wrong": [
+   "Arı kovanı",
+   "Ağaç ev",
+   "Kumdan kale"
+  ],
+  "why": "Köpeğin evi köpek kulübesidir.",
+  "cat": "objects"
+ },
+ {
+  "id": "tr-emoji-049",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🏖️🏰",
+  "answer": "Kumdan kale",
+  "wrong": [
+   "Ağaç ev",
+   "Kardan adam",
+   "Köpek kulübesi"
+  ],
+  "why": "Plajda yapılan kale: kumdan kale.",
+  "cat": "objects"
+ },
+ {
+  "id": "tr-emoji-050",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🦷🖌️",
+  "answer": "Diş fırçası",
+  "wrong": [
+   "Çalar saat",
+   "Yağmurluk",
+   "Güneş gözlüğü"
+  ],
+  "why": "Diş ve fırça: diş fırçası.",
+  "cat": "objects"
+ },
+ {
+  "id": "tr-emoji-051",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🌧️🧥",
+  "answer": "Yağmurluk",
+  "wrong": [
+   "Güneş gözlüğü",
+   "Diş fırçası",
+   "Çalar saat"
+  ],
+  "why": "Yağmurda giyilen mont yağmurluktur.",
+  "cat": "objects"
+ },
+ {
+  "id": "tr-emoji-052",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "☀️👓",
+  "answer": "Güneş gözlüğü",
+  "wrong": [
+   "Yağmurluk",
+   "Diş fırçası",
+   "Çalar saat"
+  ],
+  "why": "Güneş ve gözlük: güneş gözlüğü.",
+  "cat": "objects"
+ },
+ {
+  "id": "tr-emoji-053",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🔔🕖",
+  "answer": "Çalar saat",
+  "wrong": [
+   "Güneş gözlüğü",
+   "Diş fırçası",
+   "Yağmurluk"
+  ],
+  "why": "Zili çalan saat: çalar saat.",
+  "cat": "objects"
+ },
+ {
+  "id": "tr-emoji-054",
+  "type": "emoji",
+  "q": "Bu hangi hayvan?",
+  "big": "🐻❄️",
+  "answer": "Kutup ayısı",
+  "wrong": [
+   "Çita",
+   "Koala",
+   "Kaplumbağa"
+  ],
+  "why": "Karda yaşayan ayı kutup ayısıdır.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-055",
+  "type": "emoji",
+  "q": "Bu hangi hayvan?",
+  "big": "🐆💨",
+  "answer": "Çita",
+  "wrong": [
+   "Kaplumbağa",
+   "Koala",
+   "Penguen"
+  ],
+  "why": "Benekli ve çok hızlı: çita.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-056",
+  "type": "emoji",
+  "q": "Bu hangi hayvan?",
+  "big": "🐕🦯",
+  "answer": "Rehber köpek",
+  "wrong": [
+   "Çita",
+   "Penguen",
+   "Koala"
+  ],
+  "why": "Görme engelli kişilere yardım eder.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-057",
+  "type": "emoji",
+  "q": "Ortak noktaları ne?",
+  "big": "🐶🐱🐹",
+  "answer": "Evcil hayvanlar",
+  "wrong": [
+   "Çiftlik hayvanları",
+   "Deniz hayvanları",
+   "Böcekler"
+  ],
+  "why": "Köpek, kedi ve hamster evcil hayvandır.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-058",
+  "type": "emoji",
+  "q": "Ortak noktaları ne?",
+  "big": "🐄🐑🐓",
+  "answer": "Çiftlik hayvanları",
+  "wrong": [
+   "Yabani hayvanlar",
+   "Deniz hayvanları",
+   "Böcekler"
+  ],
+  "why": "İnek, koyun ve tavuk çiftlikte yaşar.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-059",
+  "type": "emoji",
+  "q": "Ortak noktaları ne?",
+  "big": "🐙🐠🐬",
+  "answer": "Deniz hayvanları",
+  "wrong": [
+   "Çiftlik hayvanları",
+   "Evcil hayvanlar",
+   "Böcekler"
+  ],
+  "why": "Ahtapot, balık ve yunus denizde yaşar.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-060",
+  "type": "emoji",
+  "q": "Ortak noktaları ne?",
+  "big": "🐜🐝🦋",
+  "answer": "Böcekler",
+  "wrong": [
+   "Deniz hayvanları",
+   "Çiftlik hayvanları",
+   "Evcil hayvanlar"
+  ],
+  "why": "Karınca, arı ve kelebek böcektir.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-061",
+  "type": "emoji",
+  "q": "Bu hangi yiyecek?",
+  "big": "🍓🍌🥝🥣",
+  "answer": "Meyve salatası",
+  "wrong": [
+   "Domates çorbası",
+   "Patlamış mısır",
+   "Pizza"
+  ],
+  "why": "Bir kâsede çeşit çeşit meyve: meyve salatası.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-062",
+  "type": "emoji",
+  "q": "Bu hangi yiyecek?",
+  "big": "🌽💥",
+  "answer": "Patlamış mısır",
+  "wrong": [
+   "Meyve salatası",
+   "Elmalı turta",
+   "Pizza"
+  ],
+  "why": "Mısır patlayınca patlamış mısır olur.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-063",
+  "type": "emoji",
+  "q": "Bu hangi yiyecek?",
+  "big": "🍎🥧",
+  "answer": "Elmalı turta",
+  "wrong": [
+   "Çikolatalı pasta",
+   "Patlamış mısır",
+   "Meyve salatası"
+  ],
+  "why": "Elma ve turta: elmalı turta.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-064",
+  "type": "emoji",
+  "q": "Bu hangi yiyecek?",
+  "big": "🍫🎂",
+  "answer": "Çikolatalı pasta",
+  "wrong": [
+   "Elmalı turta",
+   "Çilekli dondurma",
+   "Meyve salatası"
+  ],
+  "why": "Çikolata ve pasta: çikolatalı pasta.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-065",
+  "type": "emoji",
+  "q": "Bu hangi yiyecek?",
+  "big": "🥕🎂",
+  "answer": "Havuçlu kek",
+  "wrong": [
+   "Elmalı turta",
+   "Çilekli dondurma",
+   "Patlamış mısır"
+  ],
+  "why": "Havuç ve kek: havuçlu kek.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-066",
+  "type": "emoji",
+  "q": "Bu hangi yiyecek?",
+  "big": "🍓🍨",
+  "answer": "Çilekli dondurma",
+  "wrong": [
+   "Elmalı turta",
+   "Çikolatalı pasta",
+   "Patlamış mısır"
+  ],
+  "why": "Çilek ve dondurma: çilekli dondurma.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-067",
+  "type": "emoji",
+  "q": "Bu hangi yiyecek?",
+  "big": "🍅🥣",
+  "answer": "Domates çorbası",
+  "wrong": [
+   "Meyve salatası",
+   "Patlamış mısır",
+   "Elmalı turta"
+  ],
+  "why": "Domates ve çorba kâsesi: domates çorbası.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-068",
+  "type": "emoji",
+  "q": "Bu hangi yiyecek?",
+  "big": "🧀🍔",
+  "answer": "Çizburger",
+  "wrong": [
+   "Pizza",
+   "Domates çorbası",
+   "Meyve salatası"
+  ],
+  "why": "Peynirli hamburgere çizburger denir.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-069",
+  "type": "emoji",
+  "q": "Bu hangi içecek?",
+  "big": "🍊🧃",
+  "answer": "Portakal suyu",
+  "wrong": [
+   "Limonata",
+   "Sıcak çikolata",
+   "Çilekli süt"
+  ],
+  "why": "Portakal ve meyve suyu kutusu.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-070",
+  "type": "emoji",
+  "q": "Bu hangi içecek?",
+  "big": "🍋🥤",
+  "answer": "Limonata",
+  "wrong": [
+   "Portakal suyu",
+   "Sıcak çikolata",
+   "Çilekli süt"
+  ],
+  "why": "Bardakta limon: limonata.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-071",
+  "type": "emoji",
+  "q": "Bu hangi içecek?",
+  "big": "🍫☕",
+  "answer": "Sıcak çikolata",
+  "wrong": [
+   "Portakal suyu",
+   "Limonata",
+   "Çilekli süt"
+  ],
+  "why": "Sıcak fincanda çikolata.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-072",
+  "type": "emoji",
+  "q": "Bu hangi içecek?",
+  "big": "🍓🥛",
+  "answer": "Çilekli süt",
+  "wrong": [
+   "Limonata",
+   "Portakal suyu",
+   "Sıcak çikolata"
+  ],
+  "why": "Çilek ve süt: çilekli süt.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-073",
+  "type": "emoji",
+  "q": "Bu durumda ne denir?",
+  "big": "🎂🎉",
+  "answer": "İyi ki doğdun",
+  "wrong": [
+   "İyi geceler",
+   "Geçmiş olsun",
+   "Yakında görüşürüz"
+  ],
+  "why": "Pasta ve parti: iyi ki doğdun!",
+  "cat": "phrases"
+ },
+ {
+  "id": "tr-emoji-074",
+  "type": "emoji",
+  "q": "Bu durumda ne denir?",
+  "big": "🌅☕",
+  "answer": "Günaydın",
+  "wrong": [
+   "İyi geceler",
+   "İyi ki doğdun",
+   "Geçmiş olsun"
+  ],
+  "why": "Güneş doğuyor, kahve hazır: günaydın!",
+  "cat": "phrases"
+ },
+ {
+  "id": "tr-emoji-075",
+  "type": "emoji",
+  "q": "Bu durumda ne denir?",
+  "big": "🌙😴",
+  "answer": "İyi geceler",
+  "wrong": [
+   "Günaydın",
+   "Afiyet olsun",
+   "Bol şans"
+  ],
+  "why": "Ay çıktı, uyku vakti: iyi geceler!",
+  "cat": "phrases"
+ },
+ {
+  "id": "tr-emoji-076",
+  "type": "emoji",
+  "q": "Bu durumda ne denir?",
+  "big": "🎓🎉",
+  "answer": "Mezuniyetin kutlu olsun",
+  "wrong": [
+   "Geçmiş olsun",
+   "İyi geceler",
+   "Yakında görüşürüz"
+  ],
+  "why": "Mezuniyet kepi ve parti: mezuniyetin kutlu olsun!",
+  "cat": "phrases"
+ },
+ {
+  "id": "tr-emoji-077",
+  "type": "emoji",
+  "q": "Bu durumda ne denir?",
+  "big": "🤒💐",
+  "answer": "Geçmiş olsun",
+  "wrong": [
+   "Günaydın",
+   "Afiyet olsun",
+   "Mezuniyetin kutlu olsun"
+  ],
+  "why": "Hasta birine çiçek: geçmiş olsun!",
+  "cat": "phrases"
+ },
+ {
+  "id": "tr-emoji-078",
+  "type": "emoji",
+  "q": "Bu durumda ne denir?",
+  "big": "🍽️😋",
+  "answer": "Afiyet olsun",
+  "wrong": [
+   "İyi geceler",
+   "Yakında görüşürüz",
+   "Geçmiş olsun"
+  ],
+  "why": "Dolu bir tabak ve iştah: afiyet olsun!",
+  "cat": "phrases"
+ },
+ {
+  "id": "tr-emoji-079",
+  "type": "emoji",
+  "q": "Bu durumda ne denir?",
+  "big": "👋🔜",
+  "answer": "Yakında görüşürüz",
+  "wrong": [
+   "Günaydın",
+   "Afiyet olsun",
+   "Bol şans"
+  ],
+  "why": "El sallıyoruz: yakında görüşürüz!",
+  "cat": "phrases"
+ },
+ {
+  "id": "tr-emoji-080",
+  "type": "emoji",
+  "q": "Bu durumda ne denir?",
+  "big": "🍀🤞",
+  "answer": "Bol şans",
+  "wrong": [
+   "Afiyet olsun",
+   "Geçmiş olsun",
+   "İyi geceler"
+  ],
+  "why": "Yonca ve şans dileyen parmaklar: bol şans!",
+  "cat": "phrases"
+ },
+ {
+  "id": "tr-emoji-081",
+  "type": "emoji",
+  "q": "Bu durumda ne denir?",
+  "big": "✈️👋",
+  "answer": "İyi yolculuklar",
+  "wrong": [
+   "İyi ki doğdun",
+   "Afiyet olsun",
+   "Geçmiş olsun"
+  ],
+  "why": "Uçakla giden birine: iyi yolculuklar!",
+  "cat": "phrases"
+ },
+ {
+  "id": "tr-emoji-082",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "☀️🌼",
+  "answer": "Ayçiçeği",
+  "wrong": [
+   "Menekşe",
+   "Lale",
+   "Gül"
+  ],
+  "why": "Güneşe dönen çiçek: ayçiçeği.",
+  "cat": "words"
+ },
+ {
+  "id": "tr-emoji-083",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "💻⌨️",
+  "answer": "Bilgisayar",
+  "wrong": [
+   "Televizyon",
+   "Buzdolabı",
+   "Radyo"
+  ],
+  "why": "Ekranı ve klavyesi olan makine: bilgisayar.",
+  "cat": "words"
+ },
+ {
+  "id": "tr-emoji-084",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🧊🚪🥛",
+  "answer": "Buzdolabı",
+  "wrong": [
+   "Fırın",
+   "Çamaşır makinesi",
+   "Ütü"
+  ],
+  "why": "Buz ve dolap: buzdolabı.",
+  "cat": "words"
+ },
+ {
+  "id": "tr-emoji-085",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "☁️🏢",
+  "answer": "Gökdelen",
+  "wrong": [
+   "Kulübe",
+   "Köprü",
+   "Çadır"
+  ],
+  "why": "Göğü delen bina: gökdelen.",
+  "cat": "words"
+ },
+ {
+  "id": "tr-emoji-086",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "👕🧼",
+  "answer": "Çamaşır makinesi",
+  "wrong": [
+   "Bulaşık makinesi",
+   "Elektrik süpürgesi",
+   "Buzdolabı"
+  ],
+  "why": "Çamaşırları yıkar: çamaşır makinesi.",
+  "cat": "words"
+ },
+ {
+  "id": "tr-emoji-087",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "🍽️🧼",
+  "answer": "Bulaşık makinesi",
+  "wrong": [
+   "Çamaşır makinesi",
+   "Buzdolabı",
+   "Ütü"
+  ],
+  "why": "Bulaşıkları yıkar: bulaşık makinesi.",
+  "cat": "words"
+ },
+ {
+  "id": "tr-emoji-088",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "⌚💪",
+  "answer": "Kol saati",
+  "wrong": [
+   "Duvar saati",
+   "Kum saati",
+   "Bilezik"
+  ],
+  "why": "Kol ve saat: kol saati.",
+  "cat": "words"
+ },
+ {
+  "id": "tr-emoji-089",
+  "type": "emoji",
+  "q": "Bu hangi sözcük?",
+  "big": "⏳🏖️",
+  "answer": "Kum saati",
+  "wrong": [
+   "Kol saati",
+   "Duvar saati",
+   "Pusula"
+  ],
+  "why": "Kum ve saat: kum saati.",
+  "cat": "words"
+ },
+ {
+  "id": "tr-emoji-090",
+  "type": "emoji",
+  "q": "Bu hangi hayvan?",
+  "big": "🌊🐴",
+  "answer": "Denizatı",
+  "wrong": [
+   "Denizyıldızı",
+   "Yengeç",
+   "Yunus"
+  ],
+  "why": "Deniz ve at: denizatı.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-091",
+  "type": "emoji",
+  "q": "Bu hangi hayvan?",
+  "big": "🌊⭐",
+  "answer": "Denizyıldızı",
+  "wrong": [
+   "Denizatı",
+   "Denizanası",
+   "Midye"
+  ],
+  "why": "Deniz ve yıldız: denizyıldızı.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-092",
+  "type": "emoji",
+  "q": "Bu hangi hayvan?",
+  "big": "🌊👩",
+  "answer": "Denizanası",
+  "wrong": [
+   "Denizatı",
+   "Denizyıldızı",
+   "Istakoz"
+  ],
+  "why": "Deniz ve ana: denizanası.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-093",
+  "type": "emoji",
+  "q": "Bu hangi hayvan?",
+  "big": "🍀🐞",
+  "answer": "Uğur böceği",
+  "wrong": [
+   "Ateş böceği",
+   "Karınca",
+   "Çekirge"
+  ],
+  "why": "Uğur getirdiği söylenir: uğur böceği.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-094",
+  "type": "emoji",
+  "q": "Bu hangi hayvan?",
+  "big": "🔥🐞✨",
+  "answer": "Ateş böceği",
+  "wrong": [
+   "Uğur böceği",
+   "Arı",
+   "Kelebek"
+  ],
+  "why": "Geceleri ışık saçar: ateş böceği.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-emoji-095",
+  "type": "emoji",
+  "q": "Bu hangi yiyecek?",
+  "big": "🐟🥖",
+  "answer": "Balık ekmek",
+  "wrong": [
+   "Menemen",
+   "Baklava",
+   "Simit"
+  ],
+  "why": "Balık ve ekmek: balık ekmek.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-emoji-096",
+  "type": "emoji",
+  "q": "Bu hangi deyim ya da söz?",
+  "big": "⏰💰",
+  "answer": "Vakit nakittir",
+  "wrong": [
+   "Zaman uçup gider",
+   "Çorap söküğü gibi",
+   "Devede kulak"
+  ],
+  "why": "Saat ve para: vakit nakittir.",
+  "cat": "sayings"
+ },
+ {
+  "id": "tr-emoji-097",
+  "type": "emoji",
+  "q": "Bu hangi deyim ya da söz?",
+  "big": "🐪👂",
+  "answer": "Devede kulak",
+  "wrong": [
+   "Vakit nakittir",
+   "Kara koyun",
+   "Etekleri zil çalmak"
+  ],
+  "why": "Büyüğün yanında çok küçük kalan şey.",
+  "cat": "sayings"
+ },
+ {
+  "id": "tr-emoji-098",
+  "type": "emoji",
+  "q": "Bu hangi deyim ya da söz?",
+  "big": "🐱🐶💥",
+  "answer": "Kedi köpek gibi",
+  "wrong": [
+   "Devede kulak",
+   "Çantada keklik",
+   "Balık hafızalı"
+  ],
+  "why": "Sürekli kavga edenler için söylenir.",
+  "cat": "sayings"
+ },
+ {
+  "id": "tr-emoji-099",
+  "type": "emoji",
+  "q": "Bu hangi deyim ya da söz?",
+  "big": "👜🐦",
+  "answer": "Çantada keklik",
+  "wrong": [
+   "Devede kulak",
+   "Kedi köpek gibi",
+   "Vakit nakittir"
+  ],
+  "why": "Elde edilmesi kesin olan şey.",
+  "cat": "sayings"
+ },
+ {
+  "id": "tr-emoji-100",
+  "type": "emoji",
+  "q": "Bu hangi deyim ya da söz?",
+  "big": "🐟🧠",
+  "answer": "Balık hafızalı",
+  "wrong": [
+   "Çantada keklik",
+   "Devede kulak",
+   "Kedi köpek gibi"
+  ],
+  "why": "Çabuk unutan kişiye balık hafızalı denir.",
+  "cat": "sayings"
+ },
+ {
+  "id": "tr-emoji-101",
+  "type": "emoji",
+  "q": "Bu hangi deyim ya da söz?",
+  "big": "👗🔔",
+  "answer": "Etekleri zil çalmak",
+  "wrong": [
+   "Balık hafızalı",
+   "Çantada keklik",
+   "Devede kulak"
+  ],
+  "why": "Çok sevinmek: etekleri zil çalmak.",
+  "cat": "sayings"
+ },
+ {
+  "id": "tr-quiz-001",
+  "type": "quiz",
+  "q": "Fransa’nın başkenti neresidir?",
+  "answer": "Paris",
+  "wrong": [
+   "Lyon",
+   "Marsilya",
+   "Nice"
+  ],
+  "why": "Paris, Fransa’nın başkenti ve en büyük şehridir.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-002",
+  "type": "quiz",
+  "q": "Japonya’nın başkenti neresidir?",
+  "answer": "Tokyo",
+  "wrong": [
+   "Osaka",
+   "Kyoto",
+   "Nagoya"
+  ],
+  "why": "Japonya’nın başkenti Tokyo’dur.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-003",
+  "type": "quiz",
+  "q": "Kanada’nın başkenti neresidir?",
+  "answer": "Ottawa",
+  "wrong": [
+   "Toronto",
+   "Vancouver",
+   "Montreal"
+  ],
+  "why": "Toronto daha büyüktür ama başkent Ottawa’dır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-004",
+  "type": "quiz",
+  "q": "Avustralya’nın başkenti neresidir?",
+  "answer": "Canberra",
+  "wrong": [
+   "Sidney",
+   "Melbourne",
+   "Perth"
+  ],
+  "why": "Canberra başkent olması için kuruldu.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-005",
+  "type": "quiz",
+  "q": "İspanya’nın başkenti neresidir?",
+  "answer": "Madrid",
+  "wrong": [
+   "Barselona",
+   "Sevilla",
+   "Valensiya"
+  ],
+  "why": "Madrid, ülkenin neredeyse tam ortasındadır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-006",
+  "type": "quiz",
+  "q": "Almanya’nın başkenti neresidir?",
+  "answer": "Berlin",
+  "wrong": [
+   "Münih",
+   "Hamburg",
+   "Frankfurt"
+  ],
+  "why": "Almanya’nın başkenti Berlin’dir.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-007",
+  "type": "quiz",
+  "q": "Brezilya’nın başkenti neresidir?",
+  "answer": "Brasilia",
+  "wrong": [
+   "Rio de Janeiro",
+   "São Paulo",
+   "Salvador"
+  ],
+  "why": "Brasilia başkent olması için kuruldu.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-008",
+  "type": "quiz",
+  "q": "Kenya’nın başkenti neresidir?",
+  "answer": "Nairobi",
+  "wrong": [
+   "Mombasa",
+   "Kisumu",
+   "Nakuru"
+  ],
+  "why": "Kenya’nın başkenti Nairobi’dir.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-009",
+  "type": "quiz",
+  "q": "Yunanistan’ın başkenti neresidir?",
+  "answer": "Atina",
+  "wrong": [
+   "Selanik",
+   "Patras",
+   "Kandiye"
+  ],
+  "why": "Yunanistan’ın başkenti Atina’dır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-010",
+  "type": "quiz",
+  "q": "Fas’ın başkenti neresidir?",
+  "answer": "Rabat",
+  "wrong": [
+   "Kazablanka",
+   "Marakeş",
+   "Fes"
+  ],
+  "why": "En büyük şehir Kazablanka, başkent Rabat’tır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-011",
+  "type": "quiz",
+  "q": "Hindistan’ın başkenti neresidir?",
+  "answer": "Yeni Delhi",
+  "wrong": [
+   "Mumbai",
+   "Kalküta",
+   "Chennai"
+  ],
+  "why": "Hindistan’ın başkenti Yeni Delhi’dir.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-012",
+  "type": "quiz",
+  "q": "Güney Kore’nin başkenti neresidir?",
+  "answer": "Seul",
+  "wrong": [
+   "Busan",
+   "Incheon",
+   "Daegu"
+  ],
+  "why": "Güney Kore’nin başkenti Seul’dür.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-013",
+  "type": "quiz",
+  "q": "Mısır’ın başkenti neresidir?",
+  "answer": "Kahire",
+  "wrong": [
+   "İskenderiye",
+   "Gize",
+   "Luksor"
+  ],
+  "why": "Kahire, Nil Nehri’nin kıyısındadır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-014",
+  "type": "quiz",
+  "q": "Yeni Zelanda’nın başkenti neresidir?",
+  "answer": "Wellington",
+  "wrong": [
+   "Auckland",
+   "Christchurch",
+   "Hamilton"
+  ],
+  "why": "Auckland daha büyüktür ama başkent Wellington’dır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-015",
+  "type": "quiz",
+  "q": "Afrika ile Avustralya arasında hangi okyanus var?",
+  "answer": "Hint Okyanusu",
+  "wrong": [
+   "Atlas Okyanusu",
+   "Büyük Okyanus",
+   "Arktik Okyanusu"
+  ],
+  "why": "Hint Okyanusu, Doğu Afrika’dan Avustralya’ya uzanır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-016",
+  "type": "quiz",
+  "q": "Londra’dan New York’a uçarken hangi okyanus geçilir?",
+  "answer": "Atlas Okyanusu",
+  "wrong": [
+   "Büyük Okyanus",
+   "Hint Okyanusu",
+   "Arktik Okyanusu"
+  ],
+  "why": "Atlas Okyanusu, Avrupa ile Kuzey Amerika’yı ayırır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-017",
+  "type": "quiz",
+  "q": "Everest Dağı hangi sıradağlardadır?",
+  "answer": "Himalayalar",
+  "wrong": [
+   "And Dağları",
+   "Alpler",
+   "Kayalık Dağlar"
+  ],
+  "why": "Deniz seviyesinden en yüksek dağ Himalayalar’dadır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-018",
+  "type": "quiz",
+  "q": "Machu Picchu hangi ülkededir?",
+  "answer": "Peru",
+  "wrong": [
+   "Şili",
+   "Meksika",
+   "Kolombiya"
+  ],
+  "why": "Machu Picchu, Peru’daki And Dağları’ndadır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-019",
+  "type": "quiz",
+  "q": "Amazon Nehri hangi okyanusa dökülür?",
+  "answer": "Atlas Okyanusu",
+  "wrong": [
+   "Büyük Okyanus",
+   "Hint Okyanusu",
+   "Arktik Okyanusu"
+  ],
+  "why": "Brezilya’nın kuzeyinde Atlas Okyanusu’na dökülür.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-020",
+  "type": "quiz",
+  "q": "Kanalları ve gondollarıyla ünlü şehir hangisidir?",
+  "answer": "Venedik",
+  "wrong": [
+   "Floransa",
+   "Roma",
+   "Napoli"
+  ],
+  "why": "Venedik, kanallarla bağlı adalar üzerine kuruludur.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-021",
+  "type": "quiz",
+  "q": "Haritada çizmeye benzeyen ülke hangisidir?",
+  "answer": "İtalya",
+  "wrong": [
+   "Yunanistan",
+   "İspanya",
+   "Portekiz"
+  ],
+  "why": "İtalya’nın uzun yarımadası çizmeye benzer.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-022",
+  "type": "quiz",
+  "q": "Büyük Set Resifi hangi ülkenin kıyısındadır?",
+  "answer": "Avustralya",
+  "wrong": [
+   "Yeni Zelanda",
+   "Endonezya",
+   "Fiji"
+  ],
+  "why": "Avustralya’nın kuzeydoğu kıyısı boyunca uzanır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-023",
+  "type": "quiz",
+  "q": "Dünyanın en büyük okyanusu hangisidir?",
+  "answer": "Pasifik Okyanusu",
+  "wrong": [
+   "Atlas Okyanusu",
+   "Hint Okyanusu",
+   "Arktik Okyanusu"
+  ],
+  "why": "Büyük Okyanus da denir; en derin okyanus da odur.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-024",
+  "type": "quiz",
+  "q": "Kilimanjaro Dağı hangi ülkededir?",
+  "answer": "Tanzanya",
+  "wrong": [
+   "Kenya",
+   "Uganda",
+   "Etiyopya"
+  ],
+  "why": "Tanzanya’nın kuzeyinde, Kenya sınırına yakındır.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-025",
+  "type": "quiz",
+  "q": "Kayalara oyulmuş Petra antik kenti hangi ülkededir?",
+  "answer": "Ürdün",
+  "wrong": [
+   "Mısır",
+   "Lübnan",
+   "Umman"
+  ],
+  "why": "Petra, Ürdün’ün güneyindedir.",
+  "cat": "geography"
+ },
+ {
+  "id": "tr-quiz-026",
+  "type": "quiz",
+  "q": "Güneş Sistemi’nin en büyük gezegeni hangisidir?",
+  "answer": "Jüpiter",
+  "wrong": [
+   "Satürn",
+   "Neptün",
+   "Uranüs"
+  ],
+  "why": "Jüpiter’in içine 1000’den fazla Dünya sığar.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-027",
+  "type": "quiz",
+  "q": "Güneş’e en yakın gezegen hangisidir?",
+  "answer": "Merkür",
+  "wrong": [
+   "Venüs",
+   "Mars",
+   "Dünya"
+  ],
+  "why": "Merkür, Güneş’e en yakın yörüngede döner.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-028",
+  "type": "quiz",
+  "q": "Hangi gezegene Kızıl Gezegen denir?",
+  "answer": "Mars",
+  "wrong": [
+   "Venüs",
+   "Jüpiter",
+   "Merkür"
+  ],
+  "why": "Toprağındaki demir oksit onu kızıl gösterir.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-029",
+  "type": "quiz",
+  "q": "Suyun kimyasal formülü nedir?",
+  "answer": "H₂O",
+  "wrong": [
+   "CO₂",
+   "O₂",
+   "NaCl"
+  ],
+  "why": "İki hidrojen ve bir oksijen atomu vardır.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-030",
+  "type": "quiz",
+  "q": "Bitkiler fotosentez için hangi gazı alır?",
+  "answer": "Karbondioksit",
+  "wrong": [
+   "Oksijen",
+   "Azot",
+   "Helyum"
+  ],
+  "why": "Bu gaz, su ve ışıkla kendi besinlerini üretirler.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-031",
+  "type": "quiz",
+  "q": "Deniz seviyesinde su kaç derecede kaynar?",
+  "answer": "100 °C",
+  "wrong": [
+   "50 °C",
+   "80 °C",
+   "120 °C"
+  ],
+  "why": "Normal basınçta saf su 100 °C’de kaynar.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-032",
+  "type": "quiz",
+  "q": "Kanı vücuda hangi organ pompalar?",
+  "answer": "Kalp",
+  "wrong": [
+   "Akciğer",
+   "Karaciğer",
+   "Böbrek"
+  ],
+  "why": "Kalp, kanı pompalayan bir kastır.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-033",
+  "type": "quiz",
+  "q": "Yetişkin bir insanda genelde kaç kemik vardır?",
+  "answer": "206",
+  "wrong": [
+   "186",
+   "226",
+   "306"
+  ],
+  "why": "Yetişkin iskeletinde genelde 206 kemik bulunur.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-034",
+  "type": "quiz",
+  "q": "İnsan vücudunun en büyük organı hangisidir?",
+  "answer": "Deri",
+  "wrong": [
+   "Kalp",
+   "Beyin",
+   "Mide"
+  ],
+  "why": "Deri bütün vücudu kaplar.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-035",
+  "type": "quiz",
+  "q": "Cisimleri yere çeken kuvvet hangisidir?",
+  "answer": "Yer çekimi",
+  "wrong": [
+   "Manyetizma",
+   "Sürtünme",
+   "Elektrik"
+  ],
+  "why": "Cisimler yer çekimi yüzünden düşer.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-036",
+  "type": "quiz",
+  "q": "Atomun merkezine ne denir?",
+  "answer": "Çekirdek",
+  "wrong": [
+   "Elektron",
+   "Molekül",
+   "Yörünge"
+  ],
+  "why": "Çok küçüktür ama kütlenin neredeyse tamamı oradadır.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-037",
+  "type": "quiz",
+  "q": "Geniş halkalarıyla ünlü gezegen hangisidir?",
+  "answer": "Satürn",
+  "wrong": [
+   "Mars",
+   "Merkür",
+   "Venüs"
+  ],
+  "why": "Satürn’ün halkaları buz ve kayadan oluşur.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-038",
+  "type": "quiz",
+  "q": "Altının kimyasal simgesi nedir?",
+  "answer": "Au",
+  "wrong": [
+   "Ag",
+   "Al",
+   "Gd"
+  ],
+  "why": "Au, Latince “aurum” sözcüğünden gelir.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-039",
+  "type": "quiz",
+  "q": "Dünya, Güneş’in etrafında bir turu ne kadar sürede tamamlar?",
+  "answer": "Yaklaşık bir yıl",
+  "wrong": [
+   "Yaklaşık bir gün",
+   "Yaklaşık bir ay",
+   "Yaklaşık bir hafta"
+  ],
+  "why": "Bir tur yaklaşık 365 gün sürer.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-040",
+  "type": "quiz",
+  "q": "Su buharının suya dönüşmesine ne denir?",
+  "answer": "Yoğuşma",
+  "wrong": [
+   "Buharlaşma",
+   "Erime",
+   "Donma"
+  ],
+  "why": "Soğuk bardakta oluşan damlalar gibi.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-041",
+  "type": "quiz",
+  "q": "Oksijeni hangi kan hücreleri taşır?",
+  "answer": "Alyuvarlar",
+  "wrong": [
+   "Akyuvarlar",
+   "Trombositler",
+   "Sinir hücreleri"
+  ],
+  "why": "Oksijeni akciğerlerden bütün vücuda taşırlar.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-042",
+  "type": "quiz",
+  "q": "Termometre neyi ölçer?",
+  "answer": "Sıcaklık",
+  "wrong": [
+   "Basınç",
+   "Ağırlık",
+   "Hız"
+  ],
+  "why": "Bir şeyin ne kadar sıcak ya da soğuk olduğunu gösterir.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-043",
+  "type": "quiz",
+  "q": "Havanın büyük bölümünü hangi gaz oluşturur?",
+  "answer": "Azot",
+  "wrong": [
+   "Oksijen",
+   "Karbondioksit",
+   "Argon"
+  ],
+  "why": "Havanın yaklaşık yüzde 78’i azottur.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-044",
+  "type": "quiz",
+  "q": "Deri güneş ışığında hangi vitamini üretir?",
+  "answer": "D vitamini",
+  "wrong": [
+   "C vitamini",
+   "A vitamini",
+   "K vitamini"
+  ],
+  "why": "Güneş, derinin D vitamini üretmesine yardım eder.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-045",
+  "type": "quiz",
+  "q": "İnsan kalbinde kaç odacık vardır?",
+  "answer": "4",
+  "wrong": [
+   "2",
+   "3",
+   "6"
+  ],
+  "why": "İki kulakçık ve iki karıncık.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-046",
+  "type": "quiz",
+  "q": "Oda sıcaklığında sıvı olan metal hangisidir?",
+  "answer": "Cıva",
+  "wrong": [
+   "Demir",
+   "Bakır",
+   "Gümüş"
+  ],
+  "why": "Cıva oda sıcaklığında sıvı kalır.",
+  "cat": "science"
+ },
+ {
+  "id": "tr-quiz-047",
+  "type": "quiz",
+  "q": "Karadaki en hızlı hayvan hangisidir?",
+  "answer": "Çita",
+  "wrong": [
+   "Aslan",
+   "At",
+   "Ceylan"
+  ],
+  "why": "Hiçbir kara hayvanı çita kadar hızlı koşamaz.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-048",
+  "type": "quiz",
+  "q": "Dünyanın en büyük hayvanı hangisidir?",
+  "answer": "Mavi balina",
+  "wrong": [
+   "Fil",
+   "Balina köpek balığı",
+   "Zürafa"
+  ],
+  "why": "Bugün yaşayan en büyük hayvandır.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-049",
+  "type": "quiz",
+  "q": "Dünyanın en uzun boylu hayvanı hangisidir?",
+  "answer": "Zürafa",
+  "wrong": [
+   "Fil",
+   "Deve",
+   "Deve kuşu"
+  ],
+  "why": "Uzun bacakları ve boynu sayesinde.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-050",
+  "type": "quiz",
+  "q": "Bir örümceğin kaç bacağı vardır?",
+  "answer": "8",
+  "wrong": [
+   "6",
+   "10",
+   "12"
+  ],
+  "why": "Örümceklerin sekiz, böceklerin altı bacağı vardır.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-051",
+  "type": "quiz",
+  "q": "Yetişkin bir böceğin kaç bacağı vardır?",
+  "answer": "6",
+  "wrong": [
+   "4",
+   "8",
+   "10"
+  ],
+  "why": "Böceklerin üç çift bacağı vardır.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-052",
+  "type": "quiz",
+  "q": "Tırtıl büyüyünce neye dönüşür?",
+  "answer": "Kelebek",
+  "wrong": [
+   "Arı",
+   "Uğur böceği",
+   "Yusufçuk"
+  ],
+  "why": "Tırtıl kozadan kelebek olarak çıkar.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-053",
+  "type": "quiz",
+  "q": "Bu kuşlardan hangisi uçamaz?",
+  "answer": "Penguen",
+  "wrong": [
+   "Kartal",
+   "Baykuş",
+   "Serçe"
+  ],
+  "why": "Penguen kanatlarını yüzmek için kullanır.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-054",
+  "type": "quiz",
+  "q": "Gerçekten uçabilen memeli hangisidir?",
+  "answer": "Yarasa",
+  "wrong": [
+   "Uçan sincap",
+   "Rakun",
+   "Gelincik"
+  ],
+  "why": "Yarasa uçar, uçan sincap ise yalnızca süzülür.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-055",
+  "type": "quiz",
+  "q": "Dev panda en çok ne yer?",
+  "answer": "Bambu",
+  "wrong": [
+   "Balık",
+   "Böcek",
+   "Meyve"
+  ],
+  "why": "Besininin neredeyse tamamı bambudur.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-056",
+  "type": "quiz",
+  "q": "Yalnızca bitki yiyen hayvanlara ne denir?",
+  "answer": "Otçul",
+  "wrong": [
+   "Etçil",
+   "Hepçil",
+   "Yırtıcı"
+  ],
+  "why": "İnek ve tavşan otçuldur.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-057",
+  "type": "quiz",
+  "q": "Kurbağa hangi hayvan grubundandır?",
+  "answer": "İki yaşamlılar",
+  "wrong": [
+   "Sürüngenler",
+   "Memeliler",
+   "Balıklar"
+  ],
+  "why": "Semender de iki yaşamlıdır.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-058",
+  "type": "quiz",
+  "q": "Balina hangi hayvan grubundandır?",
+  "answer": "Memeliler",
+  "wrong": [
+   "Balıklar",
+   "Sürüngenler",
+   "İki yaşamlılar"
+  ],
+  "why": "Hava solur ve yavrusunu emzirir.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-059",
+  "type": "quiz",
+  "q": "Ahtapotun kaç kalbi vardır?",
+  "answer": "3",
+  "wrong": [
+   "1",
+   "2",
+   "8"
+  ],
+  "why": "Ahtapotun üç kalbi vardır.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-060",
+  "type": "quiz",
+  "q": "Kurbağa yavrusuna ne denir?",
+  "answer": "İribaş",
+  "wrong": [
+   "Civciv",
+   "Buzağı",
+   "Tırtıl"
+  ],
+  "why": "İribaş suda yaşar ve kurbağaya dönüşür.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-061",
+  "type": "quiz",
+  "q": "Hangi böcek bal yapar?",
+  "answer": "Arı",
+  "wrong": [
+   "Kelebek",
+   "Uğur böceği",
+   "Çekirge"
+  ],
+  "why": "Arılar çiçeklerin nektarından bal yapar.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-062",
+  "type": "quiz",
+  "q": "Yaşayan en büyük kuş hangisidir?",
+  "answer": "Deve kuşu",
+  "wrong": [
+   "Emu",
+   "Kartal",
+   "Penguen"
+  ],
+  "why": "Deve kuşu en büyük ve en ağır kuştur.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-063",
+  "type": "quiz",
+  "q": "Kedigillerin en büyüğü hangisidir?",
+  "answer": "Kaplan",
+  "wrong": [
+   "Aslan",
+   "Leopar",
+   "Jaguar"
+  ],
+  "why": "Kaplan bütün kedigillerin en büyüğüdür.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-064",
+  "type": "quiz",
+  "q": "Kutup ayıları doğada nerede yaşar?",
+  "answer": "Kuzey Kutbu",
+  "wrong": [
+   "Güney Kutbu",
+   "Sahra Çölü",
+   "Amazon"
+  ],
+  "why": "Kuzey Kutbu çevresinde yaşarlar.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-065",
+  "type": "quiz",
+  "q": "Bu hayvanlardan hangisi keselidir?",
+  "answer": "Koala",
+  "wrong": [
+   "Dev panda",
+   "Goril",
+   "Zebra"
+  ],
+  "why": "Koala yavrusunu kesesinde taşır.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-066",
+  "type": "quiz",
+  "q": "Yunuslar neyle nefes alır?",
+  "answer": "Akciğer",
+  "wrong": [
+   "Solungaç",
+   "Deri",
+   "Yüzgeç"
+  ],
+  "why": "Memelidirler, nefes almak için yüzeye çıkarlar.",
+  "cat": "animals"
+ },
+ {
+  "id": "tr-quiz-067",
+  "type": "quiz",
+  "q": "Suşi hangi tahılla yapılır?",
+  "answer": "Pirinç",
+  "wrong": [
+   "Buğday",
+   "Yulaf",
+   "Arpa"
+  ],
+  "why": "Suşi pirinci sirkeyle tatlandırılır.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-068",
+  "type": "quiz",
+  "q": "Guacamole hangi meyveden yapılır?",
+  "answer": "Avokado",
+  "wrong": [
+   "Mango",
+   "Muz",
+   "Papaya"
+  ],
+  "why": "Guacamole, ezilmiş avokadodan yapılır.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-069",
+  "type": "quiz",
+  "q": "Humusun ana malzemesi nedir?",
+  "answer": "Nohut",
+  "wrong": [
+   "Mercimek",
+   "Yer fıstığı",
+   "Mısır"
+  ],
+  "why": "Ezilmiş nohut, tahin ve limonla karıştırılır.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-070",
+  "type": "quiz",
+  "q": "Paella hangi ülkenin yemeğidir?",
+  "answer": "İspanya",
+  "wrong": [
+   "İtalya",
+   "Meksika",
+   "Yunanistan"
+  ],
+  "why": "Paella, Valensiya bölgesinden gelir.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-071",
+  "type": "quiz",
+  "q": "Çikolata hangi bitkinin çekirdeğinden yapılır?",
+  "answer": "Kakao",
+  "wrong": [
+   "Kahve",
+   "Vanilya",
+   "Hindistan cevizi"
+  ],
+  "why": "Kavrulmuş kakao çekirdeğinden yapılır.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-072",
+  "type": "quiz",
+  "q": "Tofu hangi baklagilden yapılır?",
+  "answer": "Soya fasulyesi",
+  "wrong": [
+   "Barbunya",
+   "Mercimek",
+   "Nohut"
+  ],
+  "why": "Soya sütü kestirilip preslenir.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-073",
+  "type": "quiz",
+  "q": "Hurma hangi ağaçta yetişir?",
+  "answer": "Palmiye",
+  "wrong": [
+   "Meşe",
+   "Çam",
+   "Elma ağacı"
+  ],
+  "why": "Hurma ağacı bir palmiye türüdür.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-074",
+  "type": "quiz",
+  "q": "Kimchi hangi mutfağa aittir?",
+  "answer": "Kore mutfağı",
+  "wrong": [
+   "Japon mutfağı",
+   "Tayland mutfağı",
+   "Hint mutfağı"
+  ],
+  "why": "Kore’de çok sevilen fermente bir sebze yemeğidir.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-075",
+  "type": "quiz",
+  "q": "Tahin hangi tohumdan yapılır?",
+  "answer": "Susam",
+  "wrong": [
+   "Ayçiçeği",
+   "Kabak",
+   "Keten"
+  ],
+  "why": "Tahin, öğütülmüş susamdır.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-076",
+  "type": "quiz",
+  "q": "Doğrarken göz yaşartan sebze hangisidir?",
+  "answer": "Soğan",
+  "wrong": [
+   "Havuç",
+   "Patates",
+   "Salatalık"
+  ],
+  "why": "Kesilince gözü yakan bir gaz çıkarır.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-077",
+  "type": "quiz",
+  "q": "Klasik yeşil pesto hangi otla yapılır?",
+  "answer": "Fesleğen",
+  "wrong": [
+   "Nane",
+   "Maydanoz",
+   "Biberiye"
+  ],
+  "why": "Çam fıstığı, peynir ve zeytinyağı da eklenir.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-078",
+  "type": "quiz",
+  "q": "Tako hangi ülkenin yemeğidir?",
+  "answer": "Meksika",
+  "wrong": [
+   "İspanya",
+   "Peru",
+   "Brezilya"
+  ],
+  "why": "İçi doldurulmuş tortilla ekmeğidir.",
+  "cat": "food"
+ },
+ {
+  "id": "tr-quiz-079",
+  "type": "quiz",
+  "q": "Bir futbol takımı sahada kaç oyuncuyla oynar?",
+  "answer": "11",
+  "wrong": [
+   "9",
+   "10",
+   "12"
+  ],
+  "why": "On saha oyuncusu ve bir kaleci.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-080",
+  "type": "quiz",
+  "q": "Basketbolda her takımdan kaç oyuncu sahadadır?",
+  "answer": "5",
+  "wrong": [
+   "4",
+   "6",
+   "7"
+  ],
+  "why": "Basketbol beşe beş oynanır.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-081",
+  "type": "quiz",
+  "q": "Salon voleybolunda her takımdan kaç oyuncu sahadadır?",
+  "answer": "6",
+  "wrong": [
+   "4",
+   "5",
+   "7"
+  ],
+  "why": "Her takım sahada altı oyuncuyla oynar.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-082",
+  "type": "quiz",
+  "q": "Tam bir golf turunda kaç delik vardır?",
+  "answer": "18",
+  "wrong": [
+   "9",
+   "12",
+   "24"
+  ],
+  "why": "Tam bir tur 18 deliktir.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-083",
+  "type": "quiz",
+  "q": "Satrançta hangi taş L şeklinde ilerler?",
+  "answer": "At",
+  "wrong": [
+   "Kale",
+   "Vezir",
+   "Piyon"
+  ],
+  "why": "İki kare gider, sonra yana bir kare döner.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-084",
+  "type": "quiz",
+  "q": "Pak adlı diskle hangi spor oynanır?",
+  "answer": "Buz hokeyi",
+  "wrong": [
+   "Körling",
+   "Lakros",
+   "Polo"
+  ],
+  "why": "Pak, sert kauçuktan yassı bir disktir.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-085",
+  "type": "quiz",
+  "q": "Maraton yaklaşık kaç kilometredir?",
+  "answer": "42 km",
+  "wrong": [
+   "10 km",
+   "21 km",
+   "100 km"
+  ],
+  "why": "Tam olarak 42 kilometre 195 metredir.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-086",
+  "type": "quiz",
+  "q": "Hangi yüzme stilinde yukarı bakılır?",
+  "answer": "Sırtüstü",
+  "wrong": [
+   "Kelebek",
+   "Kurbağalama",
+   "Serbest"
+  ],
+  "why": "Yüzücü suda sırtının üstünde yatar.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-087",
+  "type": "quiz",
+  "q": "Beyzbolda savunma yapan takım kaç oyuncuyla oynar?",
+  "answer": "9",
+  "wrong": [
+   "7",
+   "10",
+   "11"
+  ],
+  "why": "Savunmadaki takımın sahada dokuz oyuncusu olur.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-088",
+  "type": "quiz",
+  "q": "Uzatmalar hariç futbol maçı kaç dakikadır?",
+  "answer": "90 dakika",
+  "wrong": [
+   "60 dakika",
+   "80 dakika",
+   "100 dakika"
+  ],
+  "why": "45’er dakikalık iki yarı oynanır.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-089",
+  "type": "quiz",
+  "q": "Hangi sporda puanlar 15, 30, 40 diye sayılır?",
+  "answer": "Tenis",
+  "wrong": [
+   "Badminton",
+   "Masa tenisi",
+   "Voleybol"
+  ],
+  "why": "40’tan sonra oyun kazanılır.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-090",
+  "type": "quiz",
+  "q": "Atletizm pistinde bir tur kaç metredir?",
+  "answer": "400 m",
+  "wrong": [
+   "200 m",
+   "800 m",
+   "1000 m"
+  ],
+  "why": "Ölçüm en içteki kulvarda yapılır.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-091",
+  "type": "quiz",
+  "q": "Futbolcu hangi kartla oyundan atılır?",
+  "answer": "Kırmızı kart",
+  "wrong": [
+   "Sarı kart",
+   "Mavi kart",
+   "Yeşil kart"
+  ],
+  "why": "Doğrudan kırmızı gören oyuncu sahadan çıkar.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-092",
+  "type": "quiz",
+  "q": "Basketbolda bir serbest atış kaç sayıdır?",
+  "answer": "1",
+  "wrong": [
+   "2",
+   "3",
+   "4"
+  ],
+  "why": "Giren her serbest atış bir sayıdır.",
+  "cat": "sport"
+ },
+ {
+  "id": "tr-quiz-093",
+  "type": "quiz",
+  "q": "Hangi sözcük doğru yazılmıştır?",
+  "answer": "Yanlış",
+  "wrong": [
+   "Yalnış",
+   "Yanlıç",
+   "Yalniş"
+  ],
+  "why": "“Yanılmak” sözcüğünden gelir: yanlış.",
+  "cat": "language"
+ },
+ {
+  "id": "tr-quiz-094",
+  "type": "quiz",
+  "q": "Hangisinin yazımı doğrudur?",
+  "answer": "Herkes",
+  "wrong": [
+   "Herkez",
+   "Herkeş",
+   "Her kes"
+  ],
+  "why": "Herkes “s” ile biter ve bitişik yazılır.",
+  "cat": "language"
+ },
+ {
+  "id": "tr-quiz-095",
+  "type": "quiz",
+  "q": "“Cömert” sözcüğünün zıt anlamlısı hangisidir?",
+  "answer": "Cimri",
+  "wrong": [
+   "Nazik",
+   "Neşeli",
+   "Sevimli"
+  ],
+  "why": "Cömert paylaşır, cimri paylaşmaz.",
+  "cat": "language"
+ },
+ {
+  "id": "tr-quiz-096",
+  "type": "quiz",
+  "q": "“Hızlı” ile aynı anlama gelen sözcük hangisidir?",
+  "answer": "Süratli",
+  "wrong": [
+   "Yavaş",
+   "Ağır",
+   "Sakin"
+  ],
+  "why": "Hızlı ve süratli eş anlamlıdır.",
+  "cat": "language"
+ },
+ {
+  "id": "tr-quiz-097",
+  "type": "quiz",
+  "q": "Türk alfabesinde kaç harf vardır?",
+  "answer": "29",
+  "wrong": [
+   "26",
+   "28",
+   "31"
+  ],
+  "why": "8 ünlü ve 21 ünsüz, toplam 29 harf.",
+  "cat": "language"
+ },
+ {
+  "id": "tr-quiz-098",
+  "type": "quiz",
+  "q": "“Damlaya damlaya …” atasözü nasıl biter?",
+  "answer": "göl olur",
+  "wrong": [
+   "deniz biter",
+   "yol olur",
+   "taş erir"
+  ],
+  "why": "Küçük birikimler zamanla büyür.",
+  "cat": "language"
+ },
+ {
+  "id": "tr-quiz-099",
+  "type": "quiz",
+  "q": "Türkiye’nin en yüksek dağı hangisidir?",
+  "answer": "Ağrı Dağı",
+  "wrong": [
+   "Erciyes",
+   "Uludağ",
+   "Kaçkar Dağı"
+  ],
+  "why": "Ağrı Dağı 5137 metre yüksekliğindedir.",
+  "cat": "language"
+ },
+ {
+  "id": "tr-quiz-100",
+  "type": "quiz",
+  "q": "Türkiye’nin en büyük gölü hangisidir?",
+  "answer": "Van Gölü",
+  "wrong": [
+   "Tuz Gölü",
+   "Beyşehir Gölü",
+   "Eğirdir Gölü"
+  ],
+  "why": "Van Gölü, Doğu Anadolu’dadır.",
+  "cat": "language"
+ },
+ {
+  "id": "tr-quiz-101",
+  "type": "quiz",
+  "q": "“Ak” sözcüğünün eş anlamlısı hangisidir?",
+  "answer": "Beyaz",
+  "wrong": [
+   "Siyah",
+   "Kırmızı",
+   "Yeşil"
+  ],
+  "why": "Ak ile beyaz aynı rengi anlatır.",
+  "cat": "language"
+ },
+ {
+  "id": "tr-quiz-102",
+  "type": "quiz",
+  "q": "Hangi sözcük bir fiildir?",
+  "answer": "Koşmak",
+  "wrong": [
+   "Kitap",
+   "Mavi",
+   "Yavaşça"
+  ],
+  "why": "Fiiller iş ve hareket bildirir: koşmak.",
+  "cat": "language"
+ },
+ {
+  "id": "tr-odd-001",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "87",
+  "wrong": [
+   "92",
+   "96",
+   "86"
+  ],
+  "why": "87 tek sayıdır. Diğer üçü çifttir.",
+  "cat": "numbers"
+ },
+ {
+  "id": "tr-odd-002",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "37",
+  "wrong": [
+   "30",
+   "90",
+   "95"
+  ],
+  "why": "Yalnızca 37, 5’e tam bölünmez. Diğer üçü bölünür.",
+  "cat": "numbers"
+ },
+ {
+  "id": "tr-odd-003",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "57",
+  "wrong": [
+   "52",
+   "32",
+   "38"
+  ],
+  "why": "57 tek sayıdır. Diğer üçü çifttir.",
+  "cat": "numbers"
+ },
+ {
+  "id": "tr-odd-004",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "11",
+  "wrong": [
+   "55",
+   "50",
+   "10"
+  ],
+  "why": "Yalnızca 11, 5’e tam bölünmez. Diğer üçü bölünür.",
+  "cat": "numbers"
+ },
+ {
+  "id": "tr-odd-005",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "29",
+  "wrong": [
+   "58",
+   "56",
+   "52"
+  ],
+  "why": "29 tek sayıdır. Diğer üçü çifttir.",
+  "cat": "numbers"
+ },
+ {
+  "id": "tr-odd-006",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "21",
+  "wrong": [
+   "20",
+   "85",
+   "80"
+  ],
+  "why": "Yalnızca 21, 5’e tam bölünmez. Diğer üçü bölünür.",
+  "cat": "numbers"
+ },
+ {
+  "id": "tr-odd-007",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "51",
+  "wrong": [
+   "56",
+   "78",
+   "76"
+  ],
+  "why": "51 tek sayıdır. Diğer üçü çifttir.",
+  "cat": "numbers"
+ },
+ {
+  "id": "tr-odd-008",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "51",
+  "wrong": [
+   "50",
+   "30",
+   "35"
+  ],
+  "why": "Yalnızca 51, 5’e tam bölünmez. Diğer üçü bölünür.",
+  "cat": "numbers"
+ },
+ {
+  "id": "tr-odd-009",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "41",
+  "wrong": [
+   "24",
+   "48",
+   "26"
+  ],
+  "why": "41 tek sayıdır. Diğer üçü çifttir.",
+  "cat": "numbers"
+ },
+ {
+  "id": "tr-odd-010",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Alabalık",
+  "wrong": [
+   "Silgi",
+   "Defter",
+   "Okul çantası"
+  ],
+  "why": "Farklı olan: Alabalık. Diğer üçü okul gereci.",
+  "cat": "stationery"
+ },
+ {
+  "id": "tr-odd-011",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Ayak",
+  "wrong": [
+   "Elips",
+   "Dikdörtgen",
+   "Çember"
+  ],
+  "why": "Farklı olan: Ayak. Diğer üçü geometrik şekil.",
+  "cat": "shapes"
+ },
+ {
+  "id": "tr-odd-012",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çay",
+  "wrong": [
+   "Kasım",
+   "Ağustos",
+   "Temmuz"
+  ],
+  "why": "Farklı olan: Çay. Diğer üçü ay adı.",
+  "cat": "months"
+ },
+ {
+  "id": "tr-odd-013",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Rüzgâr",
+  "wrong": [
+   "Hamsi",
+   "Çipura",
+   "Köpek balığı"
+  ],
+  "why": "Farklı olan: Rüzgâr. Diğer üçü balık.",
+  "cat": "fish"
+ },
+ {
+  "id": "tr-odd-014",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çipura",
+  "wrong": [
+   "Masa",
+   "Kitaplık",
+   "Koltuk"
+  ],
+  "why": "Farklı olan: Çipura. Diğer üçü mobilya.",
+  "cat": "furniture"
+ },
+ {
+  "id": "tr-odd-015",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Göz",
+  "wrong": [
+   "Pantolon",
+   "Ceket",
+   "Gömlek"
+  ],
+  "why": "Farklı olan: Göz. Diğer üçü giysi.",
+  "cat": "clothes"
+ },
+ {
+  "id": "tr-odd-016",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çay",
+  "wrong": [
+   "Diz",
+   "Ayak",
+   "Omuz"
+  ],
+  "why": "Farklı olan: Çay. Diğer üçü vücut bölümü.",
+  "cat": "body"
+ },
+ {
+  "id": "tr-odd-017",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Meyve suyu",
+  "wrong": [
+   "Havuç",
+   "Ispanak",
+   "Patates"
+  ],
+  "why": "Farklı olan: Meyve suyu. Diğer üçü sebze.",
+  "cat": "vegetables"
+ },
+ {
+  "id": "tr-odd-018",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Pilot",
+  "wrong": [
+   "Çipura",
+   "Levrek",
+   "Hamsi"
+  ],
+  "why": "Farklı olan: Pilot. Diğer üçü balık.",
+  "cat": "fish"
+ },
+ {
+  "id": "tr-odd-019",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çamaşır makinesi",
+  "wrong": [
+   "Motosiklet",
+   "Tekne",
+   "Bisiklet"
+  ],
+  "why": "Farklı olan: Çamaşır makinesi. Diğer üçü ulaşım aracı.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "tr-odd-020",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Defter",
+  "wrong": [
+   "Fincan",
+   "Kaşık",
+   "Çatal"
+  ],
+  "why": "Farklı olan: Defter. Diğer üçü mutfak gereci.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "tr-odd-021",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Rüzgâr",
+  "wrong": [
+   "Cumartesi",
+   "Çarşamba",
+   "Pazartesi"
+  ],
+  "why": "Farklı olan: Rüzgâr. Diğer üçü haftanın günü.",
+  "cat": "days"
+ },
+ {
+  "id": "tr-odd-022",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Parmak",
+  "wrong": [
+   "Cuma",
+   "Pazar",
+   "Perşembe"
+  ],
+  "why": "Farklı olan: Parmak. Diğer üçü haftanın günü.",
+  "cat": "days"
+ },
+ {
+  "id": "tr-odd-023",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Göz",
+  "wrong": [
+   "Çipura",
+   "Köpek balığı",
+   "Sardalya"
+  ],
+  "why": "Farklı olan: Göz. Diğer üçü balık.",
+  "cat": "fish"
+ },
+ {
+  "id": "tr-odd-024",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Haziran",
+  "wrong": [
+   "Okul çantası",
+   "Silgi",
+   "Kurşun kalem"
+  ],
+  "why": "Farklı olan: Haziran. Diğer üçü okul gereci.",
+  "cat": "stationery"
+ },
+ {
+  "id": "tr-odd-025",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Ayran",
+  "wrong": [
+   "Çamaşır makinesi",
+   "Elektrik süpürgesi",
+   "Buzdolabı"
+  ],
+  "why": "Farklı olan: Ayran. Diğer üçü ev aleti.",
+  "cat": "appliances"
+ },
+ {
+  "id": "tr-odd-026",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Elips",
+  "wrong": [
+   "Koşu",
+   "Hentbol",
+   "Basketbol"
+  ],
+  "why": "Farklı olan: Elips. Diğer üçü spor dalı.",
+  "cat": "sports"
+ },
+ {
+  "id": "tr-odd-027",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Elbise",
+  "wrong": [
+   "Çekiç",
+   "İngiliz anahtarı",
+   "Tornavida"
+  ],
+  "why": "Farklı olan: Elbise. Diğer üçü el aleti.",
+  "cat": "tools"
+ },
+ {
+  "id": "tr-odd-028",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çember",
+  "wrong": [
+   "Yeşil",
+   "Mavi",
+   "Beyaz"
+  ],
+  "why": "Farklı olan: Çember. Diğer üçü renk.",
+  "cat": "colors"
+ },
+ {
+  "id": "tr-odd-029",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Cuma",
+  "wrong": [
+   "Sis",
+   "Kar",
+   "Rüzgâr"
+  ],
+  "why": "Farklı olan: Cuma. Diğer üçü hava olayı.",
+  "cat": "weather"
+ },
+ {
+  "id": "tr-odd-030",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Tekne",
+  "wrong": [
+   "Tornavida",
+   "Testere",
+   "Çekiç"
+  ],
+  "why": "Farklı olan: Tekne. Diğer üçü el aleti.",
+  "cat": "tools"
+ },
+ {
+  "id": "tr-odd-031",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Tenis",
+  "wrong": [
+   "Kare",
+   "Çember",
+   "Altıgen"
+  ],
+  "why": "Farklı olan: Tenis. Diğer üçü geometrik şekil.",
+  "cat": "shapes"
+ },
+ {
+  "id": "tr-odd-032",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Pantolon",
+  "wrong": [
+   "Dirsek",
+   "Parmak",
+   "Diz"
+  ],
+  "why": "Farklı olan: Pantolon. Diğer üçü vücut bölümü.",
+  "cat": "body"
+ },
+ {
+  "id": "tr-odd-033",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Yapıştırıcı",
+  "wrong": [
+   "Otobüs",
+   "Tren",
+   "Gemi"
+  ],
+  "why": "Farklı olan: Yapıştırıcı. Diğer üçü ulaşım aracı.",
+  "cat": "vehicles"
+ },
+ {
+  "id": "tr-odd-034",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Gemi",
+  "wrong": [
+   "Mikrodalga",
+   "Elektrik süpürgesi",
+   "Buzdolabı"
+  ],
+  "why": "Farklı olan: Gemi. Diğer üçü ev aleti.",
+  "cat": "appliances"
+ },
+ {
+  "id": "tr-odd-035",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Ağız",
+  "wrong": [
+   "Klima",
+   "Elektrik süpürgesi",
+   "Buzdolabı"
+  ],
+  "why": "Farklı olan: Ağız. Diğer üçü ev aleti.",
+  "cat": "appliances"
+ },
+ {
+  "id": "tr-odd-036",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Siyah",
+  "wrong": [
+   "Aralık",
+   "Mart",
+   "Ağustos"
+  ],
+  "why": "Farklı olan: Siyah. Diğer üçü ay adı.",
+  "cat": "months"
+ },
+ {
+  "id": "tr-odd-037",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Marul",
+  "wrong": [
+   "Defter",
+   "Kurşun kalem",
+   "Okul çantası"
+  ],
+  "why": "Farklı olan: Marul. Diğer üçü okul gereci.",
+  "cat": "stationery"
+ },
+ {
+  "id": "tr-odd-038",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Merkür",
+  "wrong": [
+   "Sarımsak",
+   "Havuç",
+   "Turp"
+  ],
+  "why": "Farklı olan: Merkür. Diğer üçü sebze.",
+  "cat": "vegetables"
+ },
+ {
+  "id": "tr-odd-039",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Sardalya",
+  "wrong": [
+   "Karınca",
+   "Uğur böceği",
+   "Sivrisinek"
+  ],
+  "why": "Farklı olan: Sardalya. Diğer üçü böcek.",
+  "cat": "insects"
+ },
+ {
+  "id": "tr-odd-040",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Jüpiter",
+  "wrong": [
+   "Kırağı",
+   "Sis",
+   "Rüzgâr"
+  ],
+  "why": "Farklı olan: Jüpiter. Diğer üçü hava olayı.",
+  "cat": "weather"
+ },
+ {
+  "id": "tr-odd-041",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Kamyon",
+  "wrong": [
+   "Mars",
+   "Dünya",
+   "Venüs"
+  ],
+  "why": "Farklı olan: Kamyon. Diğer üçü gezegen.",
+  "cat": "planets"
+ },
+ {
+  "id": "tr-odd-042",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Arı",
+  "wrong": [
+   "Kar",
+   "Yağmur",
+   "Rüzgâr"
+  ],
+  "why": "Farklı olan: Arı. Diğer üçü hava olayı.",
+  "cat": "weather"
+ },
+ {
+  "id": "tr-odd-043",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Pense",
+  "wrong": [
+   "Neptün",
+   "Jüpiter",
+   "Satürn"
+  ],
+  "why": "Farklı olan: Pense. Diğer üçü gezegen.",
+  "cat": "planets"
+ },
+ {
+  "id": "tr-odd-044",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Basketbol",
+  "wrong": [
+   "Aşçı",
+   "Pilot",
+   "Fırıncı"
+  ],
+  "why": "Farklı olan: Basketbol. Diğer üçü meslek.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-odd-045",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Sandalye",
+  "wrong": [
+   "Tabak",
+   "Kaşık",
+   "Tencere"
+  ],
+  "why": "Farklı olan: Sandalye. Diğer üçü mutfak gereci.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "tr-odd-046",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çekiç",
+  "wrong": [
+   "Kare",
+   "Dikdörtgen",
+   "Çember"
+  ],
+  "why": "Farklı olan: Çekiç. Diğer üçü geometrik şekil.",
+  "cat": "shapes"
+ },
+ {
+  "id": "tr-odd-047",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Palto",
+  "wrong": [
+   "Tava",
+   "Süzgeç",
+   "Kaşık"
+  ],
+  "why": "Farklı olan: Palto. Diğer üçü mutfak gereci.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "tr-odd-048",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Papağan",
+  "wrong": [
+   "Uğur böceği",
+   "Kelebek",
+   "Sivrisinek"
+  ],
+  "why": "Farklı olan: Papağan. Diğer üçü böcek.",
+  "cat": "insects"
+ },
+ {
+  "id": "tr-odd-049",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çiftçi",
+  "wrong": [
+   "Nisan",
+   "Aralık",
+   "Eylül"
+  ],
+  "why": "Farklı olan: Çiftçi. Diğer üçü ay adı.",
+  "cat": "months"
+ },
+ {
+  "id": "tr-odd-050",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Ateş böceği",
+  "wrong": [
+   "Ördek",
+   "Leylek",
+   "Serçe"
+  ],
+  "why": "Farklı olan: Ateş böceği. Diğer üçü kuş.",
+  "cat": "birds"
+ },
+ {
+  "id": "tr-odd-051",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Neptün",
+  "wrong": [
+   "Elma",
+   "Karpuz",
+   "Çilek"
+  ],
+  "why": "Farklı olan: Neptün. Diğer üçü meyve.",
+  "cat": "fruits"
+ },
+ {
+  "id": "tr-odd-052",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Fincan",
+  "wrong": [
+   "Hamsi",
+   "Levrek",
+   "Somon"
+  ],
+  "why": "Farklı olan: Fincan. Diğer üçü balık.",
+  "cat": "fish"
+ },
+ {
+  "id": "tr-odd-053",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Fırtına",
+  "wrong": [
+   "Merkür",
+   "Satürn",
+   "Uranüs"
+  ],
+  "why": "Farklı olan: Fırtına. Diğer üçü gezegen.",
+  "cat": "planets"
+ },
+ {
+  "id": "tr-odd-054",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Somon",
+  "wrong": [
+   "Ördek",
+   "Güvercin",
+   "Serçe"
+  ],
+  "why": "Farklı olan: Somon. Diğer üçü kuş.",
+  "cat": "birds"
+ },
+ {
+  "id": "tr-odd-055",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Tabak",
+  "wrong": [
+   "Masa",
+   "Kitaplık",
+   "Gardırop"
+  ],
+  "why": "Farklı olan: Tabak. Diğer üçü mobilya.",
+  "cat": "furniture"
+ },
+ {
+  "id": "tr-odd-056",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çember",
+  "wrong": [
+   "Aşçı",
+   "Fırıncı",
+   "Öğretmen"
+  ],
+  "why": "Farklı olan: Çember. Diğer üçü meslek.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-odd-057",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Elips",
+  "wrong": [
+   "Fırtına",
+   "Kırağı",
+   "Dolu"
+  ],
+  "why": "Farklı olan: Elips. Diğer üçü hava olayı.",
+  "cat": "weather"
+ },
+ {
+  "id": "tr-odd-058",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Otomobil",
+  "wrong": [
+   "Ayak",
+   "Göz",
+   "El"
+  ],
+  "why": "Farklı olan: Otomobil. Diğer üçü vücut bölümü.",
+  "cat": "body"
+ },
+ {
+  "id": "tr-odd-059",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Göz",
+  "wrong": [
+   "Şahin",
+   "Leylek",
+   "Bülbül"
+  ],
+  "why": "Farklı olan: Göz. Diğer üçü kuş.",
+  "cat": "birds"
+ },
+ {
+  "id": "tr-odd-060",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Fırtına",
+  "wrong": [
+   "Marangoz",
+   "Doktor",
+   "Pilot"
+  ],
+  "why": "Farklı olan: Fırtına. Diğer üçü meslek.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-odd-061",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Parmak",
+  "wrong": [
+   "Yeşil",
+   "Kahverengi",
+   "Siyah"
+  ],
+  "why": "Farklı olan: Parmak. Diğer üçü renk.",
+  "cat": "colors"
+ },
+ {
+  "id": "tr-odd-062",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çipura",
+  "wrong": [
+   "Süzgeç",
+   "Fincan",
+   "Kaşık"
+  ],
+  "why": "Farklı olan: Çipura. Diğer üçü mutfak gereci.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "tr-odd-063",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Silgi",
+  "wrong": [
+   "Ağustos",
+   "Şubat",
+   "Temmuz"
+  ],
+  "why": "Farklı olan: Silgi. Diğer üçü ay adı.",
+  "cat": "months"
+ },
+ {
+  "id": "tr-odd-064",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Kaşık",
+  "wrong": [
+   "Pastel boya",
+   "Defter",
+   "Okul çantası"
+  ],
+  "why": "Farklı olan: Kaşık. Diğer üçü okul gereci.",
+  "cat": "stationery"
+ },
+ {
+  "id": "tr-odd-065",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Merkür",
+  "wrong": [
+   "Alabalık",
+   "Hamsi",
+   "Sardalya"
+  ],
+  "why": "Farklı olan: Merkür. Diğer üçü balık.",
+  "cat": "fish"
+ },
+ {
+  "id": "tr-odd-066",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Karınca",
+  "wrong": [
+   "Kare",
+   "Beşgen",
+   "Çember"
+  ],
+  "why": "Farklı olan: Karınca. Diğer üçü geometrik şekil.",
+  "cat": "shapes"
+ },
+ {
+  "id": "tr-odd-067",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Bisiklet",
+  "wrong": [
+   "Çember",
+   "Dikdörtgen",
+   "Üçgen"
+  ],
+  "why": "Farklı olan: Bisiklet. Diğer üçü geometrik şekil.",
+  "cat": "shapes"
+ },
+ {
+  "id": "tr-odd-068",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Meyve suyu",
+  "wrong": [
+   "Neptün",
+   "Venüs",
+   "Mars"
+  ],
+  "why": "Farklı olan: Meyve suyu. Diğer üçü gezegen.",
+  "cat": "planets"
+ },
+ {
+  "id": "tr-odd-069",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Kiraz",
+  "wrong": [
+   "Fincan",
+   "Tencere",
+   "Tava"
+  ],
+  "why": "Farklı olan: Kiraz. Diğer üçü mutfak gereci.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "tr-odd-070",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Haziran",
+  "wrong": [
+   "Kepçe",
+   "Süzgeç",
+   "Çatal"
+  ],
+  "why": "Farklı olan: Haziran. Diğer üçü mutfak gereci.",
+  "cat": "kitchen"
+ },
+ {
+  "id": "tr-odd-071",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Muz",
+  "wrong": [
+   "Çarşamba",
+   "Perşembe",
+   "Cuma"
+  ],
+  "why": "Farklı olan: Muz. Diğer üçü haftanın günü.",
+  "cat": "days"
+ },
+ {
+  "id": "tr-odd-072",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Ateş böceği",
+  "wrong": [
+   "Çipura",
+   "Sardalya",
+   "Alabalık"
+  ],
+  "why": "Farklı olan: Ateş böceği. Diğer üçü balık.",
+  "cat": "fish"
+ },
+ {
+  "id": "tr-odd-073",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Su",
+  "wrong": [
+   "Çiftçi",
+   "Mühendis",
+   "Fırıncı"
+  ],
+  "why": "Farklı olan: Su. Diğer üçü meslek.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-odd-074",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Voleybol",
+  "wrong": [
+   "Armut",
+   "Ananas",
+   "Kayısı"
+  ],
+  "why": "Farklı olan: Voleybol. Diğer üçü meyve.",
+  "cat": "fruits"
+ },
+ {
+  "id": "tr-odd-075",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Kiraz",
+  "wrong": [
+   "Marangoz",
+   "Çiftçi",
+   "Fırıncı"
+  ],
+  "why": "Farklı olan: Kiraz. Diğer üçü meslek.",
+  "cat": "jobs"
+ },
+ {
+  "id": "tr-odd-076",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çarşamba",
+  "wrong": [
+   "Gardırop",
+   "Yatak",
+   "Kitaplık"
+  ],
+  "why": "Farklı olan: Çarşamba. Diğer üçü mobilya.",
+  "cat": "furniture"
+ },
+ {
+  "id": "tr-odd-077",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Serçe",
+  "wrong": [
+   "Dünya",
+   "Merkür",
+   "Mars"
+  ],
+  "why": "Farklı olan: Serçe. Diğer üçü gezegen.",
+  "cat": "planets"
+ },
+ {
+  "id": "tr-odd-078",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "İngiliz anahtarı",
+  "wrong": [
+   "Yüzme",
+   "Golf",
+   "Hentbol"
+  ],
+  "why": "Farklı olan: İngiliz anahtarı. Diğer üçü spor dalı.",
+  "cat": "sports"
+ },
+ {
+  "id": "tr-odd-079",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Temmuz",
+  "wrong": [
+   "Ateş böceği",
+   "Kelebek",
+   "Arı"
+  ],
+  "why": "Farklı olan: Temmuz. Diğer üçü böcek.",
+  "cat": "insects"
+ },
+ {
+  "id": "tr-odd-080",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Voleybol",
+  "wrong": [
+   "Merkür",
+   "Uranüs",
+   "Satürn"
+  ],
+  "why": "Farklı olan: Voleybol. Diğer üçü gezegen.",
+  "cat": "planets"
+ },
+ {
+  "id": "tr-odd-081",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Dirsek",
+  "wrong": [
+   "Yağmur",
+   "Kırağı",
+   "Kar"
+  ],
+  "why": "Farklı olan: Dirsek. Diğer üçü hava olayı.",
+  "cat": "weather"
+ },
+ {
+  "id": "tr-odd-082",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Çember",
+  "wrong": [
+   "Ayak",
+   "El",
+   "Parmak"
+  ],
+  "why": "Farklı olan: Çember. Diğer üçü vücut bölümü.",
+  "cat": "body"
+ },
+ {
+  "id": "tr-odd-083",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Otomobil",
+  "wrong": [
+   "Uskumru",
+   "Köpek balığı",
+   "Alabalık"
+  ],
+  "why": "Farklı olan: Otomobil. Diğer üçü balık.",
+  "cat": "fish"
+ },
+ {
+  "id": "tr-odd-084",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Aralık",
+  "wrong": [
+   "Kayısı",
+   "Şeftali",
+   "Elma"
+  ],
+  "why": "Farklı olan: Aralık. Diğer üçü meyve.",
+  "cat": "fruits"
+ },
+ {
+  "id": "tr-odd-085",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Testere",
+  "wrong": [
+   "Palto",
+   "Elbise",
+   "Atkı"
+  ],
+  "why": "Farklı olan: Testere. Diğer üçü giysi.",
+  "cat": "clothes"
+ },
+ {
+  "id": "tr-odd-086",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Pırasa",
+  "wrong": [
+   "Çarşamba",
+   "Pazar",
+   "Cumartesi"
+  ],
+  "why": "Farklı olan: Pırasa. Diğer üçü haftanın günü.",
+  "cat": "days"
+ },
+ {
+  "id": "tr-odd-087",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Süt",
+  "wrong": [
+   "Matkap",
+   "Pense",
+   "İngiliz anahtarı"
+  ],
+  "why": "Farklı olan: Süt. Diğer üçü el aleti.",
+  "cat": "tools"
+ },
+ {
+  "id": "tr-odd-088",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Rüzgâr",
+  "wrong": [
+   "Gömlek",
+   "Çorap",
+   "Palto"
+  ],
+  "why": "Farklı olan: Rüzgâr. Diğer üçü giysi.",
+  "cat": "clothes"
+ },
+ {
+  "id": "tr-odd-089",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Otomobil",
+  "wrong": [
+   "Ceket",
+   "Çorap",
+   "Gömlek"
+  ],
+  "why": "Farklı olan: Otomobil. Diğer üçü giysi.",
+  "cat": "clothes"
+ },
+ {
+  "id": "tr-odd-090",
+  "type": "odd",
+  "q": "Hangisi farklı?",
+  "answer": "Mars",
+  "wrong": [
+   "Çekirge",
+   "Uğur böceği",
+   "Arı"
+  ],
+  "why": "Farklı olan: Mars. Diğer üçü böcek.",
+  "cat": "insects"
+ },
+ {
+  "id": "tr-scramble-001",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A A B M L",
+  "answer": "Lamba",
+  "wrong": [
+   "Tabak",
+   "Bavul",
+   "Makas"
+  ],
+  "why": "Harflerden çıkan sözcük: Lamba."
+ },
+ {
+  "id": "tr-scramble-002",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A K E M L",
+  "answer": "Kalem",
+  "wrong": [
+   "Makas",
+   "Şapka",
+   "Ceket"
+  ],
+  "why": "Harflerden çıkan sözcük: Kalem."
+ },
+ {
+  "id": "tr-scramble-003",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "T U A K F M",
+  "answer": "Mutfak",
+  "wrong": [
+   "Yağmur",
+   "Tavşan",
+   "Bardak"
+  ],
+  "why": "Harflerden çıkan sözcük: Mutfak."
+ },
+ {
+  "id": "tr-scramble-004",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "U A H Ç V",
+  "answer": "Havuç",
+  "wrong": [
+   "Çanta",
+   "Bahçe",
+   "Araba"
+  ],
+  "why": "Harflerden çıkan sözcük: Havuç."
+ },
+ {
+  "id": "tr-scramble-005",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "I L A K B",
+  "answer": "Balık",
+  "wrong": [
+   "Çatal",
+   "Kaşık",
+   "Lamba"
+  ],
+  "why": "Harflerden çıkan sözcük: Balık."
+ },
+ {
+  "id": "tr-scramble-006",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A K S M A",
+  "answer": "Makas",
+  "wrong": [
+   "Lamba",
+   "Kaşık",
+   "Kalem"
+  ],
+  "why": "Harflerden çıkan sözcük: Makas."
+ },
+ {
+  "id": "tr-scramble-007",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A A Ç Ğ",
+  "answer": "Ağaç",
+  "wrong": [
+   "Halı",
+   "Uçak",
+   "Kapı"
+  ],
+  "why": "Harflerden çıkan sözcük: Ağaç."
+ },
+ {
+  "id": "tr-scramble-008",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "T A R İ G",
+  "answer": "Gitar",
+  "wrong": [
+   "Çatal",
+   "Kiraz",
+   "Tabak"
+  ],
+  "why": "Harflerden çıkan sözcük: Gitar."
+ },
+ {
+  "id": "tr-scramble-009",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A I K T Y S",
+  "answer": "Yastık",
+  "wrong": [
+   "Mutfak",
+   "Yıldız",
+   "Bardak"
+  ],
+  "why": "Harflerden çıkan sözcük: Yastık."
+ },
+ {
+  "id": "tr-scramble-010",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A S A L N",
+  "answer": "Aslan",
+  "wrong": [
+   "Soğan",
+   "Lamba",
+   "Çatal"
+  ],
+  "why": "Harflerden çıkan sözcük: Aslan."
+ },
+ {
+  "id": "tr-scramble-011",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E E K T C",
+  "answer": "Ceket",
+  "wrong": [
+   "Roket",
+   "Kaşık",
+   "Şeker"
+  ],
+  "why": "Harflerden çıkan sözcük: Ceket."
+ },
+ {
+  "id": "tr-scramble-012",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "Y N E L D A S A",
+  "answer": "Sandalye",
+  "wrong": [
+   "Merdiven",
+   "Tereyağı",
+   "Ayakkabı"
+  ],
+  "why": "Harflerden çıkan sözcük: Sandalye."
+ },
+ {
+  "id": "tr-scramble-013",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "T F A I N R I",
+  "answer": "Fırtına",
+  "wrong": [
+   "Pencere",
+   "Arkadaş",
+   "Kurbağa"
+  ],
+  "why": "Harflerden çıkan sözcük: Fırtına."
+ },
+ {
+  "id": "tr-scramble-014",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "N E Ü Ş G",
+  "answer": "Güneş",
+  "wrong": [
+   "Nehir",
+   "Deniz",
+   "Şeker"
+  ],
+  "why": "Harflerden çıkan sözcük: Güneş."
+ },
+ {
+  "id": "tr-scramble-015",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "K E İ N",
+  "answer": "İnek",
+  "wrong": [
+   "Kapı",
+   "Gemi",
+   "Kale"
+  ],
+  "why": "Harflerden çıkan sözcük: İnek."
+ },
+ {
+  "id": "tr-scramble-016",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "D E İ K",
+  "answer": "Kedi",
+  "wrong": [
+   "Kale",
+   "İnek",
+   "Gemi"
+  ],
+  "why": "Harflerden çıkan sözcük: Kedi."
+ },
+ {
+  "id": "tr-scramble-017",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "T S A A",
+  "answer": "Saat",
+  "wrong": [
+   "Ağaç",
+   "Halı",
+   "Ayna"
+  ],
+  "why": "Harflerden çıkan sözcük: Saat."
+ },
+ {
+  "id": "tr-scramble-018",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "T N O E L E F",
+  "answer": "Telefon",
+  "wrong": [
+   "Anahtar",
+   "Kelebek",
+   "Pencere"
+  ],
+  "why": "Harflerden çıkan sözcük: Telefon."
+ },
+ {
+  "id": "tr-scramble-019",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A T K A B",
+  "answer": "Tabak",
+  "wrong": [
+   "Çanta",
+   "Makas",
+   "Şapka"
+  ],
+  "why": "Harflerden çıkan sözcük: Tabak."
+ },
+ {
+  "id": "tr-scramble-020",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "K Ç Ç E İ",
+  "answer": "Çiçek",
+  "wrong": [
+   "Köpek",
+   "Şeker",
+   "Deniz"
+  ],
+  "why": "Harflerden çıkan sözcük: Çiçek."
+ },
+ {
+  "id": "tr-scramble-021",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A A R Ş D K A",
+  "answer": "Arkadaş",
+  "wrong": [
+   "Kelebek",
+   "Kurbağa",
+   "Bardak"
+  ],
+  "why": "Harflerden çıkan sözcük: Arkadaş."
+ },
+ {
+  "id": "tr-scramble-022",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "B B E K E",
+  "answer": "Bebek",
+  "wrong": [
+   "Ceket",
+   "Balık",
+   "Tabak"
+  ],
+  "why": "Harflerden çıkan sözcük: Bebek."
+ },
+ {
+  "id": "tr-scramble-023",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "R İ K Z A",
+  "answer": "Kiraz",
+  "wrong": [
+   "Kitap",
+   "Araba",
+   "Gitar"
+  ],
+  "why": "Harflerden çıkan sözcük: Kiraz."
+ },
+ {
+  "id": "tr-scramble-024",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "L K Ö G Z Ü",
+  "answer": "Gözlük",
+  "wrong": [
+   "Mutfak",
+   "Kaplan",
+   "Kartal"
+  ],
+  "why": "Harflerden çıkan sözcük: Gözlük."
+ },
+ {
+  "id": "tr-scramble-025",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A M A S",
+  "answer": "Masa",
+  "wrong": [
+   "Makas",
+   "Ayna",
+   "Ağaç"
+  ],
+  "why": "Harflerden çıkan sözcük: Masa."
+ },
+ {
+  "id": "tr-scramble-026",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A B E Ç H",
+  "answer": "Bahçe",
+  "wrong": [
+   "Çanta",
+   "Çorba",
+   "Lamba"
+  ],
+  "why": "Harflerden çıkan sözcük: Bahçe."
+ },
+ {
+  "id": "tr-scramble-027",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "I K A P",
+  "answer": "Kapı",
+  "wrong": [
+   "Masa",
+   "Ağaç",
+   "Halı"
+  ],
+  "why": "Harflerden çıkan sözcük: Kapı."
+ },
+ {
+  "id": "tr-scramble-028",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E R D N E İ V M",
+  "answer": "Merdiven",
+  "wrong": [
+   "Dondurma",
+   "Pencere",
+   "Öğretmen"
+  ],
+  "why": "Harflerden çıkan sözcük: Merdiven."
+ },
+ {
+  "id": "tr-scramble-029",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "T A N R A H A",
+  "answer": "Anahtar",
+  "wrong": [
+   "Sonbahar",
+   "Fırtına",
+   "Arkadaş"
+  ],
+  "why": "Harflerden çıkan sözcük: Anahtar."
+ },
+ {
+  "id": "tr-scramble-030",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E T R N",
+  "answer": "Tren",
+  "wrong": [
+   "Kedi",
+   "Kale",
+   "İnek"
+  ],
+  "why": "Harflerden çıkan sözcük: Tren."
+ },
+ {
+  "id": "tr-scramble-031",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "U V A L B",
+  "answer": "Bavul",
+  "wrong": [
+   "Bulut",
+   "Araba",
+   "Havuç"
+  ],
+  "why": "Harflerden çıkan sözcük: Bavul."
+ },
+ {
+  "id": "tr-scramble-032",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "G M İ E",
+  "answer": "Gemi",
+  "wrong": [
+   "Deve",
+   "Masa",
+   "Tren"
+  ],
+  "why": "Harflerden çıkan sözcük: Gemi."
+ },
+ {
+  "id": "tr-scramble-033",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "C A I K R N A",
+  "answer": "Karınca",
+  "wrong": [
+   "Arkadaş",
+   "Ayakkabı",
+   "Fırtına"
+  ],
+  "why": "Harflerden çıkan sözcük: Karınca."
+ },
+ {
+  "id": "tr-scramble-034",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "P T A K İ",
+  "answer": "Kitap",
+  "wrong": [
+   "Kaşık",
+   "Şapka",
+   "Köpek"
+  ],
+  "why": "Harflerden çıkan sözcük: Kitap."
+ },
+ {
+  "id": "tr-scramble-035",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "K K Ö E P",
+  "answer": "Köpek",
+  "wrong": [
+   "Şeker",
+   "Ördek",
+   "Şapka"
+  ],
+  "why": "Harflerden çıkan sözcük: Köpek."
+ },
+ {
+  "id": "tr-scramble-036",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "İ S B E K İ T L",
+  "answer": "Bisiklet",
+  "wrong": [
+   "Tereyağı",
+   "Sandalye",
+   "Öğretmen"
+  ],
+  "why": "Harflerden çıkan sözcük: Bisiklet."
+ },
+ {
+  "id": "tr-scramble-037",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "T A Ç A L",
+  "answer": "Çatal",
+  "wrong": [
+   "Lamba",
+   "Tabak",
+   "Çanta"
+  ],
+  "why": "Harflerden çıkan sözcük: Çatal."
+ },
+ {
+  "id": "tr-scramble-038",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "L D U V A",
+  "answer": "Davul",
+  "wrong": [
+   "Çatal",
+   "Araba",
+   "Aslan"
+  ],
+  "why": "Harflerden çıkan sözcük: Davul."
+ },
+ {
+  "id": "tr-scramble-039",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "U N Y U S",
+  "answer": "Yunus",
+  "wrong": [
+   "Bulut",
+   "Koyun",
+   "Aslan"
+  ],
+  "why": "Harflerden çıkan sözcük: Yunus."
+ },
+ {
+  "id": "tr-scramble-040",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "Z D L I I Y",
+  "answer": "Yıldız",
+  "wrong": [
+   "Gözlük",
+   "Peynir",
+   "Karpuz"
+  ],
+  "why": "Harflerden çıkan sözcük: Yıldız."
+ },
+ {
+  "id": "tr-scramble-041",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "R A A B A",
+  "answer": "Araba",
+  "wrong": [
+   "Çorba",
+   "Bebek",
+   "Lamba"
+  ],
+  "why": "Harflerden çıkan sözcük: Araba."
+ },
+ {
+  "id": "tr-scramble-042",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "Ç L İ K E",
+  "answer": "Çilek",
+  "wrong": [
+   "Ceket",
+   "Bebek",
+   "Kalem"
+  ],
+  "why": "Harflerden çıkan sözcük: Çilek."
+ },
+ {
+  "id": "tr-scramble-043",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "K B Ğ A R A U",
+  "answer": "Kurbağa",
+  "wrong": [
+   "Kelebek",
+   "İlkbahar",
+   "Karınca"
+  ],
+  "why": "Harflerden çıkan sözcük: Kurbağa."
+ },
+ {
+  "id": "tr-scramble-044",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E O K T R",
+  "answer": "Roket",
+  "wrong": [
+   "Köprü",
+   "Ördek",
+   "Bebek"
+  ],
+  "why": "Harflerden çıkan sözcük: Roket."
+ },
+ {
+  "id": "tr-scramble-045",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A H A B R O N S",
+  "answer": "Sonbahar",
+  "wrong": [
+   "Portakal",
+   "Anahtar",
+   "İlkbahar"
+  ],
+  "why": "Harflerden çıkan sözcük: Sonbahar."
+ },
+ {
+  "id": "tr-scramble-046",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E K A L",
+  "answer": "Kale",
+  "wrong": [
+   "Plaj",
+   "Halı",
+   "Elma"
+  ],
+  "why": "Harflerden çıkan sözcük: Kale."
+ },
+ {
+  "id": "tr-scramble-047",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A Z A F R Ü",
+  "answer": "Zürafa",
+  "wrong": [
+   "Gözlük",
+   "Bardak",
+   "Karpuz"
+  ],
+  "why": "Harflerden çıkan sözcük: Zürafa."
+ },
+ {
+  "id": "tr-scramble-048",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E D E V",
+  "answer": "Deve",
+  "wrong": [
+   "Kedi",
+   "Kale",
+   "Tren"
+  ],
+  "why": "Harflerden çıkan sözcük: Deve."
+ },
+ {
+  "id": "tr-scramble-049",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "D R A N O U D M",
+  "answer": "Dondurma",
+  "wrong": [
+   "İlkbahar",
+   "Öğretmen",
+   "Sonbahar"
+  ],
+  "why": "Harflerden çıkan sözcük: Dondurma."
+ },
+ {
+  "id": "tr-scramble-050",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A A Z R P",
+  "answer": "Pazar",
+  "wrong": [
+   "Kiraz",
+   "Gitar",
+   "Araba"
+  ],
+  "why": "Harflerden çıkan sözcük: Pazar."
+ },
+ {
+  "id": "tr-scramble-051",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "N K A L A P",
+  "answer": "Kaplan",
+  "wrong": [
+   "Piyano",
+   "Bardak",
+   "Mutfak"
+  ],
+  "why": "Harflerden çıkan sözcük: Kaplan."
+ },
+ {
+  "id": "tr-scramble-052",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "B E E L E K K",
+  "answer": "Kelebek",
+  "wrong": [
+   "Domates",
+   "Telefon",
+   "Pencere"
+  ],
+  "why": "Harflerden çıkan sözcük: Kelebek."
+ },
+ {
+  "id": "tr-scramble-053",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "H I L A",
+  "answer": "Halı",
+  "wrong": [
+   "Elma",
+   "Kale",
+   "Kapı"
+  ],
+  "why": "Harflerden çıkan sözcük: Halı."
+ },
+ {
+  "id": "tr-scramble-054",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "F E T D E R",
+  "answer": "Defter",
+  "wrong": [
+   "Mutfak",
+   "Yıldız",
+   "Bardak"
+  ],
+  "why": "Harflerden çıkan sözcük: Defter."
+ },
+ {
+  "id": "tr-scramble-055",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "D Z E İ N",
+  "answer": "Deniz",
+  "wrong": [
+   "Nehir",
+   "Güneş",
+   "Çiçek"
+  ],
+  "why": "Harflerden çıkan sözcük: Deniz."
+ },
+ {
+  "id": "tr-scramble-056",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "Ç T A A N",
+  "answer": "Çanta",
+  "wrong": [
+   "Aslan",
+   "Makas",
+   "Kitap"
+  ],
+  "why": "Harflerden çıkan sözcük: Çanta."
+ },
+ {
+  "id": "tr-scramble-057",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E S M İ A N",
+  "answer": "Sinema",
+  "wrong": [
+   "Tavşan",
+   "Kaplan",
+   "Peynir"
+  ],
+  "why": "Harflerden çıkan sözcük: Sinema."
+ },
+ {
+  "id": "tr-scramble-058",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "T A M D E O S",
+  "answer": "Domates",
+  "wrong": [
+   "Telefon",
+   "Kelebek",
+   "Anahtar"
+  ],
+  "why": "Harflerden çıkan sözcük: Domates."
+ },
+ {
+  "id": "tr-scramble-059",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A A A K B I K Y",
+  "answer": "Ayakkabı",
+  "wrong": [
+   "İlkbahar",
+   "Portakal",
+   "Sonbahar"
+  ],
+  "why": "Harflerden çıkan sözcük: Ayakkabı."
+ },
+ {
+  "id": "tr-scramble-060",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E D Ü Ğ M",
+  "answer": "Düğme",
+  "wrong": [
+   "Kalem",
+   "Bebek",
+   "Ceket"
+  ],
+  "why": "Harflerden çıkan sözcük: Düğme."
+ },
+ {
+  "id": "tr-scramble-061",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E G Z E N G E",
+  "answer": "Gezegen",
+  "wrong": [
+   "Telefon",
+   "Fırtına",
+   "Pencere"
+  ],
+  "why": "Harflerden çıkan sözcük: Gezegen."
+ },
+ {
+  "id": "tr-scramble-062",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "P Ş A A K",
+  "answer": "Şapka",
+  "wrong": [
+   "Araba",
+   "Tabak",
+   "Kaşık"
+  ],
+  "why": "Harflerden çıkan sözcük: Şapka."
+ },
+ {
+  "id": "tr-scramble-063",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E R H İ N",
+  "answer": "Nehir",
+  "wrong": [
+   "Orman",
+   "Gitar",
+   "Kiraz"
+  ],
+  "why": "Harflerden çıkan sözcük: Nehir."
+ },
+ {
+  "id": "tr-scramble-064",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "U O L K",
+  "answer": "Okul",
+  "wrong": [
+   "Elma",
+   "Uçak",
+   "Kale"
+  ],
+  "why": "Harflerden çıkan sözcük: Okul."
+ },
+ {
+  "id": "tr-scramble-065",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "N Ğ O S A",
+  "answer": "Soğan",
+  "wrong": [
+   "Çanta",
+   "Makas",
+   "Pazar"
+  ],
+  "why": "Harflerden çıkan sözcük: Soğan."
+ },
+ {
+  "id": "tr-scramble-066",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A N A Y",
+  "answer": "Ayna",
+  "wrong": [
+   "Elma",
+   "İnek",
+   "Masa"
+  ],
+  "why": "Harflerden çıkan sözcük: Ayna."
+ },
+ {
+  "id": "tr-scramble-067",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E L A M",
+  "answer": "Elma",
+  "wrong": [
+   "Saat",
+   "Ayna",
+   "Kale"
+  ],
+  "why": "Harflerden çıkan sözcük: Elma."
+ },
+ {
+  "id": "tr-scramble-068",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "E K E Ş R",
+  "answer": "Şeker",
+  "wrong": [
+   "Şehir",
+   "Bebek",
+   "Kaşık"
+  ],
+  "why": "Harflerden çıkan sözcük: Şeker."
+ },
+ {
+  "id": "tr-scramble-069",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "K A K I Ş",
+  "answer": "Kaşık",
+  "wrong": [
+   "Tabak",
+   "Şapka",
+   "Kiraz"
+  ],
+  "why": "Harflerden çıkan sözcük: Kaşık."
+ },
+ {
+  "id": "tr-scramble-070",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "Ç R A B O",
+  "answer": "Çorba",
+  "wrong": [
+   "Çanta",
+   "Bahçe",
+   "Tabak"
+  ],
+  "why": "Harflerden çıkan sözcük: Çorba."
+ },
+ {
+  "id": "tr-scramble-071",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "N E E E P C R",
+  "answer": "Pencere",
+  "wrong": [
+   "Anahtar",
+   "Gezegen",
+   "Kelebek"
+  ],
+  "why": "Harflerden çıkan sözcük: Pencere."
+ },
+ {
+  "id": "tr-scramble-072",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "İ E R H Ş",
+  "answer": "Şehir",
+  "wrong": [
+   "Nehir",
+   "Şeker",
+   "Kiraz"
+  ],
+  "why": "Harflerden çıkan sözcük: Şehir."
+ },
+ {
+  "id": "tr-scramble-073",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "N İ M O L",
+  "answer": "Limon",
+  "wrong": [
+   "Çilek",
+   "Kalem",
+   "Koyun"
+  ],
+  "why": "Harflerden çıkan sözcük: Limon."
+ },
+ {
+  "id": "tr-scramble-074",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "K R L İ H A A B",
+  "answer": "İlkbahar",
+  "wrong": [
+   "Bisiklet",
+   "Sonbahar",
+   "Ayakkabı"
+  ],
+  "why": "Harflerden çıkan sözcük: İlkbahar."
+ },
+ {
+  "id": "tr-scramble-075",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A V Ş A T N",
+  "answer": "Tavşan",
+  "wrong": [
+   "Mutfak",
+   "Kartal",
+   "Kaplan"
+  ],
+  "why": "Harflerden çıkan sözcük: Tavşan."
+ },
+ {
+  "id": "tr-scramble-076",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "U K Ç A",
+  "answer": "Uçak",
+  "wrong": [
+   "Okul",
+   "Ayna",
+   "Kapı"
+  ],
+  "why": "Harflerden çıkan sözcük: Uçak."
+ },
+ {
+  "id": "tr-scramble-077",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "U O Y K N",
+  "answer": "Koyun",
+  "wrong": [
+   "Bulut",
+   "Yunus",
+   "Kaşık"
+  ],
+  "why": "Harflerden çıkan sözcük: Koyun."
+ },
+ {
+  "id": "tr-scramble-078",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "K A R A L T P O",
+  "answer": "Portakal",
+  "wrong": [
+   "Sonbahar",
+   "Sandalye",
+   "Ayakkabı"
+  ],
+  "why": "Harflerden çıkan sözcük: Portakal."
+ },
+ {
+  "id": "tr-scramble-079",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "L A J P",
+  "answer": "Plaj",
+  "wrong": [
+   "Saat",
+   "Kale",
+   "Elma"
+  ],
+  "why": "Harflerden çıkan sözcük: Plaj."
+ },
+ {
+  "id": "tr-scramble-080",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "L R K A A T",
+  "answer": "Kartal",
+  "wrong": [
+   "Mutfak",
+   "Bardak",
+   "Kaplan"
+  ],
+  "why": "Harflerden çıkan sözcük: Kartal."
+ },
+ {
+  "id": "tr-scramble-081",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "O Y P İ A N",
+  "answer": "Piyano",
+  "wrong": [
+   "Kaplan",
+   "Yastık",
+   "Bardak"
+  ],
+  "why": "Harflerden çıkan sözcük: Piyano."
+ },
+ {
+  "id": "tr-scramble-082",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "Ö K E D R",
+  "answer": "Ördek",
+  "wrong": [
+   "Bebek",
+   "Ceket",
+   "Köpek"
+  ],
+  "why": "Harflerden çıkan sözcük: Ördek."
+ },
+ {
+  "id": "tr-scramble-083",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "N A M R O",
+  "answer": "Orman",
+  "wrong": [
+   "Limon",
+   "Aslan",
+   "Araba"
+  ],
+  "why": "Harflerden çıkan sözcük: Orman."
+ },
+ {
+  "id": "tr-scramble-084",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "L U T B U",
+  "answer": "Bulut",
+  "wrong": [
+   "Bavul",
+   "Davul",
+   "Yunus"
+  ],
+  "why": "Harflerden çıkan sözcük: Bulut."
+ },
+ {
+  "id": "tr-scramble-085",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "N Y P İ E R",
+  "answer": "Peynir",
+  "wrong": [
+   "Piyano",
+   "Defter",
+   "Kaplan"
+  ],
+  "why": "Harflerden çıkan sözcük: Peynir."
+ },
+ {
+  "id": "tr-scramble-086",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "R Ğ M Ö T E E N",
+  "answer": "Öğretmen",
+  "wrong": [
+   "Portakal",
+   "Tereyağı",
+   "Sonbahar"
+  ],
+  "why": "Harflerden çıkan sözcük: Öğretmen."
+ },
+ {
+  "id": "tr-scramble-087",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "R D A B K A",
+  "answer": "Bardak",
+  "wrong": [
+   "Arkadaş",
+   "Kartal",
+   "Kaplan"
+  ],
+  "why": "Harflerden çıkan sözcük: Bardak."
+ },
+ {
+  "id": "tr-scramble-088",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "A R T Y Ğ E E I",
+  "answer": "Tereyağı",
+  "wrong": [
+   "Portakal",
+   "Ayakkabı",
+   "Öğretmen"
+  ],
+  "why": "Harflerden çıkan sözcük: Tereyağı."
+ },
+ {
+  "id": "tr-scramble-089",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "P K R Ö Ü",
+  "answer": "Köprü",
+  "wrong": [
+   "Kaşık",
+   "Köpek",
+   "Kitap"
+  ],
+  "why": "Harflerden çıkan sözcük: Köprü."
+ },
+ {
+  "id": "tr-scramble-090",
+  "type": "scramble",
+  "q": "Harfleri doğru sıraya koy",
+  "big": "Y Ğ A U R M",
+  "answer": "Yağmur",
+  "wrong": [
+   "Zürafa",
+   "Yastık",
+   "Bardak"
+  ],
+  "why": "Harflerden çıkan sözcük: Yağmur."
+ },
+ {
+  "id": "tr-math-001",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "29 + 81 = ?",
+  "answer": "110",
+  "wrong": [
+   "120",
+   "108",
+   "105"
+  ],
+  "why": "29 + 81 = 110"
+ },
+ {
+  "id": "tr-math-002",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "31 + 82 = ?",
+  "answer": "113",
+  "wrong": [
+   "111",
+   "112",
+   "123"
+  ],
+  "why": "31 + 82 = 113"
+ },
+ {
+  "id": "tr-math-003",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "16 + 74 = ?",
+  "answer": "90",
+  "wrong": [
+   "89",
+   "100",
+   "95"
+  ],
+  "why": "16 + 74 = 90"
+ },
+ {
+  "id": "tr-math-004",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "87 + 37 = ?",
+  "answer": "124",
+  "wrong": [
+   "123",
+   "125",
+   "129"
+  ],
+  "why": "87 + 37 = 124"
+ },
+ {
+  "id": "tr-math-005",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "71 + 26 = ?",
+  "answer": "97",
+  "wrong": [
+   "79",
+   "96",
+   "99"
+  ],
+  "why": "71 + 26 = 97"
+ },
+ {
+  "id": "tr-math-006",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "37 + 22 = ?",
+  "answer": "59",
+  "wrong": [
+   "95",
+   "58",
+   "49"
+  ],
+  "why": "37 + 22 = 59"
+ },
+ {
+  "id": "tr-math-007",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "88 + 86 = ?",
+  "answer": "174",
+  "wrong": [
+   "175",
+   "173",
+   "184"
+  ],
+  "why": "88 + 86 = 174"
+ },
+ {
+  "id": "tr-math-008",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "58 + 86 = ?",
+  "answer": "144",
+  "wrong": [
+   "145",
+   "134",
+   "142"
+  ],
+  "why": "58 + 86 = 144"
+ },
+ {
+  "id": "tr-math-009",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "18 + 88 = ?",
+  "answer": "106",
+  "wrong": [
+   "96",
+   "107",
+   "104"
+  ],
+  "why": "18 + 88 = 106"
+ },
+ {
+  "id": "tr-math-010",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "56 + 57 = ?",
+  "answer": "113",
+  "wrong": [
+   "108",
+   "111",
+   "103"
+  ],
+  "why": "56 + 57 = 113"
+ },
+ {
+  "id": "tr-math-011",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "51 + 35 = ?",
+  "answer": "86",
+  "wrong": [
+   "91",
+   "85",
+   "96"
+  ],
+  "why": "51 + 35 = 86"
+ },
+ {
+  "id": "tr-math-012",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "24 + 77 = ?",
+  "answer": "101",
+  "wrong": [
+   "100",
+   "102",
+   "96"
+  ],
+  "why": "24 + 77 = 101"
+ },
+ {
+  "id": "tr-math-013",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "87 + 43 = ?",
+  "answer": "130",
+  "wrong": [
+   "132",
+   "129",
+   "135"
+  ],
+  "why": "87 + 43 = 130"
+ },
+ {
+  "id": "tr-math-014",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "54 + 43 = ?",
+  "answer": "97",
+  "wrong": [
+   "79",
+   "92",
+   "95"
+  ],
+  "why": "54 + 43 = 97"
+ },
+ {
+  "id": "tr-math-015",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "49 + 46 = ?",
+  "answer": "95",
+  "wrong": [
+   "97",
+   "94",
+   "93"
+  ],
+  "why": "49 + 46 = 95"
+ },
+ {
+  "id": "tr-math-016",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "69 + 70 = ?",
+  "answer": "139",
+  "wrong": [
+   "144",
+   "137",
+   "129"
+  ],
+  "why": "69 + 70 = 139"
+ },
+ {
+  "id": "tr-math-017",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "65 + 60 = ?",
+  "answer": "125",
+  "wrong": [
+   "120",
+   "124",
+   "130"
+  ],
+  "why": "65 + 60 = 125"
+ },
+ {
+  "id": "tr-math-018",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "81 + 45 = ?",
+  "answer": "126",
+  "wrong": [
+   "124",
+   "127",
+   "131"
+  ],
+  "why": "81 + 45 = 126"
+ },
+ {
+  "id": "tr-math-019",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "36 + 22 = ?",
+  "answer": "58",
+  "wrong": [
+   "56",
+   "63",
+   "48"
+  ],
+  "why": "36 + 22 = 58"
+ },
+ {
+  "id": "tr-math-020",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "46 + 57 = ?",
+  "answer": "103",
+  "wrong": [
+   "108",
+   "104",
+   "105"
+  ],
+  "why": "46 + 57 = 103"
+ },
+ {
+  "id": "tr-math-021",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "88 − 38 = ?",
+  "answer": "50",
+  "wrong": [
+   "60",
+   "45",
+   "55"
+  ],
+  "why": "88 − 38 = 50"
+ },
+ {
+  "id": "tr-math-022",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "62 − 16 = ?",
+  "answer": "46",
+  "wrong": [
+   "48",
+   "41",
+   "36"
+  ],
+  "why": "62 − 16 = 46"
+ },
+ {
+  "id": "tr-math-023",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "52 − 26 = ?",
+  "answer": "26",
+  "wrong": [
+   "31",
+   "16",
+   "62"
+  ],
+  "why": "52 − 26 = 26"
+ },
+ {
+  "id": "tr-math-024",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "62 − 53 = ?",
+  "answer": "9",
+  "wrong": [
+   "10",
+   "7",
+   "14"
+  ],
+  "why": "62 − 53 = 9"
+ },
+ {
+  "id": "tr-math-025",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "58 − 41 = ?",
+  "answer": "17",
+  "wrong": [
+   "18",
+   "71",
+   "12"
+  ],
+  "why": "58 − 41 = 17"
+ },
+ {
+  "id": "tr-math-026",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "92 − 40 = ?",
+  "answer": "52",
+  "wrong": [
+   "47",
+   "51",
+   "42"
+  ],
+  "why": "92 − 40 = 52"
+ },
+ {
+  "id": "tr-math-027",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "36 − 25 = ?",
+  "answer": "11",
+  "wrong": [
+   "1",
+   "21",
+   "9"
+  ],
+  "why": "36 − 25 = 11"
+ },
+ {
+  "id": "tr-math-028",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "60 − 31 = ?",
+  "answer": "29",
+  "wrong": [
+   "39",
+   "28",
+   "24"
+  ],
+  "why": "60 − 31 = 29"
+ },
+ {
+  "id": "tr-math-029",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "77 − 40 = ?",
+  "answer": "37",
+  "wrong": [
+   "35",
+   "39",
+   "47"
+  ],
+  "why": "77 − 40 = 37"
+ },
+ {
+  "id": "tr-math-030",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "85 − 40 = ?",
+  "answer": "45",
+  "wrong": [
+   "40",
+   "54",
+   "47"
+  ],
+  "why": "85 − 40 = 45"
+ },
+ {
+  "id": "tr-math-031",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "97 − 37 = ?",
+  "answer": "60",
+  "wrong": [
+   "58",
+   "70",
+   "62"
+  ],
+  "why": "97 − 37 = 60"
+ },
+ {
+  "id": "tr-math-032",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "36 − 20 = ?",
+  "answer": "16",
+  "wrong": [
+   "17",
+   "61",
+   "21"
+  ],
+  "why": "36 − 20 = 16"
+ },
+ {
+  "id": "tr-math-033",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "42 − 13 = ?",
+  "answer": "29",
+  "wrong": [
+   "34",
+   "92",
+   "19"
+  ],
+  "why": "42 − 13 = 29"
+ },
+ {
+  "id": "tr-math-034",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "33 − 24 = ?",
+  "answer": "9",
+  "wrong": [
+   "19",
+   "7",
+   "4"
+  ],
+  "why": "33 − 24 = 9"
+ },
+ {
+  "id": "tr-math-035",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "99 − 83 = ?",
+  "answer": "16",
+  "wrong": [
+   "21",
+   "18",
+   "14"
+  ],
+  "why": "99 − 83 = 16"
+ },
+ {
+  "id": "tr-math-036",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "12 × 9 = ?",
+  "answer": "108",
+  "wrong": [
+   "110",
+   "98",
+   "109"
+  ],
+  "why": "12 × 9 = 108"
+ },
+ {
+  "id": "tr-math-037",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "10 × 3 = ?",
+  "answer": "30",
+  "wrong": [
+   "28",
+   "20",
+   "32"
+  ],
+  "why": "10 × 3 = 30"
+ },
+ {
+  "id": "tr-math-038",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "7 × 10 = ?",
+  "answer": "70",
+  "wrong": [
+   "71",
+   "65",
+   "75"
+  ],
+  "why": "7 × 10 = 70"
+ },
+ {
+  "id": "tr-math-039",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "6 × 7 = ?",
+  "answer": "42",
+  "wrong": [
+   "43",
+   "24",
+   "44"
+  ],
+  "why": "6 × 7 = 42"
+ },
+ {
+  "id": "tr-math-040",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "6 × 12 = ?",
+  "answer": "72",
+  "wrong": [
+   "77",
+   "82",
+   "70"
+  ],
+  "why": "6 × 12 = 72"
+ },
+ {
+  "id": "tr-math-041",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "7 × 9 = ?",
+  "answer": "63",
+  "wrong": [
+   "62",
+   "58",
+   "53"
+  ],
+  "why": "7 × 9 = 63"
+ },
+ {
+  "id": "tr-math-042",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "6 × 9 = ?",
+  "answer": "54",
+  "wrong": [
+   "44",
+   "55",
+   "56"
+  ],
+  "why": "6 × 9 = 54"
+ },
+ {
+  "id": "tr-math-043",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "12 × 4 = ?",
+  "answer": "48",
+  "wrong": [
+   "47",
+   "58",
+   "84"
+  ],
+  "why": "12 × 4 = 48"
+ },
+ {
+  "id": "tr-math-044",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "9 × 3 = ?",
+  "answer": "27",
+  "wrong": [
+   "37",
+   "32",
+   "26"
+  ],
+  "why": "9 × 3 = 27"
+ },
+ {
+  "id": "tr-math-045",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "7 × 5 = ?",
+  "answer": "35",
+  "wrong": [
+   "33",
+   "36",
+   "30"
+  ],
+  "why": "7 × 5 = 35"
+ },
+ {
+  "id": "tr-math-046",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "4 × 3 = ?",
+  "answer": "12",
+  "wrong": [
+   "7",
+   "17",
+   "14"
+  ],
+  "why": "4 × 3 = 12"
+ },
+ {
+  "id": "tr-math-047",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "4 × 8 = ?",
+  "answer": "32",
+  "wrong": [
+   "33",
+   "34",
+   "23"
+  ],
+  "why": "4 × 8 = 32"
+ },
+ {
+  "id": "tr-math-048",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "11 × 5 = ?",
+  "answer": "55",
+  "wrong": [
+   "45",
+   "65",
+   "53"
+  ],
+  "why": "11 × 5 = 55"
+ },
+ {
+  "id": "tr-math-049",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "10 × 10 = ?",
+  "answer": "100",
+  "wrong": [
+   "95",
+   "90",
+   "99"
+  ],
+  "why": "10 × 10 = 100"
+ },
+ {
+  "id": "tr-math-050",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "11 × 11 = ?",
+  "answer": "121",
+  "wrong": [
+   "111",
+   "123",
+   "119"
+  ],
+  "why": "11 × 11 = 121"
+ },
+ {
+  "id": "tr-math-051",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "12 × 12 = ?",
+  "answer": "144",
+  "wrong": [
+   "149",
+   "143",
+   "146"
+  ],
+  "why": "12 × 12 = 144"
+ },
+ {
+  "id": "tr-math-052",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "8 ÷ 2 = ?",
+  "answer": "4",
+  "wrong": [
+   "5",
+   "3",
+   "6"
+  ],
+  "why": "Çünkü 4 × 2 = 8"
+ },
+ {
+  "id": "tr-math-053",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "21 ÷ 3 = ?",
+  "answer": "7",
+  "wrong": [
+   "6",
+   "8",
+   "17"
+  ],
+  "why": "Çünkü 7 × 3 = 21"
+ },
+ {
+  "id": "tr-math-054",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "40 ÷ 10 = ?",
+  "answer": "4",
+  "wrong": [
+   "2",
+   "3",
+   "9"
+  ],
+  "why": "Çünkü 4 × 10 = 40"
+ },
+ {
+  "id": "tr-math-055",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "20 ÷ 4 = ?",
+  "answer": "5",
+  "wrong": [
+   "3",
+   "7",
+   "15"
+  ],
+  "why": "Çünkü 5 × 4 = 20"
+ },
+ {
+  "id": "tr-math-056",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "27 ÷ 3 = ?",
+  "answer": "9",
+  "wrong": [
+   "11",
+   "7",
+   "4"
+  ],
+  "why": "Çünkü 9 × 3 = 27"
+ },
+ {
+  "id": "tr-math-057",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "24 ÷ 3 = ?",
+  "answer": "8",
+  "wrong": [
+   "9",
+   "7",
+   "3"
+  ],
+  "why": "Çünkü 8 × 3 = 24"
+ },
+ {
+  "id": "tr-math-058",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "21 ÷ 7 = ?",
+  "answer": "3",
+  "wrong": [
+   "13",
+   "2",
+   "1"
+  ],
+  "why": "Çünkü 3 × 7 = 21"
+ },
+ {
+  "id": "tr-math-059",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "44 ÷ 11 = ?",
+  "answer": "4",
+  "wrong": [
+   "14",
+   "6",
+   "2"
+  ],
+  "why": "Çünkü 4 × 11 = 44"
+ },
+ {
+  "id": "tr-math-060",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "60 ÷ 10 = ?",
+  "answer": "6",
+  "wrong": [
+   "1",
+   "4",
+   "5"
+  ],
+  "why": "Çünkü 6 × 10 = 60"
+ },
+ {
+  "id": "tr-math-061",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "16 ÷ 8 = ?",
+  "answer": "2",
+  "wrong": [
+   "12",
+   "3",
+   "1"
+  ],
+  "why": "Çünkü 2 × 8 = 16"
+ },
+ {
+  "id": "tr-math-062",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "13, 22, 31, 40, ?",
+  "answer": "49",
+  "wrong": [
+   "44",
+   "54",
+   "47"
+  ],
+  "why": "Her seferinde 9 artıyor."
+ },
+ {
+  "id": "tr-math-063",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "79, 73, 67, 61, ?",
+  "answer": "55",
+  "wrong": [
+   "60",
+   "53",
+   "50"
+  ],
+  "why": "Her seferinde 6 azalıyor."
+ },
+ {
+  "id": "tr-math-064",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "4, 8, 16, 32, ?",
+  "answer": "64",
+  "wrong": [
+   "62",
+   "46",
+   "65"
+  ],
+  "why": "Her sayı bir öncekinin iki katıdır."
+ },
+ {
+  "id": "tr-math-065",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "1, 7, 13, 19, ?",
+  "answer": "25",
+  "wrong": [
+   "35",
+   "24",
+   "30"
+  ],
+  "why": "Her seferinde 6 artıyor."
+ },
+ {
+  "id": "tr-math-066",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "10, 17, 24, 31, ?",
+  "answer": "38",
+  "wrong": [
+   "39",
+   "43",
+   "83"
+  ],
+  "why": "Her seferinde 7 artıyor."
+ },
+ {
+  "id": "tr-math-067",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "77, 74, 71, 68, ?",
+  "answer": "65",
+  "wrong": [
+   "64",
+   "66",
+   "70"
+  ],
+  "why": "Her seferinde 3 azalıyor."
+ },
+ {
+  "id": "tr-math-068",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "1, 2, 4, 8, ?",
+  "answer": "16",
+  "wrong": [
+   "14",
+   "18",
+   "26"
+  ],
+  "why": "Her sayı bir öncekinin iki katıdır."
+ },
+ {
+  "id": "tr-math-069",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "2, 9, 16, 23, ?",
+  "answer": "30",
+  "wrong": [
+   "35",
+   "40",
+   "29"
+  ],
+  "why": "Her seferinde 7 artıyor."
+ },
+ {
+  "id": "tr-math-070",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "13, 23, 33, 43, ?",
+  "answer": "53",
+  "wrong": [
+   "54",
+   "48",
+   "35"
+  ],
+  "why": "Her seferinde 10 artıyor."
+ },
+ {
+  "id": "tr-math-071",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "72, 65, 58, 51, ?",
+  "answer": "44",
+  "wrong": [
+   "39",
+   "54",
+   "42"
+  ],
+  "why": "Her seferinde 7 azalıyor."
+ },
+ {
+  "id": "tr-math-072",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "5, 10, 20, 40, ?",
+  "answer": "80",
+  "wrong": [
+   "75",
+   "79",
+   "85"
+  ],
+  "why": "Her sayı bir öncekinin iki katıdır."
+ },
+ {
+  "id": "tr-math-073",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "6, 10, 14, 18, ?",
+  "answer": "22",
+  "wrong": [
+   "12",
+   "32",
+   "20"
+  ],
+  "why": "Her seferinde 4 artıyor."
+ },
+ {
+  "id": "tr-math-074",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "5, 12, 19, 26, ?",
+  "answer": "33",
+  "wrong": [
+   "28",
+   "32",
+   "38"
+  ],
+  "why": "Her seferinde 7 artıyor."
+ },
+ {
+  "id": "tr-math-075",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "74, 68, 62, 56, ?",
+  "answer": "50",
+  "wrong": [
+   "55",
+   "40",
+   "49"
+  ],
+  "why": "Her seferinde 6 azalıyor."
+ },
+ {
+  "id": "tr-math-076",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "3, 6, 12, 24, ?",
+  "answer": "48",
+  "wrong": [
+   "50",
+   "43",
+   "46"
+  ],
+  "why": "Her sayı bir öncekinin iki katıdır."
+ },
+ {
+  "id": "tr-math-077",
+  "type": "math",
+  "q": "Sıradaki sayı kaç?",
+  "big": "9, 14, 19, 24, ?",
+  "answer": "29",
+  "wrong": [
+   "34",
+   "92",
+   "19"
+  ],
+  "why": "Her seferinde 5 artıyor."
+ },
+ {
+  "id": "tr-math-078",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "7 × 9 + 12 = ?",
+  "answer": "75",
+  "wrong": [
+   "80",
+   "73",
+   "70"
+  ],
+  "why": "Önce çarpma: 63 + 12 = 75"
+ },
+ {
+  "id": "tr-math-079",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "9 × 4 + 2 = ?",
+  "answer": "38",
+  "wrong": [
+   "37",
+   "83",
+   "40"
+  ],
+  "why": "Önce çarpma: 36 + 2 = 38"
+ },
+ {
+  "id": "tr-math-080",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "6 × 4 + 6 = ?",
+  "answer": "30",
+  "wrong": [
+   "28",
+   "25",
+   "35"
+  ],
+  "why": "Önce çarpma: 24 + 6 = 30"
+ },
+ {
+  "id": "tr-math-081",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "7 × 5 + 17 = ?",
+  "answer": "52",
+  "wrong": [
+   "57",
+   "42",
+   "54"
+  ],
+  "why": "Önce çarpma: 35 + 17 = 52"
+ },
+ {
+  "id": "tr-math-082",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "7 × 3 + 5 = ?",
+  "answer": "26",
+  "wrong": [
+   "36",
+   "24",
+   "28"
+  ],
+  "why": "Önce çarpma: 21 + 5 = 26"
+ },
+ {
+  "id": "tr-math-083",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "8 × 3 + 19 = ?",
+  "answer": "43",
+  "wrong": [
+   "34",
+   "48",
+   "42"
+  ],
+  "why": "Önce çarpma: 24 + 19 = 43"
+ },
+ {
+  "id": "tr-math-084",
+  "type": "math",
+  "q": "Hızlıca hesapla",
+  "big": "5 × 7 + 2 = ?",
+  "answer": "37",
+  "wrong": [
+   "27",
+   "36",
+   "39"
+  ],
+  "why": "Önce çarpma: 35 + 2 = 37"
+ },
+ {
+  "id": "tr-math-085",
+  "type": "math",
+  "q": "78 sayısının yarısı kaçtır?",
+  "big": "78 ÷ 2",
+  "answer": "39",
+  "wrong": [
+   "29",
+   "93",
+   "40"
+  ],
+  "why": "39 + 39 = 78"
+ },
+ {
+  "id": "tr-math-086",
+  "type": "math",
+  "q": "94 sayısının yarısı kaçtır?",
+  "big": "94 ÷ 2",
+  "answer": "47",
+  "wrong": [
+   "46",
+   "57",
+   "37"
+  ],
+  "why": "47 + 47 = 94"
+ },
+ {
+  "id": "tr-math-087",
+  "type": "math",
+  "q": "40 sayısının yarısı kaçtır?",
+  "big": "40 ÷ 2",
+  "answer": "20",
+  "wrong": [
+   "18",
+   "19",
+   "10"
+  ],
+  "why": "20 + 20 = 40"
+ },
+ {
+  "id": "tr-math-088",
+  "type": "math",
+  "q": "52 sayısının yarısı kaçtır?",
+  "big": "52 ÷ 2",
+  "answer": "26",
+  "wrong": [
+   "27",
+   "31",
+   "62"
+  ],
+  "why": "26 + 26 = 52"
+ },
+ {
+  "id": "tr-math-089",
+  "type": "math",
+  "q": "96 sayısının yarısı kaçtır?",
+  "big": "96 ÷ 2",
+  "answer": "48",
+  "wrong": [
+   "49",
+   "46",
+   "43"
+  ],
+  "why": "48 + 48 = 96"
+ },
+ {
+  "id": "tr-math-090",
+  "type": "math",
+  "q": "20 sayısının yarısı kaçtır?",
+  "big": "20 ÷ 2",
+  "answer": "10",
+  "wrong": [
+   "8",
+   "11",
+   "15"
+  ],
+  "why": "10 + 10 = 20"
+ }
+]

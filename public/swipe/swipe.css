@@ -1,0 +1,192 @@
+/* The game's own look: warm cream, bright cards, chunky tiles with a darker bottom edge, plum ink. */
+@font-face {
+  font-family: "Baloo Bhaijaan 2";
+  src: url("fonts/baloo-700-latin.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0000-024F, U+2000-206F, U+20AC, U+2212, U+2713, U+2717;
+}
+@font-face {
+  font-family: "Baloo Bhaijaan 2";
+  src: url("fonts/baloo-700-arabic.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF;
+}
+
+:root {
+  --ink: #2e1a47;
+  --soft: #5e4a78;
+  --cream: #fff4e2;
+  --tile: #fffdf7;
+  --tile-edge: #e4d6c3;
+  --bg: var(--cream);
+  --blob-a: #ffe08a;
+  --blob-b: #bfe6ff;
+  --chip: #fff;
+  --chip-ink: var(--ink);
+}
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
+  font: 700 17px/1.45 "Baloo Bhaijaan 2", system-ui, sans-serif;
+}
+/* Japanese and Korean use the phone's own font, as in the game. */
+:lang(ja) body, :lang(ko) body { font-family: system-ui, sans-serif; }
+:lang(ja) body { word-break: auto-phrase; }
+:lang(ko) body { word-break: keep-all; }
+
+main {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  max-width: 480px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 16px 20px 24px;
+}
+main::before, main::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  opacity: 0.7;
+}
+main::before { top: -70px; inset-inline-end: -80px; background: var(--blob-a); }
+main::after { top: 46%; inset-inline-start: -110px; background: var(--blob-b); }
+
+.emoji { --bg: #ffd95c; --blob-a: #ffe993; --blob-b: #ffe993; --chip: #fff3c4; --chip-ink: #7a4f00; }
+.quiz { --bg: #8fd3ff; --blob-a: #b9e4ff; --blob-b: #b9e4ff; --chip: #ddf2ff; --chip-ink: #0b4f7a; }
+.odd { --bg: #7fe3b8; --blob-a: #aaf0d1; --blob-b: #aaf0d1; --chip: #d6f8e8; --chip-ink: #0e5e3c; }
+.scramble { --bg: #ffa98a; --blob-a: #ffc9b5; --blob-b: #ffc9b5; --chip: #ffe3d8; --chip-ink: #86300f; }
+.math { --bg: #c9b2ff; --blob-a: #ddd0ff; --blob-b: #ddd0ff; --chip: #eee7ff; --chip-ink: #46238f; }
+
+h1 { font-size: 30px; line-height: 1.25; text-align: center; text-wrap: balance; }
+h1:focus, h2:focus { outline: none; }
+p { text-align: center; text-wrap: pretty; }
+.soft { color: var(--soft); }
+.small { font-size: 15px; }
+.middle { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 16px 0; }
+.actions { display: grid; gap: 12px; }
+
+/* A tile: a face over a darker edge; pressing sinks it. */
+.tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 54px;
+  margin-bottom: 5px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 18px;
+  background: var(--tile);
+  box-shadow: 0 5px 0 var(--tile-edge);
+  color: var(--ink);
+  font: inherit;
+  font-size: 19px;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.tile:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 var(--tile-edge); }
+.tile:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.wait { visibility: hidden; }
+.sun { --tile: #ffb648; --tile-edge: #e08a12; min-height: 64px; border-radius: 24px; font-size: 22px; }
+
+/* The game's mark: a fanned deck, the front card with an arrow up. */
+.deck { position: relative; width: 146px; height: 112px; margin-top: 8px; }
+.deck i {
+  position: absolute;
+  top: 8px;
+  left: 38px;
+  width: 70px;
+  height: 96px;
+  border: 3px solid #fff;
+  border-radius: 16px;
+}
+.deck i:nth-child(1) { background: #c9b2ff; transform: translate(-27px, 9px) rotate(-18deg); }
+.deck i:nth-child(2) { background: #8fd3ff; transform: translate(-13px, 4px) rotate(-9deg); }
+.deck i:nth-child(3) { background: #7fe3b8; }
+.deck i:nth-child(4) { background: #ffa98a; transform: translate(13px, 4px) rotate(9deg); }
+.deck i:nth-child(5) { background: #ffd95c; transform: translate(27px, 9px) rotate(18deg); }
+.deck i:nth-child(5)::before, .deck i:nth-child(5)::after {
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: 34px;
+  width: 24px;
+  height: 24px;
+  border: solid var(--ink);
+  border-width: 7px 0 0 7px;
+  border-radius: 5px;
+  transform: rotate(45deg);
+}
+.deck i:nth-child(5)::after { top: 50px; }
+
+/* Playing */
+.top { display: flex; justify-content: space-between; gap: 8px; }
+.chip { padding: 5px 12px; border-radius: 17px; background: var(--chip); color: var(--chip-ink); font-size: 15px; }
+.timer { height: 8px; margin-top: 12px; border-radius: 4px; background: rgb(255 255 255 / 0.55); overflow: hidden; }
+.timer i { display: block; height: 100%; border-radius: 4px; background: var(--ink); opacity: 0.75; transform-origin: left; animation: run 20s linear forwards; }
+[dir="rtl"] .timer i { transform-origin: right; }
+.answered .timer i { visibility: hidden; }
+@keyframes run { to { transform: scaleX(0); } }
+.clue { font-size: 42px; line-height: 1.3; text-align: center; overflow-wrap: anywhere; }
+.emoji .clue { font-size: 60px; }
+.question { font-size: 23px; line-height: 1.35; text-align: center; text-wrap: balance; }
+.letters { display: flex; justify-content: center; gap: 6px; width: 100%; }
+.letters span {
+  flex: 0 1 48px;
+  min-width: 0;
+  padding: 8px 0;
+  border-radius: 12px;
+  background: #fffdf7;
+  box-shadow: 0 4px 0 #e4d6c3;
+  font-size: clamp(17px, 6.4vw, 27px);
+  line-height: 1.3;
+  text-align: center;
+}
+.options { gap: 10px; }
+.options .tile:disabled { color: var(--ink); opacity: 0.6; cursor: default; }
+.options .right:disabled { --tile: #177a4c; --tile-edge: #0f5735; color: #fff; opacity: 1; }
+.options .missed:disabled { --tile: #c93542; --tile-edge: #962530; color: #fff; opacity: 1; }
+.answered .clue { font-size: 28px; }
+.answered .question { font-size: 18px; }
+.answered .middle { gap: 6px; }
+.result { width: 100%; padding: 10px 14px; border-radius: 22px; background: rgb(255 253 247 / 0.94); }
+.result h2 { font-size: 22px; line-height: 1.35; text-align: center; color: #b32936; }
+.result.ok h2 { color: #126b42; }
+
+/* The comparison */
+.scores { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; }
+.score { padding: 14px 8px; border-radius: 22px; background: var(--tile); box-shadow: 0 5px 0 var(--tile-edge); text-align: center; }
+.score b { display: block; font-size: 32px; line-height: 1.3; }
+.score.ahead { --tile: #d6f8e8; --tile-edge: #7fe3b8; }
+
+/* Wide enough for the circles to stand out of the column. */
+@media (min-width: 720px) { main { overflow: visible; } }
+
+@media (max-height: 620px) {
+  .options .tile { min-height: 46px; }
+  .options { gap: 7px; }
+  .emoji .clue { font-size: 46px; }
+  .answered .clue { font-size: 24px; }
+  .middle { padding: 8px 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .screen { animation: in 0.25s ease-out; }
+  @keyframes in { from { opacity: 0; transform: translateY(14px); } }
+}
