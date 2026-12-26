@@ -21,8 +21,8 @@ export default function SufraPrivacy() {
         <p className="text-sm text-muted-foreground">Last updated: {updated}</p>
         <p>
           Sufra (سُفرة) is an Android app that estimates the calories in your meals from a photo or from a list of
-          common Saudi and Gulf foods. It is made by Saeed Mohammed Saad Aldosari. This policy explains what data the
-          app uses.
+          foods from many countries, with most values taken from public food tables (Canadian Nutrient File and USDA).
+          It is made by Saeed Mohammed Saad Aldosari. This policy explains what data the app uses.
         </p>
 
         <h2 className="text-lg font-semibold">Data on your phone</h2>
@@ -50,6 +50,8 @@ export default function SufraPrivacy() {
         <p>
           To stop misuse, our server counts photo requests per internet address (IP address) for one day. This count keeps
           the address only as a scrambled code that changes every day, and it is deleted the next morning.
+          Cloudflare also keeps a history of our database for up to 30 days, so that it can be restored after a fault, and
+          the code stays in that history until then.
         </p>
 
         <h2 className="text-lg font-semibold">Camera and photos permissions</h2>
@@ -110,8 +112,8 @@ export default function SufraPrivacy() {
         <h2 className="text-2xl font-semibold">سُفرة – سياسة الخصوصية</h2>
         <p className="text-sm text-muted-foreground">آخر تحديث: ٢٦ ديسمبر ٢٠٢٦</p>
         <p>
-          «سُفرة» تطبيق أندرويد يقدّر سعرات وجباتك من صورة أو من قائمة الأكلات السعودية والخليجية، من تطوير سعيد محمد سعد
-          الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
+          «سُفرة» تطبيق أندرويد يقدّر سعرات وجباتك من صورة أو من قائمة أكلات من بلدان كثيرة، ومعظم قيمها من جداول غذائية
+          عامة (Canadian Nutrient File و USDA). التطبيق من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
         </p>
 
         <h3 className="text-lg font-semibold">بياناتك على جوالك</h3>
@@ -135,7 +137,8 @@ export default function SufraPrivacy() {
         <h3 className="text-lg font-semibold">عدد الصور في اليوم</h3>
         <p>
           لمنع إساءة الاستخدام، يعدّ خادمنا طلبات تحليل الصور من كل عنوان إنترنت (IP) ليوم واحد. لا يُحفظ العنوان في هذا العدّ
-          إلا كرمز مشفّر يتغيّر كل يوم، ويُحذف في صباح اليوم التالي.
+          إلا كرمز مشفّر يتغيّر كل يوم، ويُحذف في صباح اليوم التالي. وتحتفظ Cloudflare أيضًا بسجل لقاعدة بياناتنا
+          مدة تصل إلى ٣٠ يومًا لاستعادتها عند حدوث عطل، ويبقى الرمز في ذلك السجل حتى تنتهي المدة.
         </p>
 
         <h3 className="text-lg font-semibold">إذن الكاميرا والصور</h3>
