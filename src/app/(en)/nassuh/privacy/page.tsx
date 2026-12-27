@@ -55,11 +55,16 @@ export default function NassuhPrivacy() {
         </p>
         <p>
           From version 1.7.0, the app asks under your first two texts whether the text is right. For this, the
-          audio of these two texts stays on your phone a little longer: until you say yes, the text has been written again
-          or cannot be, or you leave it, and otherwise for an hour, or until you next open the app after that. &quot;Delete
-          my data&quot; and &quot;Delete all transcripts&quot; delete it too. If you say no and choose a language, the app
-          sends the audio again, together with that language. Our server passes both to ElevenLabs, or to Cloudflare
-          Workers AI as the backup, only to write this text, and keeps neither the audio nor the text.
+          audio of these two texts stays on your phone a little longer: until you say yes or leave the text without
+          choosing a language. If you say no and choose a language, the app sends the audio again, together with that
+          language, and this goes on when you leave the text. The audio then stays until the new text is there or cannot
+          be written, also after you leave, so that &quot;Try again&quot; works if it fails. It is deleted at the
+          latest an hour after the text was first ready or, if the app is closed or asleep then, when you next open it.
+          Deleting the text, &quot;Delete my data&quot; and &quot;Delete all transcripts&quot; delete it too.
+        </p>
+        <p>
+          Our server passes the audio and the language to ElevenLabs, or to Cloudflare Workers AI as the backup, only to
+          write this text, and keeps neither the audio nor the text.
         </p>
         <p>
           If a deletion request fails, our server repeats it up to two times. If ElevenLabs does not answer in time
@@ -255,10 +260,15 @@ export default function NassuhPrivacy() {
         </p>
         <p>
           ومن الإصدار ١٫٧٫٠ يسألك التطبيق تحت أول نصّين هل النص صحيح. وعشان كذا يبقى صوت هذين النصّين في جوالك
-          مدة أطول شوي: إلى أن تقول نعم، أو يُكتب النص من جديد أو يتعذّر ذلك، أو تطلع من النص، وإلا فلمدة ساعة، أو إلى أن
-          تفتح التطبيق أول مرة بعدها. ويحذفه أيضًا «احذف بياناتي» و«احذف كل النصوص». وإذا قلت لا واخترت لغة، يرسل التطبيق
-          الصوت مرة ثانية ومعه هذه اللغة. ويرسلهما خادمنا إلى ElevenLabs، أو إلى Cloudflare Workers AI كبديل احتياطي،
-          لغرض واحد فقط هو كتابة هذا النص، ولا يحفظ الصوت ولا النص.
+          مدة أطول شوي: إلى أن تقول نعم، أو تطلع من النص بدون ما تختار لغة. وإذا قلت لا واخترت لغة، يرسل التطبيق الصوت
+          مرة ثانية ومعه هذه اللغة، ويكمّل حتى لو طلعت من النص. ويبقى الصوت إلى أن يجهز النص الجديد أو تتعذّر كتابته، حتى
+          بعد ما تطلع، عشان يشتغل زر «جرّب مرة ثانية» إذا فشلت المحاولة. ويُحذف كحد أقصى بعد ساعة من أول ما جهز النص، وإذا
+          كان التطبيق وقتها مغلقًا أو نائمًا، فعندما تفتحه أول مرة بعدها. ويُحذف أيضًا إذا حذفت النص، أو استخدمت «احذف بياناتي»
+          أو «احذف كل النصوص».
+        </p>
+        <p>
+          ويرسل خادمنا الصوت واللغة إلى ElevenLabs، أو إلى Cloudflare Workers AI كبديل احتياطي، لغرض واحد فقط هو كتابة
+          هذا النص، ولا يحفظ الصوت ولا النص.
         </p>
         <p>
           إذا فشل طلب الحذف، يعيده خادمنا مرتين كحد أقصى. وإذا لم يرد ElevenLabs في الوقت المحدد (من ٣٠ إلى ٦٠ ثانية
