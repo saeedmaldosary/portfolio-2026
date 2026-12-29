@@ -7,9 +7,11 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const updated = "24 December 2026";
+const updated = "30 December 2026";
 const email = "saeedmaldosary@gmail.com";
 const googleAds = "https://policies.google.com/technologies/partner-sites";
+const googlePrivacy = "https://policies.google.com/privacy";
+const adChoices = "https://myadcenter.google.com";
 
 export default function NeedliaPrivacy() {
   return (
@@ -18,7 +20,7 @@ export default function NeedliaPrivacy() {
         <h1 className="text-2xl font-semibold">Needlia – Privacy Policy</h1>
         <p className="text-sm text-muted-foreground">Last updated: {updated}</p>
         <p>
-          Needlia is a puzzle game for Android, iPhone and iPad in English and Arabic: you pull threads off a cloth to uncover the cross-stitch picture under them. It is made by Saeed Mohammed Saad Aldosari. This policy explains what data the game uses.
+          Needlia is a puzzle game for Android, iPhone and iPad: you pull threads off a cloth to uncover the cross-stitch picture under them. It is made by Saeed Mohammed Saad Aldosari. This policy explains what data the game uses.
         </p>
 
         <h2 className="text-lg font-semibold">No account</h2>
@@ -33,10 +35,46 @@ export default function NeedliaPrivacy() {
 
         <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
         <p>
-          The game is free and shows ads from Google AdMob: a banner, a full-screen ad at natural breaks such as after a level or when the game opens, and optional video ads you choose to watch for a reward. To show and measure ads and to prevent fraud, Google may collect your device&apos;s advertising ID, IP address (which gives an approximate location), and information about how the game and ads are used. In the EU, the UK and similar regions the game asks for your consent first, and you can change your choice later in the settings. You can delete your advertising ID or turn off ad personalization in your Android settings. On iPhone and iPad the game only asks for ads that are not personalized, does not ask to track you and does not use the advertising ID. Learn more:{" "}
-          <a className="underline" href={googleAds}>
+          The game is free and shows ads from Google AdMob: a banner, a full-screen ad at natural breaks such as after a level or when the game opens, and optional video ads you choose to watch for a reward. In the EU, the UK and similar regions the game asks for your consent first, and you can change your choice later in the settings.
+        </p>
+        <p>
+          On Android, to show and measure ads and to prevent fraud, Google may collect your device&apos;s advertising ID, IP address (which gives an approximate location), and information about how the game and ads are used. You can delete your advertising ID or turn off ad personalization in your Android settings. Learn more:{" "}
+          <a className="underline break-words" href={googleAds}>
             {googleAds}
           </a>
+        </p>
+
+        <h2 className="text-lg font-semibold">What is collected on iPhone and iPad</h2>
+        <p>The game itself collects nothing. Google&apos;s ad kit and consent kit, which are part of the game, collect:</p>
+        <ul className="list-disc space-y-1 ps-5">
+          <li>your approximate location, worked out from your internet (IP) address</li>
+          <li>a device or app identifier</li>
+          <li>the ads you saw</li>
+          <li>taps, app opens and video views</li>
+          <li>crash logs</li>
+          <li>performance data: launch time, hangs and energy use</li>
+          <li>other diagnostic data</li>
+        </ul>
+        <p>
+          All of this is used to measure how the ads and Google&apos;s kits work. All of it except the crash logs is also used for advertising, by other companies and by us. The location, the taps, app opens and video views, and the performance data also serve to keep the ads and the consent question working. The first four can be linked to you. The crash logs, the performance data and the other diagnostic data are not linked to you.
+        </p>
+        <p>
+          The game shows no request to track you, so the advertising ID of your iPhone or iPad cannot be read. The game asks Google only for ads that are not personalized.
+        </p>
+        <p>
+          Google explains how it uses this data at{" "}
+          <a className="underline break-words" href={googleAds}>
+            {googleAds}
+          </a>{" "}
+          and in{" "}
+          <a className="underline" href={googlePrivacy}>
+            its privacy policy
+          </a>
+          . You can make your ad choices in{" "}
+          <a className="underline" href={adChoices}>
+            Google&apos;s My Ad Center
+          </a>
+          , with the small AdChoices icon on each ad and, where the game asked for your consent, in the settings of the game.
         </p>
 
         <h2 className="text-lg font-semibold">Counting how the game is used (Google Analytics for Firebase, Android only)</h2>
@@ -60,9 +98,9 @@ export default function NeedliaPrivacy() {
 
       <section dir="rtl" lang="ar" className="space-y-4 border-t pt-10" style={{ fontFamily: "var(--font-arabic)" }}>
         <h2 className="text-2xl font-semibold">نيدليا (Needlia) – سياسة الخصوصية</h2>
-        <p className="text-sm text-muted-foreground">آخر تحديث: ٢٤ ديسمبر ٢٠٢٦</p>
+        <p className="text-sm text-muted-foreground">آخر تحديث: ٣٠ ديسمبر ٢٠٢٦</p>
         <p>
-          «نيدليا» لعبة ألغاز على أندرويد والآيفون والآيباد بالعربي والإنجليزي: تسحب الخيوط عن القماش وتطلع لك الصورة المطرزة تحتها. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي تستخدمها اللعبة.
+          «نيدليا» لعبة ألغاز على أندرويد والآيفون والآيباد: تسحب الخيوط عن القماش وتطلع لك الصورة المطرزة تحتها. من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي تستخدمها اللعبة.
         </p>
 
         <h3 className="text-lg font-semibold">بدون حساب</h3>
@@ -77,10 +115,46 @@ export default function NeedliaPrivacy() {
 
         <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
         <p>
-          اللعبة مجانية وتعرض إعلانات من Google AdMob: شريط إعلاني، وإعلان بملء الشاشة في الاستراحات الطبيعية مثل نهاية المرحلة أو عند فتح اللعبة، وإعلانات فيديو اختيارية تشاهدها إذا حبيت للحصول على مكافأة. لعرض الإعلانات وقياسها ومنع الاحتيال قد تجمع Google معرّف الإعلانات في جهازك وعنوان IP (الذي يدل على موقع تقريبي) ومعلومات عن استخدام اللعبة والإعلانات. في الاتحاد الأوروبي والمملكة المتحدة والمناطق المشابهة تطلب اللعبة موافقتك أولًا، وتقدر تغيّر اختيارك لاحقًا من الإعدادات. ويمكنك حذف معرّف الإعلانات أو إيقاف تخصيص الإعلانات من إعدادات أندرويد. وعلى الآيفون والآيباد تطلب اللعبة إعلانات غير مخصصة فقط، ولا تطلب إذن التتبع ولا تستخدم معرّف الإعلانات. للمزيد:{" "}
-          <a className="underline" href={googleAds} dir="ltr">
+          اللعبة مجانية وتعرض إعلانات من Google AdMob: شريط إعلاني، وإعلان بملء الشاشة في الاستراحات الطبيعية مثل نهاية المرحلة أو عند فتح اللعبة، وإعلانات فيديو اختيارية تشاهدها إذا حبيت للحصول على مكافأة. في الاتحاد الأوروبي والمملكة المتحدة والمناطق المشابهة تطلب اللعبة موافقتك أولًا، وتقدر تغيّر اختيارك لاحقًا من الإعدادات.
+        </p>
+        <p>
+          على أندرويد، لعرض الإعلانات وقياسها ومنع الاحتيال قد تجمع Google معرّف الإعلانات في جهازك وعنوان IP (الذي يدل على موقع تقريبي) ومعلومات عن استخدام اللعبة والإعلانات. ويمكنك حذف معرّف الإعلانات أو إيقاف تخصيص الإعلانات من إعدادات أندرويد. للمزيد:{" "}
+          <a className="underline break-words" href={googleAds} dir="ltr">
             {googleAds}
           </a>
+        </p>
+
+        <h3 className="text-lg font-semibold">البيانات على الآيفون والآيباد</h3>
+        <p>اللعبة نفسها ما تجمع أي شي. لكن أداة الإعلانات وأداة الموافقة من Google، وهي جزء من اللعبة، تجمع:</p>
+        <ul className="list-disc space-y-1 ps-5">
+          <li>موقعك التقريبي من عنوان الإنترنت (IP)</li>
+          <li>معرّف للجهاز أو للتطبيق</li>
+          <li>الإعلانات اللي شفتها</li>
+          <li>الضغطات وفتح اللعبة ومشاهدات الفيديو</li>
+          <li>سجلات الأعطال</li>
+          <li>بيانات الأداء: وقت التشغيل والتعليق واستهلاك الطاقة</li>
+          <li>بيانات تشخيص أخرى</li>
+        </ul>
+        <p>
+          كل هذه البيانات تُستخدم لقياس عمل الإعلانات وأدوات Google. وكلها ما عدا سجلات الأعطال تُستخدم أيضًا للإعلانات، من شركات أخرى ومنّا. والموقع التقريبي والضغطات وفتح اللعبة ومشاهدات الفيديو وبيانات الأداء تُستخدم أيضًا عشان تشتغل الإعلانات وسؤال الموافقة. الأربع الأولى ممكن تكون مرتبطة بك. أما سجلات الأعطال وبيانات الأداء وبيانات التشخيص الأخرى فغير مرتبطة بك.
+        </p>
+        <p>
+          اللعبة ما تعرض طلب التتبع، فما يمكن قراءة معرّف الإعلانات في الآيفون أو الآيباد. وتطلب اللعبة من Google إعلانات غير مخصصة فقط.
+        </p>
+        <p>
+          تشرح Google كيف تستخدم هذه البيانات في{" "}
+          <a className="underline break-words" href={googleAds} dir="ltr">
+            {googleAds}
+          </a>{" "}
+          وفي{" "}
+          <a className="underline" href={googlePrivacy}>
+            سياسة الخصوصية عندها
+          </a>
+          . وتقدر تحدد اختياراتك للإعلانات من{" "}
+          <a className="underline" href={adChoices}>
+            مركز الإعلانات من Google
+          </a>
+          ، ومن أيقونة AdChoices الصغيرة على كل إعلان، ومن إعدادات اللعبة إذا كانت طلبت موافقتك.
         </p>
 
         <h3 className="text-lg font-semibold">إحصاء استخدام اللعبة (Google Analytics for Firebase، أندرويد فقط)</h3>
