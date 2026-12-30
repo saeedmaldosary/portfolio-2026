@@ -26,7 +26,7 @@ export default function DecoviaPrivacy() {
 
         <h2 className="text-lg font-semibold">Your photo: used to make the picture, never stored by us</h2>
         <p>
-          When you press &quot;Redesign it&quot;, a smaller copy of the photo and your choices (room, style, colors) are
+          When you press &quot;Redesign it&quot;, a smaller copy of the photo, its size and your choices (such as room, style and colors) are
           sent over an encrypted connection to our server, which runs on Cloudflare. The new picture is made there by an AI
           model on Cloudflare Workers AI and sent back to your phone. Our server holds the photo in memory only while the
           picture is being made. We do not store the photo or the result, look at them, or use them to train any model. No
@@ -45,22 +45,25 @@ export default function DecoviaPrivacy() {
           There is no account or sign-up, and the app never asks for your name, email or phone number. Your own daily free
           limit is counted on your phone. Our server also counts how many designs all users together make each day, as one
           number with nothing about who made them. To protect the service from abuse, our server limits how many requests
-          one internet address (IP) can make per minute; we do not keep a record of those addresses. Like any web host,
-          Cloudflare, which runs our server, sees your IP address when the app connects to it.
+          one internet address (IP) can make per minute. Like any web host, Cloudflare, which runs our server, sees your
+          IP address when the app connects to it, and its technical logs keep that address, the time and the kind of
+          request for up to 7 days. Our own log lines hold only the room, the style, the time taken and errors. Your
+          photo is never in any log, and we do not use the logs to find out who anyone is.
         </p>
 
         <h2 className="text-lg font-semibold">Anonymous counts and reports</h2>
         <p>
           To see which features are used, the app counts anonymous events such as &quot;design finished&quot;. Each count
-          stores only the event name, the platform (Android) and the time, and cannot be linked to you. Counts are deleted
-          after about a year. If you report a picture, we receive the reason you chose and the room and style, not the
-          picture.
+          stores only the event name, the platform (Android) and the time, with nothing about who you are. Counts are
+          deleted after about a year. If you report a picture, we receive the reason you chose, the room, the style and
+          the time, not the picture. We keep reports without a set end date; they carry nothing about who sent them.
         </p>
 
         <h2 className="text-lg font-semibold">Permissions</h2>
         <p>
           The app asks for the camera only when you choose to take a photo. Choosing a photo uses Android&apos;s photo
-          picker, so the app sees only the photo you pick.
+          picker, so the app sees only the photo you pick. On Android 12 and older, the app asks for storage access when
+          you save a picture to your gallery.
         </p>
 
         <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
@@ -127,7 +130,7 @@ export default function DecoviaPrivacy() {
 
         <h3 className="text-lg font-semibold">صورتك: نستخدمها لعمل التصميم ولا نحفظها</h3>
         <p>
-          عندما تضغط «صمّمها من جديد» تُرسل نسخة أصغر من الصورة مع اختياراتك (المكان والستايل والألوان) عبر اتصال مشفّر إلى
+          عندما تضغط «صمّمها من جديد» تُرسل نسخة أصغر من الصورة مع مقاسها واختياراتك (مثل المكان والستايل والألوان) عبر اتصال مشفّر إلى
           خادمنا على Cloudflare، وهناك يصنع نموذج ذكاء اصطناعي على Cloudflare Workers AI الصورة الجديدة وترجع إلى جوالك. تبقى
           الصورة في ذاكرة الخادم فقط أثناء عمل التصميم. لا نحفظ الصورة ولا النتيجة، ولا نطّلع عليهما، ولا نستخدمهما لتدريب
           أي نموذج. ولا تُرسل أي صورة قبل أن تضغط الزر. ننصحك بتجنب الصور التي فيها أشخاص أو أوراق خاصة.
@@ -135,7 +138,7 @@ export default function DecoviaPrivacy() {
 
         <h3 className="text-lg font-semibold">تصاميمك في جوالك فقط</h3>
         <p>
-          صور قبل وبعد محفوظة على جهازك فقط، والتطبيق لا يدخلها في النسخ الاحتياطي حق أندرويد. تقدر تحذف تصميمًا واحدًا أو
+          صور قبل وبعد محفوظة على جهازك فقط، والتطبيق لا يدخلها في النسخ الاحتياطي الخاص بأندرويد. تقدر تحذف تصميمًا واحدًا أو
           كل التصاميم من التطبيق، وتُحذف كلها عند حذف التطبيق. أما الصورة التي تحفظها في صورك أو تشاركها فتبقى في المكان
           الذي وضعتها فيه.
         </p>
@@ -144,28 +147,30 @@ export default function DecoviaPrivacy() {
         <p>
           لا يوجد حساب ولا تسجيل، ولا يطلب التطبيق اسمك أو بريدك أو رقم جوالك. حدّك اليومي المجاني يُحسب على جوالك. ويعدّ
           خادمنا كم تصميمًا صنعه كل المستخدمين معًا في اليوم، كرقم واحد بدون أي معلومة عمّن صنعها. لحماية الخدمة من إساءة
-          الاستخدام يحدد خادمنا عدد الطلبات من عنوان الإنترنت الواحد (IP) في الدقيقة، ولا نحتفظ بسجل لهذه العناوين. ومثل
-          أي استضافة، ترى Cloudflare التي يعمل عليها خادمنا عنوان IP حقك عند اتصال التطبيق بها.
+          الاستخدام يحدد خادمنا عدد الطلبات من عنوان الإنترنت الواحد (IP) في الدقيقة. ومثل أي استضافة، ترى Cloudflare
+          التي يعمل عليها خادمنا عنوان IP الخاص بك عند اتصال التطبيق بها، وتحتفظ سجلاتها التقنية بهذا العنوان ووقت الطلب
+          ونوعه حتى 7 أيام. أما سجلاتنا نحن ففيها فقط المكان والستايل ومدة التنفيذ والأخطاء. صورتك لا تدخل في أي سجل،
+          ولا نستخدم السجلات لمعرفة هوية أي أحد.
         </p>
 
         <h3 className="text-lg font-semibold">أعداد مجهولة وبلاغات</h3>
         <p>
           لمعرفة المزايا المستخدمة يحسب التطبيق أحداثًا مجهولة مثل «اكتمل تصميم». يُحفظ مع كل حدث اسمه والمنصة (أندرويد)
-          والوقت فقط، ولا يمكن ربطه بك، وتُحذف بعد سنة تقريبًا. وإذا بلّغت عن صورة يصلنا السبب الذي اخترته مع المكان
-          والستايل، ولا تصلنا الصورة.
+          والوقت فقط، بدون أي شيء يدل عليك، وتُحذف بعد سنة تقريبًا. وإذا بلّغت عن صورة يصلنا السبب الذي اخترته مع المكان
+          والستايل والوقت، ولا تصلنا الصورة. نحتفظ بالبلاغات دون مدة محددة، وليس فيها ما يدل على مرسلها.
         </p>
 
         <h3 className="text-lg font-semibold">الأذونات</h3>
         <p>
           يطلب التطبيق الكاميرا فقط عندما تختار تصوير الغرفة. واختيار صورة يتم من نافذة الصور في أندرويد، فلا يرى التطبيق
-          إلا الصورة التي تختارها.
+          إلا الصورة التي تختارها. وفي أندرويد 12 وما قبله، يطلب التطبيق إذن التخزين عندما تحفظ صورة في صورك.
         </p>
 
         <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
         <p>
           التطبيق مجاني ويعرض إعلانات من Google AdMob: إعلانات داخل بعض الشاشات، وإعلانًا بملء الشاشة أحيانًا، وإعلانات
           اختيارية تشاهدها إذا حبيت للحصول على تصميم إضافي. لا نشارك صورك مع المعلنين أبدًا. في الاتحاد الأوروبي والمملكة
-          المتحدة والمناطق المشابهة يطلب التطبيق موافقتك أولًا، وتقدر تغيّر اختيارك لاحقًا من الإعدادات.
+          المتحدة والمناطق المشابهة يطلب التطبيق موافقتك أولًا، وتقدر تغيّر اختيارك لاحقًا من إعدادات التطبيق.
         </p>
 
         <h3 className="text-lg font-semibold">البيانات التي تُجمع وتُشارك من أجل الإعلانات</h3>
