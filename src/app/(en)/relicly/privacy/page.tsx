@@ -32,7 +32,8 @@ export default function ReliclyPrivacy() {
           Cloudflare. The answer is written there by an AI model on Cloudflare Workers AI and sent back to your phone. Our
           server holds the photos, the note and the answer in memory only while it works. We do not store them, look at
           them, or use them to train any model, and Cloudflare says that it does not use them to train AI models either.
-          No photo is sent until you press the button. Please avoid photos with people or private papers in them.
+          The one exception is the text of an answer that you report (see below). No photo is sent until you press the
+          button. Please avoid photos with people or private papers in them.
         </p>
 
         <h2 className="text-lg font-semibold">Your collection is kept on your phone</h2>
@@ -154,8 +155,8 @@ export default function ReliclyPrivacy() {
           عندما تضغط «اعرف قيمتها» تُرسل نسخة أصغر من الصورة أو الصورتين، مع ملاحظتك الاختيارية ونوع القطعة إن اخترته ولغة
           التطبيق، عبر اتصال مشفّر إلى خادمنا على Cloudflare، وهناك يكتب نموذج ذكاء اصطناعي على Cloudflare Workers AI الجواب
           ويرجع إلى جوالك. تبقى الصور والملاحظة والجواب في ذاكرة الخادم فقط أثناء العمل. لا نحفظها، ولا نطّلع عليها، ولا
-          نستخدمها لتدريب أي نموذج، وتقول Cloudflare إنها لا تستخدمها أيضًا لتدريب نماذج الذكاء الاصطناعي. ولا تُرسل أي صورة
-          قبل أن تضغط الزر. ننصحك بتجنب الصور التي فيها أشخاص أو أوراق خاصة.
+          نستخدمها لتدريب أي نموذج، وتقول Cloudflare إنها لا تستخدمها أيضًا لتدريب نماذج الذكاء الاصطناعي. والاستثناء الوحيد نص
+          الإجابة التي تبلّغ عنها (انظر أدناه). ولا تُرسل أي صورة قبل أن تضغط الزر. ننصحك بتجنب الصور التي فيها أشخاص أو أوراق خاصة.
         </p>
 
         <h3 className="text-lg font-semibold">مجموعتك محفوظة في جوالك</h3>
