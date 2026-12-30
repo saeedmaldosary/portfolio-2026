@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 // Privacy policy for the Android app "Daily Facts" (لمحة, "Lamha", in Arabic), bite-size facts in English and Arabic in a swipe feed.
 // Linked from the app and its Google Play listing, so the name here has to be the one the store shows.
+// The list under "Data collected and shared for ads" has to say the same as the app's Data safety form on Google Play.
 export const metadata: Metadata = {
   title: "Daily Facts – Privacy Policy",
   description: "Privacy policy for Daily Facts (Lamha), an app of short surprising facts in English and Arabic.",
@@ -24,12 +25,13 @@ export default function LamhaPrivacy() {
           explains what data the app uses.
         </p>
 
-        <h2 className="text-lg font-semibold">No account, nothing collected by us</h2>
+        <h2 className="text-lg font-semibold">No account</h2>
         <p>
-          The app has no account and no sign-up. We do not collect, store or share any personal information. Your likes,
-          saved facts, reading position, day streak, unlocked bonus packs and language choice are saved only on your
-          device and are deleted when you uninstall the app. All facts are built into the app; reading them needs no
-          internet connection.
+          The app has no account and no sign-up, and it never asks for your name, email or phone number. Your likes,
+          saved facts, reading position, day streak, unlocked bonus packs and language choice are saved on your device,
+          not with us, and are deleted from it when you uninstall the app. If you use Android&apos;s backup, Android may
+          keep a copy in your Google account. All facts are built into the app; reading them needs no internet
+          connection.
         </p>
 
         <h2 className="text-lg font-semibold">Sharing a fact</h2>
@@ -40,23 +42,41 @@ export default function LamhaPrivacy() {
 
         <h2 className="text-lg font-semibold">Permissions</h2>
         <p>
-          The app does not use the camera, microphone, contacts, location or your files. It uses vibration for small
-          haptic feedback when you tap buttons.
+          The app does not ask for access to the camera, microphone, contacts, location or your files. It uses vibration
+          for small haptic feedback when you tap buttons.
         </p>
 
         <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
         <p>
           The free app shows ads from Google AdMob: an ad card, clearly marked &quot;Ad&quot;, between some fact cards; an
           occasional full-screen ad at natural breaks; and optional ads you choose to watch to unlock a bonus pack of
-          facts. To show and measure ads and to prevent fraud, Google may collect your device&apos;s advertising ID, IP
-          address (from which Google can infer an approximate location), and information about how the app and ads are
-          used. In the EU, UK and similar regions the app asks for your consent first, and you can change your choice
-          later from the app&apos;s settings. You can reset your advertising ID or turn off ad personalization in your
-          Android settings. Learn more:{" "}
-          <a className="underline" href={googleAds}>
+          facts. In the EU, UK and similar regions the app asks for your consent first, and you can change your choice
+          later from the app&apos;s settings.
+        </p>
+
+        <h2 className="text-lg font-semibold">Data collected and shared for ads</h2>
+        <p>
+          Through Google&apos;s ad kit and consent kit, which are part of the app, the app collects the data below and
+          shares it with Google:
+        </p>
+        <ul className="list-disc space-y-1 ps-5">
+          <li>your approximate location, worked out from your internet (IP) address</li>
+          <li>
+            your device&apos;s advertising ID, its app set ID and, if there are any, identifiers linked to accounts signed
+            in on the device
+          </li>
+          <li>how you use the app and its ads: app opens, taps and video views</li>
+          <li>crash logs</li>
+          <li>other diagnostic data, such as launch time and energy use</li>
+        </ul>
+        <p>
+          Google uses this data to show and measure ads, for analytics and to prevent fraud. It is sent encrypted, and
+          Google keeps and deletes it under its own privacy policy. Apart from this, the app collects nothing. We run no
+          server for this app, so none of this data comes to us; we see only totals in Google&apos;s ad reports. You can
+          reset or delete your advertising ID, or turn off ad personalization, in your Android settings. Learn more:{" "}
+          <a className="underline break-words" href={googleAds}>
             {googleAds}
           </a>
-          .
         </p>
 
         <h2 className="text-lg font-semibold">Children</h2>
@@ -80,11 +100,12 @@ export default function LamhaPrivacy() {
           بطاقة بالسحب، من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
         </p>
 
-        <h3 className="text-lg font-semibold">بدون حساب، ولا نجمع أي بيانات</h3>
+        <h3 className="text-lg font-semibold">بدون حساب</h3>
         <p>
-          التطبيق بدون حساب أو تسجيل، ولا نجمع أي معلومات شخصية ولا نشاركها. اللي يعجبك واللي تحفظه ومكانك في القراءة وأيامك
-          المتتالية والباقات الإضافية المفتوحة واللغة كلها محفوظة على جهازك فقط، وتنحذف عند حذف التطبيق. كل المعلومات موجودة
-          داخل التطبيق، وقراءتها ما تحتاج إنترنت.
+          التطبيق بدون حساب أو تسجيل، ولا يطلب اسمك أو بريدك أو رقم جوالك. اللي يعجبك واللي تحفظه ومكانك في القراءة وأيامك
+          المتتالية والباقات الإضافية المفتوحة واللغة كلها محفوظة على جهازك وليست عندنا، وتنحذف منه عند حذف التطبيق. وإذا
+          كنت مفعّل النسخ الاحتياطي في أندرويد، ممكن يحفظ أندرويد نسخة منها في حسابك في Google. كل المعلومات موجودة داخل
+          التطبيق، وقراءتها ما تحتاج إنترنت.
         </p>
 
         <h3 className="text-lg font-semibold">مشاركة المعلومة</h3>
@@ -95,19 +116,35 @@ export default function LamhaPrivacy() {
 
         <h3 className="text-lg font-semibold">الأذونات</h3>
         <p>
-          التطبيق لا يستخدم الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع أو ملفاتك. يستخدم الاهتزاز الخفيف فقط عند
-          الضغط على الأزرار.
+          التطبيق لا يطلب الوصول إلى الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع أو ملفاتك. يستخدم الاهتزاز الخفيف فقط
+          عند الضغط على الأزرار.
         </p>
 
         <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
         <p>
           تعرض النسخة المجانية إعلانات من Google AdMob: بطاقة إعلان مكتوب عليها «إعلان» بين بعض بطاقات المعلومات، وإعلان
-          بملء الشاشة أحيانًا عند الاستراحات الطبيعية، وإعلانات اختيارية تشاهدها إذا حبيت لفتح باقة معلومات إضافية. لعرض
-          الإعلانات وقياسها ومنع الاحتيال قد تجمع Google معرّف الإعلانات في جهازك وعنوان IP (اللي تستنتج منه Google موقعًا
-          تقريبيًا) ومعلومات عن استخدام التطبيق والإعلانات. في الاتحاد الأوروبي والمملكة المتحدة يطلب التطبيق موافقتك
-          أولًا، وتقدر تغيّر اختيارك لاحقًا من الإعدادات. يمكنك إعادة ضبط معرّف الإعلانات أو إيقاف تخصيص الإعلانات من
-          إعدادات أندرويد. للمزيد:{" "}
-          <a className="underline" href={googleAds} dir="ltr">
+          بملء الشاشة أحيانًا عند الاستراحات الطبيعية، وإعلانات اختيارية تشاهدها إذا حبيت لفتح باقة معلومات إضافية. في
+          الاتحاد الأوروبي والمملكة المتحدة يطلب التطبيق موافقتك أولًا، وتقدر تغيّر اختيارك لاحقًا من الإعدادات.
+        </p>
+
+        <h3 className="text-lg font-semibold">البيانات التي تُجمع وتُشارك من أجل الإعلانات</h3>
+        <p>
+          عن طريق أداة الإعلانات وأداة الموافقة من Google، وهما جزء من التطبيق، يجمع التطبيق البيانات التالية ويشاركها مع
+          Google:
+        </p>
+        <ul className="list-disc space-y-1 ps-5">
+          <li>موقعك التقريبي من عنوان الإنترنت (IP)</li>
+          <li>معرّف الإعلانات ومعرّف مجموعة التطبيقات في جهازك، ومعرّفات مرتبطة بالحسابات المسجّلة في الجهاز إن وُجدت</li>
+          <li>طريقة استخدامك للتطبيق والإعلانات: فتح التطبيق والضغطات ومشاهدات الفيديو</li>
+          <li>سجلات الأعطال</li>
+          <li>بيانات تشخيص أخرى، مثل سرعة فتح التطبيق واستهلاك الطاقة</li>
+        </ul>
+        <p>
+          تستخدم Google هذه البيانات لعرض الإعلانات وقياسها وللإحصاءات ومنع الاحتيال. تُرسل مشفّرة، وتحتفظ بها Google
+          وتحذفها حسب سياسة الخصوصية عندها. وغير ذلك لا يجمع التطبيق أي شيء. وما عندنا خادم لهذا التطبيق، فما يوصلنا شيء
+          من هذه البيانات، ونشوف فقط الأرقام الإجمالية في تقارير إعلانات Google. تقدر تعيد ضبط معرّف الإعلانات أو تحذفه أو
+          توقف تخصيص الإعلانات من إعدادات أندرويد. للمزيد:{" "}
+          <a className="underline break-words" href={googleAds} dir="ltr">
             {googleAds}
           </a>
         </p>
