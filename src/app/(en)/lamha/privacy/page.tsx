@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 
-// Privacy policy for the Android app "Lamha" (لمحة), bite-size bilingual facts in a swipe feed. Linked from the app and its Google Play listing.
+// Privacy policy for the Android app "Daily Facts" (لمحة, "Lamha", in Arabic), bite-size facts in English and Arabic in a swipe feed.
+// Linked from the app and its Google Play listing, so the name here has to be the one the store shows.
 export const metadata: Metadata = {
-  title: "Lamha – Privacy Policy",
-  description: "Privacy policy for Lamha, a bilingual app of short surprising facts.",
+  title: "Daily Facts – Privacy Policy",
+  description: "Privacy policy for Daily Facts (Lamha), an app of short surprising facts in English and Arabic.",
   robots: { index: true, follow: true },
 };
 
-const updated = "13 December 2026";
+const updated = "30 December 2026";
 const email = "saeedmaldosary@gmail.com";
 const googleAds = "https://policies.google.com/technologies/partner-sites";
 
@@ -15,11 +16,12 @@ export default function LamhaPrivacy() {
   return (
     <main className="mx-auto max-w-2xl px-5 py-12 space-y-12 leading-7">
       <section className="space-y-4">
-        <h1 className="text-2xl font-semibold">Lamha – Privacy Policy</h1>
+        <h1 className="text-2xl font-semibold">Daily Facts – Privacy Policy</h1>
         <p className="text-sm text-muted-foreground">Last updated: {updated}</p>
         <p>
-          Lamha (لمحة) is an Android app of short, surprising facts in Arabic and English that you read one card at a
-          time by swiping. It is made by Saeed Mohammed Saad Aldosari. This policy explains what data the app uses.
+          Daily Facts (in Arabic: لمحة, &quot;Lamha&quot;) is an Android app of short, surprising facts in English and
+          Arabic that you read one card at a time by swiping. It is made by Saeed Mohammed Saad Aldosari. This policy
+          explains what data the app uses.
         </p>
 
         <h2 className="text-lg font-semibold">No account, nothing collected by us</h2>
@@ -72,10 +74,10 @@ export default function LamhaPrivacy() {
 
       <section dir="rtl" lang="ar" className="space-y-4 border-t pt-10" style={{ fontFamily: "var(--font-arabic)" }}>
         <h2 className="text-2xl font-semibold">لمحة – سياسة الخصوصية</h2>
-        <p className="text-sm text-muted-foreground">آخر تحديث: ١٣ ديسمبر ٢٠٢٦</p>
+        <p className="text-sm text-muted-foreground">آخر تحديث: ٣٠ ديسمبر ٢٠٢٦</p>
         <p>
-          «لمحة» تطبيق أندرويد فيه معلومات قصيرة ومدهشة بالعربي والإنجليزي، تقراها بطاقة بطاقة بالسحب، من تطوير سعيد محمد
-          سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
+          «لمحة» (واسمه بالإنجليزي Daily Facts) تطبيق أندرويد فيه معلومات قصيرة ومدهشة بالعربي والإنجليزي، تقراها بطاقة
+          بطاقة بالسحب، من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
         </p>
 
         <h3 className="text-lg font-semibold">بدون حساب، ولا نجمع أي بيانات</h3>
