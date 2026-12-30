@@ -29,9 +29,10 @@ export default function LamhaPrivacy() {
         <p>
           The app has no account and no sign-up, and it never asks for your name, email or phone number. Your likes,
           saved facts, reading position, day streak, unlocked bonus packs and language choice are saved on your device,
-          not with us, and are deleted from it when you uninstall the app. If you use Android&apos;s backup, Android may
-          keep a copy in your Google account. All facts are built into the app; reading them needs no internet
-          connection.
+          not with us. So are the number of facts you have seen, the day you first used the app (or first opened it after
+          the update that added this), and whether the app has already asked you for a rating. All of it is deleted from
+          the device when you uninstall the app. If you use Android&apos;s backup, Android may keep a copy in your Google
+          account. All facts are built into the app; reading them needs no internet connection.
         </p>
 
         <h2 className="text-lg font-semibold">Sharing a fact</h2>
@@ -82,7 +83,8 @@ export default function LamhaPrivacy() {
         <h2 className="text-lg font-semibold">Rating the app</h2>
         <p>
           If you rate the app, in Google Play&apos;s rating card inside the app or on its Google Play page, your rating
-          and what you write go to Google Play. The app itself does not see them.
+          and what you write go to Google Play. Google Play handles ratings and reviews, and they are public there. The
+          app itself does not see them.
         </p>
 
         <h2 className="text-lg font-semibold">Children</h2>
@@ -109,9 +111,10 @@ export default function LamhaPrivacy() {
         <h3 className="text-lg font-semibold">بدون حساب</h3>
         <p>
           التطبيق بدون حساب أو تسجيل، ولا يطلب اسمك أو بريدك أو رقم جوالك. اللي يعجبك واللي تحفظه ومكانك في القراءة وأيامك
-          المتتالية والباقات الإضافية المفتوحة واللغة كلها محفوظة على جهازك وليست عندنا، وتنحذف منه عند حذف التطبيق. وإذا
-          كنت مفعّل النسخ الاحتياطي في أندرويد، ممكن يحفظ أندرويد نسخة منها في حسابك في Google. كل المعلومات موجودة داخل
-          التطبيق، وقراءتها ما تحتاج إنترنت.
+          المتتالية والباقات الإضافية المفتوحة واللغة كلها محفوظة على جهازك وليست عندنا. ومثلها عدد المعلومات اللي شفتها،
+          وأول يوم استخدمت فيه التطبيق (أو أول يوم فتحته بعد التحديث اللي أضاف هذا)، وهل طلب منك التطبيق تقييمه من قبل.
+          وكلها تنحذف من جهازك عند حذف التطبيق. وإذا كنت مفعّل النسخ الاحتياطي في أندرويد، ممكن يحفظ أندرويد نسخة منها في
+          حسابك في Google. كل المعلومات موجودة داخل التطبيق، وقراءتها ما تحتاج إنترنت.
         </p>
 
         <h3 className="text-lg font-semibold">مشاركة المعلومة</h3>
@@ -158,7 +161,7 @@ export default function LamhaPrivacy() {
         <h3 className="text-lg font-semibold">تقييم التطبيق</h3>
         <p>
           إذا قيّمت التطبيق، من بطاقة تقييم Google Play داخل التطبيق أو من صفحته في Google Play، يروح تقييمك واللي تكتبه
-          إلى Google Play. والتطبيق نفسه ما يشوفه.
+          إلى Google Play. التقييمات والمراجعات يتولاها Google Play، وتكون ظاهرة للكل هناك. والتطبيق نفسه ما يشوفهم.
         </p>
 
         <h3 className="text-lg font-semibold">الأطفال</h3>
