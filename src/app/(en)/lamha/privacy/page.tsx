@@ -79,6 +79,12 @@ export default function LamhaPrivacy() {
           </a>
         </p>
 
+        <h2 className="text-lg font-semibold">Rating the app</h2>
+        <p>
+          If you rate the app, in Google Play&apos;s rating card inside the app or on its Google Play page, your rating
+          and what you write go to Google Play. The app itself does not see them.
+        </p>
+
         <h2 className="text-lg font-semibold">Children</h2>
         <p>The app is made for a general audience aged 13 and over and is not directed at children under 13.</p>
 
@@ -147,6 +153,12 @@ export default function LamhaPrivacy() {
           <a className="underline break-words" href={googleAds} dir="ltr">
             {googleAds}
           </a>
+        </p>
+
+        <h3 className="text-lg font-semibold">تقييم التطبيق</h3>
+        <p>
+          إذا قيّمت التطبيق، من بطاقة تقييم Google Play داخل التطبيق أو من صفحته في Google Play، يروح تقييمك واللي تكتبه
+          إلى Google Play. والتطبيق نفسه ما يشوفه.
         </p>
 
         <h3 className="text-lg font-semibold">الأطفال</h3>
