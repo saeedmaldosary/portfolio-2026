@@ -28,15 +28,16 @@ export default function HudooPrivacy() {
         <h2 className="text-lg font-semibold">No account</h2>
         <p>
           The app has no account and no sign-up, and it never asks for your name, email or phone number. Your settings
-          (the sound you chose, volume, sleep timer and when extra sounds were unlocked) are saved only on your device
-          and are deleted when you uninstall the app. All sounds are built into the app and play without an internet
-          connection.
+          (the sound you chose, volume, sleep timer and when extra sounds were unlocked) are saved on your device, not
+          with us, and are deleted from it when you uninstall the app. If you use Android&apos;s backup, Android may keep
+          a copy in your Google account. All sounds are built into the app and play without an internet connection.
         </p>
 
         <h2 className="text-lg font-semibold">Permissions</h2>
         <p>
           The app asks to show notifications only so the playback controls can appear in the notification shade and on
-          the lock screen while a sound plays. It does not use the microphone, camera, contacts, location or your files.
+          the lock screen while a sound plays. It does not ask for access to the microphone, camera, contacts, location
+          or your files.
         </p>
 
         <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
@@ -53,19 +54,28 @@ export default function HudooPrivacy() {
         </p>
         <ul className="list-disc space-y-1 ps-5">
           <li>your approximate location, worked out from your internet (IP) address</li>
-          <li>your device&apos;s advertising ID and similar device identifiers</li>
+          <li>
+            your device&apos;s advertising ID, its app set ID and, if there are any, identifiers linked to accounts signed
+            in on the device
+          </li>
           <li>how you use the app and its ads: app opens, taps and video views</li>
           <li>crash logs</li>
           <li>other diagnostic data, such as launch time and energy use</li>
         </ul>
         <p>
           Google uses this data to show and measure ads, for analytics and to prevent fraud. It is sent encrypted, and
-          Google keeps and deletes it under its own privacy policy. Nothing else is collected. We run no server for this
-          app, so none of this data comes to us; we see only totals in Google&apos;s ad reports. You can reset or delete
-          your advertising ID, or turn off ad personalization, in your Android settings. Learn more:{" "}
+          Google keeps and deletes it under its own privacy policy. Apart from this, the app collects nothing. We run no
+          server for this app, so none of this data comes to us; we see only totals in Google&apos;s ad reports. You can
+          reset or delete your advertising ID, or turn off ad personalization, in your Android settings. Learn more:{" "}
           <a className="underline break-words" href={googleAds}>
             {googleAds}
           </a>
+        </p>
+
+        <h2 className="text-lg font-semibold">Rating the app</h2>
+        <p>
+          If you rate the app, in Google Play&apos;s rating card inside the app or on its Google Play page, your rating
+          and what you write go to Google Play. The app itself does not see them.
         </p>
 
         <h2 className="text-lg font-semibold">Children</h2>
@@ -94,14 +104,14 @@ export default function HudooPrivacy() {
         <h3 className="text-lg font-semibold">بدون حساب</h3>
         <p>
           لا يوجد حساب ولا تسجيل، ولا يطلب التطبيق اسمك أو بريدك أو رقم جوالك. إعداداتك (الصوت المختار ومستوى الصوت والمؤقت
-          ووقت فتح الأصوات الإضافية) محفوظة على جهازك فقط وتُحذف عند حذف التطبيق. كل الأصوات موجودة داخل التطبيق وتعمل
-          بدون إنترنت.
+          ووقت فتح الأصوات الإضافية) محفوظة على جهازك وليست لدينا، وتُحذف منه عند حذف التطبيق. وإذا كان النسخ الاحتياطي في
+          أندرويد مفعّلًا، فقد يحفظ أندرويد نسخة منها في حسابك في Google. كل الأصوات موجودة داخل التطبيق وتعمل بدون إنترنت.
         </p>
 
         <h3 className="text-lg font-semibold">الأذونات</h3>
         <p>
-          يطلب التطبيق إذن الإشعارات فقط لعرض أزرار التشغيل في الإشعارات وشاشة القفل أثناء تشغيل الصوت. لا يستخدم الميكروفون
-          ولا الكاميرا ولا جهات الاتصال ولا الموقع ولا ملفاتك.
+          يطلب التطبيق إذن الإشعارات فقط لعرض أزرار التشغيل في الإشعارات وشاشة القفل أثناء تشغيل الصوت. ولا يطلب الوصول إلى
+          الميكروفون أو الكاميرا أو جهات الاتصال أو الموقع أو ملفاتك.
         </p>
 
         <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
@@ -118,19 +128,25 @@ export default function HudooPrivacy() {
         </p>
         <ul className="list-disc space-y-1 ps-5">
           <li>موقعك التقريبي من عنوان الإنترنت (IP)</li>
-          <li>معرّف الإعلانات في جهازك ومعرّفات مشابهة للجهاز</li>
+          <li>معرّف الإعلانات ومعرّف مجموعة التطبيقات في جهازك، ومعرّفات مرتبطة بالحسابات المسجّلة في الجهاز إن وُجدت</li>
           <li>طريقة استخدامك للتطبيق والإعلانات: فتح التطبيق والضغطات ومشاهدات الفيديو</li>
           <li>سجلات الأعطال</li>
-          <li>بيانات تشخيص أخرى، مثل وقت التشغيل واستهلاك الطاقة</li>
+          <li>بيانات تشخيص أخرى، مثل سرعة فتح التطبيق واستهلاك الطاقة</li>
         </ul>
         <p>
           تستخدم Google هذه البيانات لعرض الإعلانات وقياسها وللإحصاءات ومنع الاحتيال. تُرسل مشفّرة، وتحتفظ بها Google
-          وتحذفها حسب سياسة الخصوصية عندها. لا يُجمع أي شيء غير ذلك. وما عندنا خادم لهذا التطبيق، فما يوصلنا شيء من هذه
-          البيانات، ونشوف فقط الأرقام الإجمالية في تقارير إعلانات Google. تقدر تعيد ضبط معرّف الإعلانات أو تحذفه أو توقف
-          تخصيص الإعلانات من إعدادات أندرويد. للمزيد:{" "}
+          وتحذفها حسب سياسة الخصوصية لديها. وغير ذلك لا يجمع التطبيق أي شيء. ولا يوجد لدينا خادم لهذا التطبيق، فلا يصلنا
+          شيء من هذه البيانات، ونرى فقط الأرقام الإجمالية في تقارير إعلانات Google. يمكنك إعادة ضبط معرّف الإعلانات أو حذفه
+          أو إيقاف تخصيص الإعلانات من إعدادات أندرويد. للمزيد:{" "}
           <a className="underline break-words" href={googleAds} dir="ltr">
             {googleAds}
           </a>
+        </p>
+
+        <h3 className="text-lg font-semibold">تقييم التطبيق</h3>
+        <p>
+          إذا قيّمت التطبيق، من بطاقة التقييم الخاصة بـ Google Play داخل التطبيق أو من صفحته في Google Play، يذهب تقييمك وما
+          تكتبه إلى Google Play. والتطبيق نفسه لا يراه.
         </p>
 
         <h3 className="text-lg font-semibold">الأطفال</h3>

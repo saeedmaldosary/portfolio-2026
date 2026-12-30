@@ -29,8 +29,9 @@ export default function SahbaPrivacy() {
         <h2 className="text-lg font-semibold">No account</h2>
         <p>
           The game has no account and no sign-up, and it never asks for your name, email or phone number. Your progress
-          (score, streaks, results of the day&apos;s rounds and settings) is saved only on your device and is deleted
-          when you uninstall the app. All puzzles are built into the app; the game itself needs no internet connection.
+          (score, streaks, results of the day&apos;s rounds and settings) is saved on your device, not with us, and is
+          deleted from it when you uninstall the app. If you use Android&apos;s backup, Android may keep a copy in your
+          Google account. All puzzles are built into the app; the game itself needs no internet connection.
         </p>
 
         <h2 className="text-lg font-semibold">Challenging a friend</h2>
@@ -42,10 +43,10 @@ export default function SahbaPrivacy() {
 
         <h2 className="text-lg font-semibold">Permissions</h2>
         <p>
-          The game does not use the camera, microphone, contacts, location or your files. It uses vibration for small
-          haptic feedback, which you can turn off in the game&apos;s settings. If you ask the game to tell you when a
-          new round opens, it asks for permission to show notifications. Your phone makes these reminders itself: no
-          push service is used and nothing is sent anywhere.
+          The game does not ask for access to the camera, microphone, contacts, location or your files. It uses
+          vibration for small haptic feedback, which you can turn off in the game&apos;s settings. If you ask the game to
+          tell you when a new round opens, it asks for permission to show notifications. Your phone makes these
+          reminders itself: no push service is used and nothing is sent anywhere.
         </p>
 
         <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
@@ -63,19 +64,28 @@ export default function SahbaPrivacy() {
         </p>
         <ul className="list-disc space-y-1 ps-5">
           <li>your approximate location, worked out from your internet (IP) address</li>
-          <li>your device&apos;s advertising ID and similar device identifiers</li>
+          <li>
+            your device&apos;s advertising ID, its app set ID and, if there are any, identifiers linked to accounts signed
+            in on the device
+          </li>
           <li>how you use the game and its ads: app opens, taps and video views</li>
           <li>crash logs</li>
           <li>other diagnostic data, such as launch time and energy use</li>
         </ul>
         <p>
           Google uses this data to show and measure ads, for analytics and to prevent fraud. It is sent encrypted, and
-          Google keeps and deletes it under its own privacy policy. Nothing else is collected. We run no server for this
-          game, so none of this data comes to us; we see only totals in Google&apos;s ad reports. You can reset or delete
-          your advertising ID, or turn off ad personalization, in your Android settings. Learn more:{" "}
+          Google keeps and deletes it under its own privacy policy. Apart from this, the game collects nothing. We run
+          no server for this game, so none of this data comes to us; we see only totals in Google&apos;s ad reports. You
+          can reset or delete your advertising ID, or turn off ad personalization, in your Android settings. Learn more:{" "}
           <a className="underline break-words" href={googleAds}>
             {googleAds}
           </a>
+        </p>
+
+        <h2 className="text-lg font-semibold">Rating the game</h2>
+        <p>
+          If you rate the game, in Google Play&apos;s rating card inside the game or on its Google Play page, your rating
+          and what you write go to Google Play. The game itself does not see them.
         </p>
 
         <h2 className="text-lg font-semibold">Children</h2>
@@ -102,8 +112,8 @@ export default function SahbaPrivacy() {
         <h3 className="text-lg font-semibold">بدون حساب</h3>
         <p>
           اللعبة بدون حساب أو تسجيل، ولا تطلب اسمك أو بريدك أو رقم جوالك. تقدّمك (النقاط والسلاسل ونتائج جولات اليوم
-          والإعدادات) محفوظ على جهازك فقط، ويُحذف عند حذف التطبيق. كل الألغاز موجودة داخل التطبيق، واللعبة نفسها ما تحتاج
-          إنترنت.
+          والإعدادات) محفوظ على جهازك وليس عندنا، ويُحذف منه عند حذف التطبيق. وإذا كنت مفعّل النسخ الاحتياطي في أندرويد،
+          ممكن يحفظ أندرويد نسخة منه في حسابك في Google. كل الألغاز موجودة داخل التطبيق، واللعبة نفسها ما تحتاج إنترنت.
         </p>
 
         <h3 className="text-lg font-semibold">تحدّي صديق</h3>
@@ -114,9 +124,9 @@ export default function SahbaPrivacy() {
 
         <h3 className="text-lg font-semibold">الأذونات</h3>
         <p>
-          اللعبة لا تستخدم الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع أو ملفاتك. تستخدم الاهتزاز الخفيف فقط، وتقدر
-          توقفه من الإعدادات. وإذا طلبت من اللعبة تنبّهك لما تفتح جولة جديدة، تطلب منك إذن الإشعارات. هذي التنبيهات يسويها
-          جوالك نفسه: بدون خدمة إشعارات خارجية وبدون إرسال أي شي لأي مكان.
+          اللعبة لا تطلب الوصول إلى الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع أو ملفاتك. تستخدم الاهتزاز الخفيف فقط،
+          وتقدر توقفه من الإعدادات. وإذا طلبت من اللعبة تنبّهك مع كل جولة جديدة، تطلب منك إذن الإشعارات. هذي التنبيهات
+          يسويها جوالك نفسه: بدون خدمة إشعارات خارجية وبدون إرسال أي شي لأي مكان.
         </p>
 
         <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
@@ -133,19 +143,25 @@ export default function SahbaPrivacy() {
         </p>
         <ul className="list-disc space-y-1 ps-5">
           <li>موقعك التقريبي من عنوان الإنترنت (IP)</li>
-          <li>معرّف الإعلانات في جهازك ومعرّفات مشابهة للجهاز</li>
+          <li>معرّف الإعلانات ومعرّف مجموعة التطبيقات في جهازك، ومعرّفات مرتبطة بالحسابات المسجّلة في الجهاز إن وُجدت</li>
           <li>طريقة استخدامك للعبة والإعلانات: فتح اللعبة والضغطات ومشاهدات الفيديو</li>
           <li>سجلات الأعطال</li>
-          <li>بيانات تشخيص أخرى، مثل وقت التشغيل واستهلاك الطاقة</li>
+          <li>بيانات تشخيص أخرى، مثل سرعة فتح اللعبة واستهلاك الطاقة</li>
         </ul>
         <p>
           تستخدم Google هذه البيانات لعرض الإعلانات وقياسها وللإحصاءات ومنع الاحتيال. تُرسل مشفّرة، وتحتفظ بها Google
-          وتحذفها حسب سياسة الخصوصية عندها. لا يُجمع أي شيء غير ذلك. وما عندنا خادم لهذي اللعبة، فما يوصلنا شيء من هذه
-          البيانات، ونشوف فقط الأرقام الإجمالية في تقارير إعلانات Google. تقدر تعيد ضبط معرّف الإعلانات أو تحذفه أو توقف
+          وتحذفها حسب سياسة الخصوصية عندها. وغير ذلك لا تجمع اللعبة أي شيء. وما عندنا خادم لهذي اللعبة، فما يوصلنا شيء من
+          هذه البيانات، ونشوف فقط الأرقام الإجمالية في تقارير إعلانات Google. تقدر تعيد ضبط معرّف الإعلانات أو تحذفه أو توقف
           تخصيص الإعلانات من إعدادات أندرويد. للمزيد:{" "}
           <a className="underline break-words" href={googleAds} dir="ltr">
             {googleAds}
           </a>
+        </p>
+
+        <h3 className="text-lg font-semibold">تقييم اللعبة</h3>
+        <p>
+          إذا قيّمت اللعبة، من بطاقة التقييم حقت Google Play داخل اللعبة أو من صفحتها في Google Play، يروح تقييمك واللي
+          تكتبه إلى Google Play. واللعبة نفسها ما تشوفه.
         </p>
 
         <h3 className="text-lg font-semibold">الأطفال</h3>
