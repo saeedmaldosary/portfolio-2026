@@ -46,8 +46,8 @@ export default function DecoviaPrivacy() {
           limit is counted on your phone. Our server also counts how many designs all users together make each day, as one
           number with nothing about who made them. To protect the service from abuse, our server limits how many requests
           one internet address (IP) can make per minute. Like any web host, Cloudflare, which runs our server, sees your
-          IP address when the app connects to it, and its technical logs keep that address, the time and the kind of
-          request for up to 7 days. Our own log lines hold only the room, the style, the time taken and errors. Your
+          IP address when the app connects to it, and its technical logs keep that address, the time, the kind of
+          request and basic connection details for up to 7 days. Our own log lines hold only the room, the style, the time taken and errors. Your
           photo is never in any log, and we do not use the logs to find out who anyone is.
         </p>
 
@@ -91,7 +91,7 @@ export default function DecoviaPrivacy() {
         </ul>
         <p>
           Google uses this data to show and measure ads, for analytics and to prevent fraud. It is sent encrypted, and
-          Google keeps and deletes it under its own privacy policy. None of this data comes to us; we see only totals in
+          Google keeps and deletes it under its own privacy policy. Google does not pass this data to us; we see only totals in
           Google&apos;s ad reports. Apart from this and what the sections above describe, the app collects nothing. You
           can reset or delete your advertising ID, or turn off ad personalization, in your Android settings. Learn more:{" "}
           <a className="underline break-words" href={googleAds}>
@@ -149,7 +149,7 @@ export default function DecoviaPrivacy() {
           خادمنا كم تصميمًا صنعه كل المستخدمين معًا في اليوم، كرقم واحد بدون أي معلومة عمّن صنعها. لحماية الخدمة من إساءة
           الاستخدام يحدد خادمنا عدد الطلبات من عنوان الإنترنت الواحد (IP) في الدقيقة. ومثل أي استضافة، ترى Cloudflare
           التي يعمل عليها خادمنا عنوان IP الخاص بك عند اتصال التطبيق بها، وتحتفظ سجلاتها التقنية بهذا العنوان ووقت الطلب
-          ونوعه حتى 7 أيام. أما سجلاتنا نحن ففيها فقط المكان والستايل ومدة التنفيذ والأخطاء. صورتك لا تدخل في أي سجل،
+          ونوعه وتفاصيل الاتصال الأساسية حتى 7 أيام. أما سجلاتنا نحن ففيها فقط المكان والستايل ومدة التنفيذ والأخطاء. صورتك لا تدخل في أي سجل،
           ولا نستخدم السجلات لمعرفة هوية أي أحد.
         </p>
 
@@ -187,7 +187,7 @@ export default function DecoviaPrivacy() {
         </ul>
         <p>
           تستخدم Google هذه البيانات لعرض الإعلانات وقياسها وللإحصاءات ومنع الاحتيال. تُرسل مشفّرة، وتحتفظ بها Google
-          وتحذفها حسب سياسة الخصوصية عندها. ولا يصلنا شيء من هذه البيانات، ونرى فقط الأرقام الإجمالية في تقارير إعلانات
+          وتحذفها حسب سياسة الخصوصية عندها. ولا ترسل Google هذه البيانات إلينا، ونرى فقط الأرقام الإجمالية في تقارير إعلانات
           Google. وغير هذا وما ذُكر في الأقسام السابقة لا يجمع التطبيق أي شيء. تقدر تعيد ضبط معرّف الإعلانات أو تحذفه أو
           توقف تخصيص الإعلانات من إعدادات أندرويد. للمزيد:{" "}
           <a className="underline break-words" href={googleAds} dir="ltr">
