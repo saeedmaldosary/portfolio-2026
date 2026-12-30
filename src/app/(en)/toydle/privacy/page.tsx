@@ -39,7 +39,7 @@ export default function ToydlePrivacy() {
 
         <h2 className="text-lg font-semibold">Ads (Google AdMob)</h2>
         <p>
-          The game is free and shows ads from Google AdMob that are rated for all ages (G): a banner on some screens, an occasional full-screen ad between levels, and optional video ads. No ad is shown when the game opens. For children and teens, the game tells Google that the player is under age and asks only for ads that are not personalized. To show ads, limit how often they repeat and prevent fraud, Google may still process technical information such as the IP address (which gives an approximate location), device information and how ads are used. For adults, Google may also use the advertising ID, and in the EU, the UK and similar regions the game asks adults for consent first. Learn more:{" "}
+          The game is free and shows ads from Google AdMob that are rated for all ages (G): a banner on some screens, an occasional full-screen ad between levels, and optional video ads. No ad is shown when the game opens. For children and teens, the game tells Google that the player is under age and asks only for ads that are not personalized. To show ads, limit how often they repeat and prevent fraud, Google may still process technical information such as the IP address (which gives an approximate location), device information and how ads are used. For teens and adults, Google may also use the advertising ID, and in the EU, the UK and similar regions the game asks adults for consent first. Learn more:{" "}
           <a className="underline" href={googleAds}>
             {googleAds}
           </a>
@@ -51,18 +51,18 @@ export default function ToydlePrivacy() {
         </p>
         <ul className="list-disc space-y-1 ps-5">
           <li>the approximate location, worked out from the internet (IP) address</li>
-          <li>device or other identifiers</li>
+          <li>device or other identifiers (never a child&apos;s advertising ID)</li>
           <li>how the game and its ads are used: app opens, taps and video views</li>
           <li>crash logs</li>
           <li>other diagnostic data, such as launch time and energy use</li>
         </ul>
         <p>
-          It is sent encrypted, and Google keeps and deletes it under its own privacy policy. Apart from this, the game collects nothing. We run no server for this game, so none of this data comes to us; we see only totals in Google&apos;s ad reports.
+          Google uses this data to show and measure ads, for analytics and to prevent fraud. It is sent encrypted, and Google keeps and deletes it under its own privacy policy. Apart from this and the Ads section above, the game collects nothing. We run no server for this game, so none of this data comes to us; we see only totals in Google&apos;s ad reports.
         </p>
 
         <h2 className="text-lg font-semibold">For parents</h2>
         <p>
-          The settings and the link to this page sit behind a question for grown-ups. You can delete everything the game has saved by clearing its data in your Android settings or by uninstalling it. To ask about your child&apos;s privacy, write to us at the address below.
+          The settings and the link to this page sit behind a question for grown-ups. You can delete everything the game has saved on the device by clearing its data in your Android settings or by uninstalling it. To ask about your child&apos;s privacy, write to us at the address below.
         </p>
 
         <h2 className="text-lg font-semibold">Changes and contact</h2>
@@ -98,7 +98,7 @@ export default function ToydlePrivacy() {
 
         <h3 className="text-lg font-semibold">الإعلانات (Google AdMob)</h3>
         <p>
-          اللعبة مجانية وتعرض إعلانات من Google AdMob مصنّفة لكل الأعمار (G): شريط إعلاني في بعض الشاشات، وإعلان بملء الشاشة أحيانًا بين المراحل، وإعلانات فيديو اختيارية. ما يظهر أي إعلان عند فتح اللعبة. للأطفال والمراهقين تخبر اللعبة Google أن اللاعب صغير السن وتطلب إعلانات غير مخصصة فقط. ولعرض الإعلانات وتقليل تكرارها ومنع الاحتيال قد تعالج Google معلومات تقنية مثل عنوان IP (الذي يدل على موقع تقريبي) ومعلومات الجهاز واستخدام الإعلانات. وللبالغين قد تستخدم Google معرّف الإعلانات أيضًا، وفي الاتحاد الأوروبي والمملكة المتحدة والمناطق المشابهة تطلب اللعبة موافقة البالغين أولًا. للمزيد:{" "}
+          اللعبة مجانية وتعرض إعلانات من Google AdMob مصنّفة لكل الأعمار (G): شريط إعلاني في بعض الشاشات، وإعلان بملء الشاشة أحيانًا بين المراحل، وإعلانات فيديو اختيارية. ما يظهر أي إعلان عند فتح اللعبة. للأطفال والمراهقين تخبر اللعبة Google أن اللاعب صغير السن وتطلب إعلانات غير مخصصة فقط. ولعرض الإعلانات وتقليل تكرارها ومنع الاحتيال قد تعالج Google معلومات تقنية مثل عنوان IP (الذي يدل على موقع تقريبي) ومعلومات الجهاز واستخدام الإعلانات. وللمراهقين والبالغين قد تستخدم Google معرّف الإعلانات أيضًا، وفي الاتحاد الأوروبي والمملكة المتحدة والمناطق المشابهة تطلب اللعبة موافقة البالغين أولًا. للمزيد:{" "}
           <a className="underline" href={googleAds} dir="ltr">
             {googleAds}
           </a>
@@ -110,18 +110,18 @@ export default function ToydlePrivacy() {
         </p>
         <ul className="list-disc space-y-1 ps-5">
           <li>الموقع التقريبي من عنوان الإنترنت (IP)</li>
-          <li>معرّفات الجهاز أو معرّفات أخرى</li>
+          <li>معرّفات الجهاز أو معرّفات أخرى (بدون معرّف الإعلانات إذا كان اللاعب طفلًا)</li>
           <li>طريقة استخدام اللعبة والإعلانات: فتح اللعبة والضغطات ومشاهدات الفيديو</li>
           <li>سجلات الأعطال</li>
           <li>بيانات تشخيص أخرى، مثل سرعة فتح اللعبة واستهلاك الطاقة</li>
         </ul>
         <p>
-          تُرسل مشفّرة، وتحتفظ بها Google وتحذفها حسب سياسة الخصوصية عندها. وغير ذلك لا تجمع اللعبة أي شيء. وما عندنا خادم لهذي اللعبة، فما يوصلنا شيء من هذه البيانات، ونشوف فقط الأرقام الإجمالية في تقارير إعلانات Google.
+          تستخدم Google هذه البيانات لعرض الإعلانات وقياسها وللإحصاءات ومنع الاحتيال. تُرسل مشفّرة، وتحتفظ بها Google وتحذفها حسب سياسة الخصوصية عندها. وغير ذلك وغير المذكور في فقرة الإعلانات فوق، لا تجمع اللعبة أي شيء. وما عندنا خادم لهذي اللعبة، فما يوصلنا شيء من هذه البيانات، ونشوف فقط الأرقام الإجمالية في تقارير إعلانات Google.
         </p>
 
         <h3 className="text-lg font-semibold">للأهل</h3>
         <p>
-          الإعدادات ورابط هذه الصفحة وراء سؤال للكبار. تقدر تحذف كل اللي حفظته اللعبة بمسح بياناتها من إعدادات أندرويد أو بحذفها. وللاستفسار عن خصوصية طفلك راسلنا على العنوان تحت.
+          الإعدادات ورابط هذه الصفحة وراء سؤال للكبار. تقدر تحذف كل اللي حفظته اللعبة على الجهاز بمسح بياناتها من إعدادات أندرويد أو بحذفها. وللاستفسار عن خصوصية طفلك راسلنا على العنوان تحت.
         </p>
 
         <h3 className="text-lg font-semibold">التعديلات والتواصل</h3>
