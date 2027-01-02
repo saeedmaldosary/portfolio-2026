@@ -11,6 +11,9 @@ const updated = "2 January 2027";
 const email = "saeedmaldosary@gmail.com";
 const googleAds = "https://policies.google.com/technologies/partner-sites";
 const googlePrivacy = "https://policies.google.com/privacy";
+// The app's Google Play page. The Arabic link names the Arabic version of that page, so that search engines find it too.
+const playEn = "https://play.google.com/store/apps/details?id=com.saldosary.sufra";
+const playAr = "https://play.google.com/store/apps/details?id=com.saldosary.sufra&hl=ar";
 
 export default function SufraPrivacy() {
   return (
@@ -22,6 +25,13 @@ export default function SufraPrivacy() {
           Sufra (سُفرة) is an Android app that estimates the calories in your meals from a photo or from a list of
           foods from many countries, with most values taken from public food tables (Canadian Nutrient File and USDA).
           It is made by Saeed Mohammed Saad Aldosari. This policy explains what data the app uses.
+        </p>
+        <p>
+          The app&apos;s page on Google Play:{" "}
+          <a className="underline" href={playEn}>
+            Sufra, a calorie counter that works from a photo
+          </a>
+          .
         </p>
 
         <h2 className="text-lg font-semibold">Data on your phone</h2>
@@ -110,6 +120,13 @@ export default function SufraPrivacy() {
         <p>
           «سُفرة» تطبيق أندرويد يقدّر سعرات وجباتك من صورة أو من قائمة أكلات من بلدان كثيرة، ومعظم قيمها من جداول غذائية
           عامة (Canadian Nutrient File و USDA). التطبيق من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
+        </p>
+        <p>
+          صفحة التطبيق في Google Play:{" "}
+          <a className="underline" href={playAr}>
+            سُفرة، تطبيق حساب السعرات بالصور
+          </a>
+          .
         </p>
 
         <h3 className="text-lg font-semibold">بياناتك على جوالك</h3>
