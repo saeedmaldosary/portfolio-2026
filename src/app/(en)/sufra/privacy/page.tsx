@@ -7,10 +7,9 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const updated = "26 December 2026";
+const updated = "2 January 2027";
 const email = "saeedmaldosary@gmail.com";
 const googleAds = "https://policies.google.com/technologies/partner-sites";
-const anthropicPrivacy = "https://www.anthropic.com/legal/privacy";
 const googlePrivacy = "https://policies.google.com/privacy";
 
 export default function SufraPrivacy() {
@@ -36,14 +35,11 @@ export default function SufraPrivacy() {
         <p>
           When you choose to scan a meal, the photo (reduced in size) and any description you type are sent over an
           encrypted connection to our server, which runs on Cloudflare, to estimate the food and calories. Our server
-          passes them to Anthropic (Claude), our AI provider, only to produce that estimate, with Cloudflare Workers AI
-          as a backup when Anthropic is unavailable. Anthropic processes them as our service provider: it does not use
-          them to train its models and keeps them only for a limited time for safety and abuse monitoring (see{" "}
-          <a className="underline" href={anthropicPrivacy}>
-            Anthropic&apos;s privacy policy
-          </a>
-          ). We do not store the photo, link it to you or use it for anything else. Photos are never sent unless you
-          press the scan button.
+          passes them to Cloudflare Workers AI, our AI provider, only to produce that estimate. We no longer send any
+          photos or descriptions to Anthropic, which produced the estimates (Claude) until the beginning of January 2027;
+          it normally deletes what it received within 30 days, and can keep it longer when its safety checks flag it or
+          the law requires it. We do not store the photo, link it to you or use it for anything else. Photos are never
+          sent unless you press the scan button.
         </p>
 
         <h2 className="text-lg font-semibold">Daily photo count</h2>
@@ -110,7 +106,7 @@ export default function SufraPrivacy() {
 
       <section dir="rtl" lang="ar" className="space-y-4 border-t pt-10" style={{ fontFamily: "var(--font-arabic)" }}>
         <h2 className="text-2xl font-semibold">سُفرة – سياسة الخصوصية</h2>
-        <p className="text-sm text-muted-foreground">آخر تحديث: ٢٦ ديسمبر ٢٠٢٦</p>
+        <p className="text-sm text-muted-foreground">آخر تحديث: ٢ يناير ٢٠٢٧</p>
         <p>
           «سُفرة» تطبيق أندرويد يقدّر سعرات وجباتك من صورة أو من قائمة أكلات من بلدان كثيرة، ومعظم قيمها من جداول غذائية
           عامة (Canadian Nutrient File و USDA). التطبيق من تطوير سعيد محمد سعد الدوسري. توضح هذه الصفحة البيانات التي يستخدمها التطبيق.
@@ -125,13 +121,10 @@ export default function SufraPrivacy() {
         <h3 className="text-lg font-semibold">صور الوجبات</h3>
         <p>
           عندما تختار تصوير وجبة، تُرسل الصورة (بحجم مصغّر) وأي وصف تكتبه عبر اتصال مشفّر إلى خادمنا على Cloudflare لتقدير
-          الأكل والسعرات فقط. يرسلها خادمنا إلى Anthropic (Claude)، مزوّد الذكاء الاصطناعي عندنا، لغرض واحد هو عمل هذا
-          التقدير، و Cloudflare Workers AI كبديل احتياطي إذا تعذّر Anthropic. تعالجها Anthropic نيابة عنّا: لا تستخدمها
-          لتدريب نماذجها وتحتفظ بها لفترة محدودة فقط لأغراض السلامة ومنع إساءة الاستخدام (انظر{" "}
-          <a className="underline" href={anthropicPrivacy} dir="ltr">
-            Anthropic Privacy Policy
-          </a>
-          ). لا نحتفظ بالصورة ولا نربطها بك ولا نستخدمها لأي شيء آخر، ولا تُرسل أي صورة إلا عند ضغطك زر التحليل.
+          الأكل والسعرات فقط. يرسلها خادمنا إلى Cloudflare Workers AI، مزوّد الذكاء الاصطناعي عندنا، لغرض واحد هو عمل هذا
+          التقدير. لم نعد نرسل أي صورة أو وصف إلى Anthropic، التي كانت تعمل التقديرات (Claude) حتى مطلع يناير ٢٠٢٧؛ وهي
+          تحذف عادةً ما وصلها خلال ٣٠ يومًا، وقد تبقيه مدة أطول إذا أشارت إليه فحوص السلامة عندها أو ألزمها القانون. لا
+          نحتفظ بالصورة ولا نربطها بك ولا نستخدمها لأي شيء آخر، ولا تُرسل أي صورة إلا عند ضغطك زر التحليل.
         </p>
 
         <h3 className="text-lg font-semibold">عدد الصور في اليوم</h3>
