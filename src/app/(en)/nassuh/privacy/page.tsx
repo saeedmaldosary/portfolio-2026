@@ -53,6 +53,19 @@ export default function NassuhPrivacy() {
           too, and you can delete a single recording in Settings. Uninstalling the app deletes it in every version.
         </p>
         <p>
+          From version 1.7.0, the app asks under your first two texts whether the text is right. For this, the
+          audio of these two texts stays on your phone a little longer: until you say yes or leave the text without
+          choosing a language. If you say no and choose a language, the app sends the audio again, together with that
+          language, and this goes on when you leave the text. The audio then stays until the new text is there or cannot
+          be written, also after you leave, so that &quot;Try again&quot; works if it fails. It is deleted at the
+          latest an hour after the text was first ready or, if the app is closed or asleep then, when you next open it.
+          Deleting the text, &quot;Delete my data&quot; and &quot;Delete all transcripts&quot; delete it too.
+        </p>
+        <p>
+          Our server passes the audio and the language to ElevenLabs, or to Cloudflare Workers AI as the backup, only to
+          write this text, and keeps neither the audio nor the text.
+        </p>
+        <p>
           If a deletion request fails, our server repeats it up to two times. If ElevenLabs does not answer in time
           (30 to 60 seconds, depending on the length of the note), our server stops waiting and uses Cloudflare
           instead. If the answer arrives late, our server asks for that transcript to be deleted too, but it
@@ -81,6 +94,13 @@ export default function NassuhPrivacy() {
           this ID, for about two days at most, so that trying again after a lost answer does not use a second note: a
           one-way code made from a random key and the note&apos;s length, the time and the number of tries, but no
           audio or text.
+        </p>
+        <p>
+          From version 1.7.0, when a text is written again in a language you choose, our server keeps with this
+          ID how many notes were written again, for 7 days, and a mark for each of these notes, for one day. The next daily
+          cleanup, about 25 hours later at most, deletes them. The mark holds one-way codes made from the random key, the
+          note&apos;s length and the language, with the time and the number of tries. The language itself is not kept.
+          &quot;Delete my data&quot; removes all this at once.
         </p>
         <p>
           With that ID our server also keeps the platform (Android), when the app was first and last used, and how
@@ -234,6 +254,18 @@ export default function NassuhPrivacy() {
           الإعدادات. وحذف التطبيق يحذفه في كل الإصدارات.
         </p>
         <p>
+          ومن الإصدار ١٫٧٫٠ يسألك التطبيق تحت أول نصّين هل النص صحيح. وعشان كذا يبقى صوت هذين النصّين في جوالك
+          مدة أطول شوي: إلى أن تقول نعم، أو تطلع من النص بدون ما تختار لغة. وإذا قلت لا واخترت لغة، يرسل التطبيق الصوت
+          مرة ثانية ومعه هذه اللغة، ويكمّل حتى لو طلعت من النص. ويبقى الصوت إلى أن يجهز النص الجديد أو تتعذّر كتابته، حتى
+          بعد ما تطلع، عشان يشتغل زر «جرّب مرة ثانية» إذا فشلت المحاولة. ويُحذف كحد أقصى بعد ساعة من أول ما جهز النص، وإذا
+          كان التطبيق وقتها مغلقًا أو نائمًا، فعندما تفتحه أول مرة بعدها. ويُحذف أيضًا إذا حذفت النص، أو استخدمت «احذف بياناتي»
+          أو «احذف كل النصوص».
+        </p>
+        <p>
+          ويرسل خادمنا الصوت واللغة إلى ElevenLabs، أو إلى Cloudflare Workers AI كبديل احتياطي، لغرض واحد فقط هو كتابة
+          هذا النص، ولا يحفظ الصوت ولا النص.
+        </p>
+        <p>
           إذا فشل طلب الحذف، يعيده خادمنا مرتين كحد أقصى. وإذا لم يرد ElevenLabs في الوقت المحدد (من ٣٠ إلى ٦٠ ثانية
           حسب طول الفويس)، يتوقف خادمنا عن الانتظار ويستخدم Cloudflare بدلًا منه. وإذا وصل الرد متأخرًا، يطلب خادمنا
           حذف ذلك النص أيضًا، لكنه يقدر ينتظر الرد المتأخر إلى ٣٠ ثانية تقريبًا فقط بعد ما يرسل لك النص. فإذا فشلت كل
@@ -258,6 +290,12 @@ export default function NassuhPrivacy() {
           ويحذفه تنظيف يومي خلال ٢٥ ساعة تقريبًا كحد أقصى. ومن الإصدار ١٫٦٫٤ قد يحفظ خادمنا مع هذا الرقم أيضًا علامة لكل فويس، لمدة يومين تقريبًا كحد أقصى،
           حتى لا تُحسب إعادة المحاولة بعد ضياع الرد فويسًا ثانيًا: رمز باتجاه واحد من مفتاح عشوائي وطول الفويس، والوقت
           وعدد المحاولات، بدون الصوت ولا النص.
+        </p>
+        <p>
+          ومن الإصدار ١٫٧٫٠، إذا كُتب نص من جديد بلغة تختارها، يحفظ خادمنا مع هذا الرقم عدد الفويسات التي كُتبت من
+          جديد لمدة ٧ أيام، وعلامة لكل واحد منها لمدة يوم. ويحذفها التنظيف اليومي التالي خلال ٢٥ ساعة تقريبًا كحد أقصى.
+          وفي العلامة رموز باتجاه واحد من المفتاح العشوائي وطول الفويس واللغة، مع الوقت وعدد المحاولات. ولا تُحفظ اللغة
+          نفسها. وزر «احذف بياناتي» يحذف كل هذا مباشرة.
         </p>
         <p>
           ويحفظ خادمنا مع هذا الرقم أيضًا: المنصة (أندرويد)، ووقت أول استخدام وآخر استخدام للتطبيق، وعدد الملخصات
